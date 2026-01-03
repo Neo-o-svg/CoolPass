@@ -52,7 +52,7 @@ interface SlideProps {
 }
 
 const SlideContent = ({ isMobileLayout }: SlideProps) => {
-  const heightClass = isMobileLayout ? "h-80" : "h-150";
+  const heightClass = isMobileLayout ? "h-80" : "h-137.5";
 
   return (
     <div
@@ -126,11 +126,11 @@ const SearchForm = ({ isMobileLayout }: SearchFormProps) => (
 
 const ChoiceLine = () => {
   return (
-    <div className="w-full bg-[#EF5106] py-2.5">
-      <p className="text-white text-[12px] md:text-[14px] xl:text-[16px] font-bold leading-[130%] max-w-312 mx-auto whitespace-nowrap px-2 overflow-hidden font-open-sans">
-        Now you have the choice: the new COOLPASS QR CODE to your mobile or to
-        collect classic Prague Card enjoyed by more than 1 million visitors
-        since 1992.
+    <div className="w-full h-9.5 md:h-12.5  bg-[#da4b07] py-2.5 flex items-center">
+      <p className="text-white text-[12px] md:text-[14px]  font-bold leading-[130%] max-w-285 mx-auto whitespace-nowrap px-1 overflow-hidden font-open-sans ">
+        Since 1992 - Entry to 80+ attractions - The only Pass with National
+        Museum and National Gallery - Mobile Pass or Prague Card - App in 17
+        languages - Best value
       </p>
     </div>
   );
@@ -140,11 +140,11 @@ const HeroSlider = () => {
   const { isWebpSupported } = useWebpSupport();
   const { isMobile, isTablet } = useBreakpoints();
 
-  const device: DeviceType = isTablet ? "mobile" : "desktop";
+  const isMobileLayout = isMobile || isTablet;
+
+  const device: DeviceType = isMobileLayout ? "mobile" : "desktop";
   const format: SlideFormat = isWebpSupported ? "webp" : "jpeg";
   const activeSlides = slides[device][format];
-
-  const isMobileLayout = isMobile || isTablet;
 
   return (
     <>
@@ -154,7 +154,7 @@ const HeroSlider = () => {
         loop
         autoplay={{ delay: 5000 }}
         speed={1200}
-        className={`relative w-screen ${!isMobileLayout ? "h-150" : "h-80"}`}
+        className={`relative w-screen ${!isMobileLayout ? "h-137.5" : "h-80"}`}
       >
         {activeSlides.map((src, index) => (
           <SwiperSlide key={index}>

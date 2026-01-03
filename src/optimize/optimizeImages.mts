@@ -22,6 +22,13 @@ const CONFIG = {
       ],
     },
     {
+      path: "all_inclusive",
+      sizes: [
+        { width: 560, suffix: "all_inclusive-lg" },
+        { width: 300, suffix: "all_inclusive-sm" },
+      ],
+    },
+    {
       path: "news",
       sizes: [
         { width: 560, suffix: "news-lg" },
@@ -38,9 +45,7 @@ const CONFIG = {
     },
     {
       path: "slider/included",
-      sizes: [
-        { width: 270, suffix: "sm" },
-      ],
+      sizes: [{ width: 270, suffix: "sm" }],
     },
   ],
 
@@ -99,8 +104,8 @@ async function processImages() {
       });
 
       const outputFormats = CONFIG.rasterFormats.filter((format) => {
-        if (format === ext) return false; 
-        if (format === "png" && ext !== "png") return false; 
+        if (format === ext) return false;
+        if (format === "png" && ext !== "png") return false;
         return true;
       });
 
