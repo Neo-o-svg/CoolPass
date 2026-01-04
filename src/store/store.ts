@@ -3,6 +3,7 @@ import languagesReducer from "./languagesSlice";
 import attractionsReducer from "./attractionsSlice";
 import experienceReducer from "./experienceSlice";
 import all_inclusiveReducer from "./all_inclusiveSlice";
+import howToReducer from "./howToSlice";
 
 export const store = configureStore({
   reducer: {
@@ -10,6 +11,7 @@ export const store = configureStore({
     attractions: attractionsReducer,
     experience: experienceReducer,
     all_inclusive: all_inclusiveReducer,
+    howTo: howToReducer,
   },
 });
 

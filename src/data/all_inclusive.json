@@ -1,114 +1,195 @@
 {
-  "en": [
-    {
-      "title": "MUSEUMS AND OTHER SIGHTS"
-    },
-    {
-      "title": "\"PRAGUE HISTORICAL CITY\" - FREE BUS TOUR"
-    },
-    {
-      "title": "FREE CRUISES ON THE VLTAVA RIVER"
-    },
-    {
-      "title": "CONCERTS, SHOWS, ENTERTAINMENT"
-    }
-  ],
-  "cs": [
-    {
-      "title": "MUZEA A DALŠÍ PAMÁTKY"
-    },
-    {
-      "title": "\"PRAHA HISTORICKÁ\" - OKRUŽNÍ JÍZDA ZDARMA"
-    },
-    {
-      "title": "VYHLÍDKOVÉ PLAVBY PO VLTAVĚ ZDARMA"
-    },
-    {
-      "title": "KONCERTY, PŘEDSTAVENÍ, ZÁBAVA"
-    }
-  ],
-  "de": [
-    {
-      "title": "MUSEEN UND ANDERE SEHENSWÜRDIGKEITEN"
-    },
-    {
-      "title": "PRAG KOSTENLOSE BUSTOUR"
-    },
-    {
-      "title": "KOSTENLOSE SCHIFFFAHRTEN AUF DER MOLDAU"
-    },
-    {
-      "title": "KONZERTE, SHOWS, UNTERHALTUNG"
-    }
-  ],
-  "es": [
-    {
-      "title": "MUSEOS Y OTROS LUGARES DE INTERÉS"
-    },
-    {
-      "title": "\"CIUDAD HISTÓRICA DE PRAGA\" - TOUR GRATUITO"
-    },
-    {
-      "title": "CRUCEROS GRATUITOS POR EL RÍO VLTAVA"
-    },
-    {
-      "title": "CONCIERTOS, ESPECTÁCULOS, ENTRETENIMIENTO"
-    }
-  ],
-  "it": [
-    {
-      "title": "MUSEI E ALTRE ATTRAZIONI"
-    },
-    {
-      "title": "\"CITTÀ STORICA DI PRAGA\" - TOUR GRATUITO"
-    },
-    {
-      "title": "CROCIERE GRATUITE SUL FIUME MOLDAVA"
-    },
-    {
-      "title": "CONCERTI, SPETTACOLI, INTRATTENIMENTO"
-    }
-  ],
-  "fr": [
-    {
-      "title": "MUSÉES ET AUTRES MONUMENTS"
-    },
-    {
-      "title": "\"PRAGUE - VILLE HISTORIQUE\" - TOUR GRATUITE"
-    },
-    {
-      "title": "CROISIÈRES GRATUITES SUR LA RIVIÈRE VLTAVA"
-    },
-    {
-      "title": "CONCERTS, SPECTACLES, DIVERTISSEMENTS"
-    }
-  ],
-  "ru": [
-    {
-      "title": "МУЗЕИ И ДРУГИЕ ДОСТОПРИМЕЧАТЕЛЬНОСТИ"
-    },
-    {
-      "title": "\"ПРАГА - ИСТОРИЧЕСКИЙ ГОРОД\" - БЕСПЛАТНЫЙ ТУР"
-    },
-    {
-      "title": "БЕСПЛАТНЫЕ КРУИЗЫ ПО ВЛТАВЕ"
-    },
-    {
-      "title": "КОНЦЕРТЫ, ШОУ, РАЗВЛЕЧЕНИЯ"
-    }
-  ],
-  "pl": [
-    {
-      "title": "MUZEA I INNE ATRAKCJE"
-    },
-    {
-      "title": "\"PRAGA HISTORYCZNE MIASTO\" - BEZPŁATNA WYCIECZKA AUTOBUSOWA"
-    },
-    {
-      "title": "BEZPŁATNE REJSY PO WEŁTAWIE"
-    },
-    {
-      "title": "KONCERTY, POKAZY, ROZRYWKA"
-    }
-  ]
+  "en": {
+    "items": [
+      {
+        "title": "MUSEUMS AND OTHER SIGHTS",
+        "features_list": "From the historical Prague Castle and Jewish Quarter with its synagogues to the world-famous Prague ZOO, CoolPass will give you access to almost every must-see sight in Prague. Entry to most attractions is free with CoolPass, others can be visited with a substantial discount.",
+        "button_text": "SEE MUSEUMS"
+      },
+      {
+        "title": "\"PRAGUE HISTORICAL CITY\" - FREE BUS TOUR",
+        "features_list": "This fantastic tour will show you all the Prague top landmarks. As you sit back and relax in a comfortable bus seat, best views of the Golden City will be passing in front of your eyes – Old Town, Lesser Town, Jewish Quarter and many more. Plus it is a convenient way to reach the Prague Castle area, where you can use the bus in Hop-On Hop-Off way. The tour is free with CoolPass.",
+        "button_text": "SEE TOUR"
+      },
+      {
+        "title": "FREE CRUISES ON THE VLTAVA RIVER",
+        "features_list": "What can be better than admiring the elegant postcard views of Prague from water. Should it be your first acquaintance with the city, or a way to chill after a busy sightseeing walk, the pleasure is equal. You can choose one of the 4 cruises by Prague Boats to enjoy for free with CoolPass, as well as a romantic Prague Venice cruise. Other cruises with 25% discount include great dining options.",
+        "button_text": "SEE CRUISES"
+      },
+      {
+        "title": "CONCERTS, SHOWS, ENTERTAINMENT",
+        "features_list": "Prague has fantastic opportunities for leisure time. Taste local cuisine and watch folk performances, enjoy exquisite classical music concerts in authentic surroundings or visit a unique Black light theatre. You will find all of these and more in cost-saving deals for Prague CoolPass holders.",
+        "button_text": "SEE ENTERTAINMENT OFFERS"
+      }
+    ]
+  },
+  "de": {
+    "items": [
+      {
+        "title": "MUSEEN UND ANDERE SEHENSWÜRDIGKEITEN",
+        "features_list": "Von der historischen Prager Burg über das Jüdische Viertel mit seinen Synagogen bis hin zum weltberühmten Prager ZOO - mit CoolPass haben Sie Zugang zu fast jeder Sehenswürdigkeit in Prag. Der Eintritt zu den meisten Attraktionen ist mit CoolPass kostenlos, andere können mit einem erheblichen Rabatt besucht werden.",
+        "button_text": "MUSEEN SEHEN"
+      },
+      {
+        "title": "PRAG KOSTENLOSE BUSTOUR",
+        "features_list": "Diese fantastische Tour zeigt Ihnen alle Prager Top Sehenswürdigkeiten. Während Sie sich in einem bequemen Bussitz zurücklehnen und entspannen, werden die besten Ansichten der Goldenen Stadt vor Ihren Augen vorbeiziehen - Altstadt, Kleinseite, Jüdisches Viertel und viele mehr. Außerdem ist es eine bequeme Methode, um das Gebiet der Prager Burg zu erreichen. Die Tour ist mit CoolPass kostenlos.",
+        "button_text": "TOUR SEHEN"
+      },
+      {
+        "title": "KOSTENLOSE SCHIFFFAHRTEN AUF DER MOLDAU",
+        "features_list": "Was kann besser sein, als die eleganten Postkartenansichten von Prag vom Wasser aus zu bewundern. Sie können eine der 4 Kreuzfahrten von Prague Boats wählen, die Sie mit CoolPass kostenlos genießen können, sowie eine romantische Prag-Venedig-Kreuzfahrt. Andere Kreuzfahrten mit 25% Ermäßigung beinhalten tolle Essensmöglichkeiten.",
+        "button_text": "KREUZFAHRTEN SEHEN"
+      },
+      {
+        "title": "KONZERTE, SHOWS, UNTERHALTUNG",
+        "features_list": "Prag hat fantastische Möglichkeiten für die Freizeitgestaltung. Probieren Sie die lokale Küche und sehen Sie sich Volksaufführungen an, genießen Sie exquisite klassische Musikkonzerte in authentischer Umgebung oder besuchen Sie ein einzigartiges Schwarztheater. All das und mehr finden Sie in den kostensparenden Angeboten für Prague CoolPass-Inhaber.",
+        "button_text": "SIEHE UNTERHALTUNGSANGEBOTE"
+      }
+    ]
+  },
+  "fr": {
+    "items": [
+      {
+        "title": "MUSÉES ET AUTRES MONUMENTS",
+        "features_list": "Du château historique de Prague et du quartier juif avec ses synagogues au ZOO de Prague, mondialement connu, le CoolPass vous donnera accès à presque tous les sites incontournables de Prague. L'entrée à la plupart des attractions est gratuite avec le CoolPass, d'autres peuvent être visitées avec une réduction substantielle.",
+        "button_text": "VOIR LES MUSÉES"
+      },
+      {
+        "title": "\"PRAGUE - VILLE HISTORIQUE\" - TOUR GRATUITE",
+        "features_list": "Cette visite fantastique vous fera découvrir les principaux sites de Prague. Pendant que vous vous asseyez et vous détendez dans un siège de bus confortable, les meilleures vues défileront devant vos yeux - la vieille ville, la petite ville, le quartier juif et bien plus encore. De plus, c'est un moyen pratique de rejoindre le quartier du Château de Prague. La visite est gratuite avec le CoolPass.",
+        "button_text": "VOIR TOUR"
+      },
+      {
+        "title": "CROISIÈRES GRATUITES SUR LA RIVIÈRE VLTAVA",
+        "features_list": "Quoi de mieux que d'admirer les élégantes vues de carte postale de Prague depuis l'eau. Vous pouvez choisir l'une des 4 croisières de Prague Boats à apprécier gratuitement avec le CoolPass, ainsi qu'une croisière romantique Prague Venise. D'autres croisières avec une réduction de 25 % comprennent d'excellentes options gastronomiques.",
+        "button_text": "VOIR LES CROISIÈRES"
+      },
+      {
+        "title": "CONCERTS, SPECTACLES, DIVERTISSEMENTS",
+        "features_list": "Prague offre de fantastiques possibilités de loisirs. Goûtez la cuisine locale et assistez à des spectacles folkloriques, profitez de concerts de musique classique exquis dans un cadre authentique ou visitez un théâtre noir unique. Vous trouverez tout cela et bien plus encore dans les offres à prix réduit proposées aux détenteurs du Prague CoolPass.",
+        "button_text": "VOIR LES OFFRES DE DIVERTISSEMENT"
+      }
+    ]
+  },
+  "it": {
+    "items": [
+      {
+        "title": "MUSEI E ALTRE ATTRAZIONI",
+        "features_list": "Dallo storico Castello di Praga e il quartiere ebraico con le sue sinagoghe al famoso ZOO di Praga, CoolPass ti darà accesso a quasi tutte le attrazioni da non perdere a Praga. L'ingresso alla maggior parte delle attrazioni è gratuito con CoolPass, altre possono essere visitate con un notevole sconto.",
+        "button_text": "VEDI MUSEI"
+      },
+      {
+        "title": "\"CITTÀ STORICA DI PRAGA\" - TOUR GRATUITO",
+        "features_list": "Questo fantastico tour vi mostrerà tutti i principali punti di riferimento di Praga. Mentre ti siedi e ti rilassi in un comodo sedile dell'autobus, le migliori viste della Città Dorata passeranno davanti ai tuoi occhi - Città Vecchia, Città Piccola, Quartiere Ebraico e molti altri. Inoltre è un modo conveniente per raggiungere la zona del Castello di Praga. È possibile utilizzare l'autobus in modo Hop On Hop-Off. Il tour è gratuito con CoolPass.",
+        "button_text": "VEDI TOUR"
+      },
+      {
+        "title": "CROCIERE GRATUITE SUL FIUME MOLDAVA",
+        "features_list": "Cosa c'è di meglio che ammirare dall'acqua gli eleganti panorami da cartolina di Praga. Potete scegliere una delle 4 crociere di Prague Boats da godere gratuitamente con CoolPass, così come una romantica crociera Venezia di Praga. Altre crociere con il 25% di sconto includono ottime opzioni di ristorazione.",
+        "button_text": "VEDI CROCIERE"
+      },
+      {
+        "title": "CONCERTI, SPETTACOLI, INTRATTENIMENTO",
+        "features_list": "Praga offre fantastiche opportunità per il tempo libero. Assaggiate la cucina locale e assistete a spettacoli folkloristici, godetevi squisiti concerti di musica classica in un ambiente autentico o visitate un teatro nero unico. Troverete tutto questo e molto di più in offerte convenienti per i possessori di Prague CoolPass.",
+        "button_text": "VEDERE LE OFFERTE DI INTRATTENIMENTO"
+      }
+    ]
+  },
+  "es": {
+    "items": [
+      {
+        "title": "MUSEOS Y OTROS LUGARES DE INTERÉS",
+        "features_list": "Desde el histórico Castillo de Praga y el Barrio Judío con sus sinagogas hasta el mundialmente famoso ZOO de Praga, CoolPass te dará acceso a casi todos los lugares de interés que debes visitar en Praga. La entrada a la mayoría de las atracciones es gratuita con CoolPass, otras se pueden visitar con un descuento considerable.",
+        "button_text": "VER MUSEOS"
+      },
+      {
+        "title": "\"CIUDAD HISTÓRICA DE PRAGA\" - TOUR GRATUITO",
+        "features_list": "Este fantástico tour le mostrará todos los lugares de interés de Praga. Mientras te sientas y te relajas en un cómodo asiento del autobús, las mejores vistas de la Ciudad Dorada pasarán por delante de tus ojos: la Ciudad Vieja, la Ciudad Pequeña, el Barrio Judío y muchos más. Además, es una forma cómoda de llegar a la zona del Castillo de Praga. El tour es gratuito con CoolPass.",
+        "button_text": "VER TOUR"
+      },
+      {
+        "title": "CRUCEROS GRATUITOS POR EL RÍO VLTAVA",
+        "features_list": "Qué puede ser mejor que admirar las elegantes vistas de postal de Praga desde el agua. Puedes elegir uno de los 4 cruceros de Prague Boats para disfrutar de forma gratuita con CoolPass, así como un romántico crucero de la Venecia de Praga. Otros cruceros con un 25% de descuento incluyen grandes opciones gastronómicas.",
+        "button_text": "VER CRUCEROS"
+      },
+      {
+        "title": "CONCIERTOS, ESPECTÁCULOS, ENTRETENIMIENTO",
+        "features_list": "Praga tiene fantásticas oportunidades de ocio. Pruebe la cocina local y asista a espectáculos folclóricos, disfrute de exquisitos conciertos de música clásica en un entorno auténtico o visite un singular teatro negro. Encontrará todo esto y mucho más en ofertas de ahorro para los titulares de Prague CoolPass.",
+        "button_text": "VER OFERTAS DE ENTRETENIMIENTO"
+      }
+    ]
+  },
+  "ru": {
+    "offers_title": "",
+    "items": [
+      {
+        "title": "МУЗЕИ И ДРУГИЕ ДОСТОПРИМЕЧАТЕЛЬНОСТИ",
+        "features_list": "От исторического Пражского Града и Еврейского квартала с его синагогами до всемирно известного Пражского зоопарка - в CoolPass включены почти все основные достопримечательности Праги. Вход в большинство объектов бесплатный с CoolPass, другие можно посетить со значительной скидкой.",
+        "button_text": "ПОСМОТРЕТЬ МУЗЕИ"
+      },
+      {
+        "title": "\"ПРАГА - ИСТОРИЧЕСКИЙ ГОРОД\" - БЕСПЛАТНЫЙ ТУР",
+        "features_list": "Этот фантастический тур покажет вам все главные красоты Праги. Пока вы расслабляетесь в удобном кресле автобуса, перед вашими глазами будут проплывать лучшие виды - Старый город, Малый город, Еврейский квартал и многое другое. Кроме того, это удобный способ добраться до Пражского Града. Тур бесплатен с CoolPass.",
+        "button_text": "ПОСМОТРЕТЬ ЭКСКУРСИЮ"
+      },
+      {
+        "title": "БЕСПЛАТНЫЕ КРУИЗЫ ПО ВЛТАВЕ",
+        "features_list": "Что может быть прекраснее элегантных открыточных видов Праги с воды! С CoolPass вы можете выбрать для бесплатного посещения один из 4 круизов компании Prague Boats, а также романтический круиз \"Пражская Венеция\". Другие круизы входят в программу со скидкой 25% и включают в себя интересные гастрономические варианты.",
+        "button_text": "ПОСМОТРЕТЬ КРУИЗЫ"
+      },
+      {
+        "title": "КОНЦЕРТЫ, ШОУ, РАЗВЛЕЧЕНИЯ",
+        "features_list": "Прага изобилует оригинальными возможностями для проведения досуга. Попробуйте блюда местной кухни и полюбуйтесь фольклорными шоу, насладитесь изысканными концертами классической музыки в аутентичной обстановке или посетите уникальный Черный театр. Все это и многое другое вы найдете в предложениях скидок для владельцев Prague CoolPass.",
+        "button_text": "ОЗНАКОМИТЬСЯ С ПРЕДЛОЖЕНИЯМИ"
+      }
+    ]
+  },
+  "cs": {
+    "items": [
+      {
+        "title": "MUZEA A DALŠÍ PAMÁTKY",
+        "features_list": "S CoolPassem se dostanete téměř do všech pražských památek, které musíte vidět, od historického Pražského hradu a židovské čtvrti se synagogami až po světoznámou pražskou ZOO. Vstup do většiny památek je s CoolPassem zdarma, jiné můžete navštívit s výraznou slevou.",
+        "button_text": "PODÍVAT SE NA MUZEA"
+      },
+      {
+        "title": "\"PRAHA HISTORICKÁ\" - OKRUŽNÍ JÍZDA ZDARMA",
+        "features_list": "Tato fantastická prohlídka vám ukáže všechny nejvýznamnější pražské památky. Až se pohodlně usadíte do autobusu, budou vám před očima plynout ty nejlepší pohledy na Staré Město, Malou Stranu, Židovskou čtvrť a mnoho dalších. Navíc je to pohodlný způsob, jak se dostat do oblasti Pražského hradu. Autobus tam můžete využít způsobem Hop On Hop-Off. Okružní jízda je s CoolPassem zdarma.",
+        "button_text": "PODÍVAT SE NA OKRUŽNÍ JÍZDU"
+      },
+      {
+        "title": "VYHLÍDKOVÉ PLAVBY PO VLTAVĚ ZDARMA",
+        "features_list": "Co může být lepšího než obdivovat pohlednicové výhledy na Prahu z vody. Ať už je to vaše první seznámení s městem, nebo způsob, jak se zchladit po náročné procházce po památkách, požitek je stejný. Můžete si vybrat jednu ze 4 plaveb společnosti Prague Boats, kterou si s CoolPassem užijete zdarma, a stejně tak romantickou plavbu Pražské Benátky. Další plavby se slevou 25 % zahrnují skvělou gastronomickou nabídku.",
+        "button_text": "PODÍVAT SE NA PLAVBY"
+      },
+      {
+        "title": "KONCERTY, PŘEDSTAVENÍ, ZÁBAVA",
+        "features_list": "Praha nabízí fantastické možnosti pro trávení volného času. Ochutnejte místní kuchyni a sledujte folklórní vystoupení, užijte si znamenité koncerty vážné hudby v autentickém prostředí nebo navštivte jedinečné Černé divadlo. To vše a ještě více najdete v cenově výhodných nabídkách pro držitele Prague CoolPass.",
+        "button_text": "PROHLÉDNOUT NABÍDKU ZÁBAVY"
+      }
+    ]
+  },
+  "pl": {
+    "items": [
+      {
+        "title": "MUZEA I INNE ATRAKCJE",
+        "features_list": "Od historycznego Zamku Praskiego i Dzielnicy Żydowskiej z synagogami po słynne na całym świecie praskie ZOO, CoolPass zapewni Ci dostęp do prawie wszystkich obowiązkowych miejsc w Pradze. Wstęp do większości atrakcji jest bezpłatny z CoolPass, inne można odwiedzić ze znaczną zniżką.",
+        "button_text": "ZOBACZ MUZEA"
+      },
+      {
+        "title": "\"PRAGA HISTORYCZNE MIASTO\" - BEZPŁATNA WYCIECZKA AUTOBUSOWA",
+        "features_list": "Ta fantastyczna wycieczka pokaże Ci wszystkie najważniejsze zabytki Pragi. Usiądź wygodnie i zrelaksuj się w wygodnym fotelu autobusu, a przed Twoimi oczami pojawią się najlepsze widoki Złotego Miasta - Starego Miasta, Małej Strany, Dzielnicy Żydowskiej i wielu innych. Ponadto jest to wygodny sposób na dotarcie do Zamku Praskiego, gdzie można skorzystać z autobusu w systemie Hop-On Hop-Off. Wycieczka jest bezpłatna z CoolPass.",
+        "button_text": "ZOBACZ WYCIECZKĘ"
+      },
+      {
+        "title": "BEZPŁATNE REJSY PO WEŁTAWIE",
+        "features_list": "Co może być lepszego niż podziwianie eleganckich pocztówkowych widoków Pragi z wody. Niezależnie od tego, czy jest to Twoja pierwsza znajomość z miastem, czy sposób na relaks po intensywnym zwiedzaniu, przyjemność jest taka sama. Z CoolPass możesz wybrać jeden z 4 rejsów statkiem Prague Boats za darmo, a także romantyczny rejs Praga-Wenecja. Inne rejsy z 25% zniżką obejmują wspaniałe opcje gastronomiczne.",
+        "button_text": "ZOBACZ REJSY"
+      },
+      {
+        "title": "KONCERTY, POKAZY, ROZRYWKA",
+        "features_list": "Praga oferuje fantastyczne możliwości spędzania wolnego czasu. Skosztuj lokalnej kuchni i obejrzyj występy ludowe, ciesz się znakomitymi koncertami muzyki klasycznej w autentycznym otoczeniu lub odwiedź wyjątkowy teatr czarnego światła. Wszystko to i wiele więcej znajdziesz w atrakcyjnych cenowo ofertach dla posiadaczy Prague CoolPass.",
+        "button_text": "ZOBACZ OFERTY ROZRYWKOWE"
+      }
+    ]
+  }
 }
