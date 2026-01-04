@@ -8,31 +8,24 @@ interface SizeRule {
   suffix: string;
 }
 
+const COMMON_SIZES = [
+  { width: 560, suffix: "lg" },
+  { width: 300, suffix: "sm" },
+];
+
 const CONFIG = {
   inputDir: "src/assets/images",
   outputDir: "public/images/optimized",
 
   rules: [
-    { path: "freeWith", sizes: [{ width: 270, suffix: "freeWith" }] },
+    { path: "exclusive", sizes: COMMON_SIZES },
+    { path: "all_inclusive", sizes: COMMON_SIZES },
+    { path: "news", sizes: COMMON_SIZES },
     {
-      path: "exclusive",
+      path: "how_to",
       sizes: [
-        { width: 560, suffix: "exclusiveOffer-lg" },
-        { width: 300, suffix: "exclusiveOffer-sm" },
-      ],
-    },
-    {
-      path: "all_inclusive",
-      sizes: [
-        { width: 560, suffix: "all_inclusive-lg" },
-        { width: 300, suffix: "all_inclusive-sm" },
-      ],
-    },
-    {
-      path: "news",
-      sizes: [
-        { width: 560, suffix: "news-lg" },
-        { width: 300, suffix: "news-sm" },
+        { width: 400, suffix: "lg" },
+        { width: 270, suffix: "sm" },
       ],
     },
     {
@@ -104,7 +97,6 @@ async function processImages() {
       });
 
       const outputFormats = CONFIG.rasterFormats.filter((format) => {
-        if (format === ext) return false;
         if (format === "png" && ext !== "png") return false;
         return true;
       });

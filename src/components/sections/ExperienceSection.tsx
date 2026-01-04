@@ -1,6 +1,7 @@
 import { useSelector } from "react-redux";
 import type { RootState } from "@/store/store";
 import { useState, useRef, useEffect } from "react";
+import TitleLayout from "../layout/TitleLayout";
 
 interface DetailsProps {
   title: string;
@@ -55,14 +56,13 @@ const ExperienceSection = () => {
   const list = data[currentLang] || [];
 
   const [openIndex, setOpenIndex] = useState<number>(0);
+  const title = " EXPERIENCE PRAGUE WITH COOLPASS BENEFITS";
 
   if (list.length === 0) return null;
 
   return (
     <section className="mt-10">
-      <h3 className="text-[#252c3e] uppercase text-[22px] leading-[130%] font-bold font-open-sans mb-7.5">
-        EXPERIENCE PRAGUE WITH COOLPASS BENEFITS
-      </h3>
+      <TitleLayout title={title} />
       <div className="flex gap-16.75 items-start">
         <div className="flex flex-col">
           {list.map((item, index) => (

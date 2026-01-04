@@ -3,6 +3,7 @@ import type { RootState } from "@/store/store";
 
 import { useWebpSupport } from "@/hooks/web/useWebpSupport";
 import { useBreakpoints } from "@/hooks/useBreakpoints";
+import TitleLayout from "../layout/TitleLayout";
 
 type CardBgFormat = "jpeg" | "webp";
 type DeviceType = "desktop" | "mobile";
@@ -16,30 +17,30 @@ interface CardBg {
 const cardBg: CardBg = {
   desktop: {
     jpeg: [
-      "/images/optimized/all_incl_1-all_inclusive-lg.jpeg",
-      "/images/optimized/all_incl_2-all_inclusive-lg.jpeg",
-      "/images/optimized/all_incl_3-all_inclusive-lg.jpeg",
-      "/images/optimized/all_incl_4-all_inclusive-lg.jpeg",
+      "/images/optimized/all_incl_4-lg.jpeg",
+      "/images/optimized/all_incl_3-lg.jpeg",
+      "/images/optimized/all_incl_2-lg.jpeg",
+      "/images/optimized/all_incl_1-lg.jpeg",
     ],
     webp: [
-      "/images/optimized/all_incl_1-all_inclusive-lg.webp",
-      "/images/optimized/all_incl_2-all_inclusive-lg.webp",
-      "/images/optimized/all_incl_3-all_inclusive-lg.webp",
-      "/images/optimized/all_incl_4-all_inclusive-lg.webp",
+      "/images/optimized/all_incl_4-lg.webp",
+      "/images/optimized/all_incl_3-lg.webp",
+      "/images/optimized/all_incl_2-lg.webp",
+      "/images/optimized/all_incl_1-lg.webp",
     ],
   },
   mobile: {
     jpeg: [
-      "/images/optimized/all_incl_1-all_inclusive-sm.jpeg",
-      "/images/optimized/all_incl_1-all_inclusive-sm.jpeg",
-      "/images/optimized/all_incl_3-all_inclusive-sm.jpeg",
-      "/images/optimized/all_incl_4-all_inclusive-sm.jpeg",
+      "/images/optimized/all_incl_4-sm.jpeg",
+      "/images/optimized/all_incl_3-sm.jpeg",
+      "/images/optimized/all_incl_2-sm.jpeg",
+      "/images/optimized/all_incl_1-sm.jpeg",
     ],
     webp: [
-      "/images/optimized/all_incl_1-all_inclusive-sm.webp",
-      "/images/optimized/all_incl_2-all_inclusive-sm.webp",
-      "/images/optimized/all_incl_3-all_inclusive-sm.webp",
-      "/images/optimized/all_incl_4-all_inclusive-sm.webp",
+      "/images/optimized/all_incl_4-sm.webp",
+      "/images/optimized/all_incl_3-sm.webp",
+      "/images/optimized/all_incl_2-sm.webp",
+      "/images/optimized/all_incl_1-sm.webp",
     ],
   },
 };
@@ -80,12 +81,12 @@ const All_InclusiveSection = () => {
   const device: DeviceType = isMobileLayout ? "mobile" : "desktop";
   const format: CardBgFormat = isWebpSupported ? "webp" : "jpeg";
 
+  const title = "ALL-INCLUSIVE OFFER FOR YOUR PRAGUE SIGHTSEEING";
+
   return (
     <section className="mt-10">
-      <h3 className="text-[#252c3e] uppercase text-[22px] leading-[130%] font-bold font-open-sans mb-7.5">
-        ALL-INCLUSIVE OFFER FOR YOUR PRAGUE SIGHTSEEING
-      </h3>
-      <div className="grid grid-cols-2 gap-5 ">
+      <TitleLayout title={title} />
+      <div className="grid grid-cols-2 gap-5 mb-12.5">
         {list.map((item, index) => (
           <CardLayout
             key={index}

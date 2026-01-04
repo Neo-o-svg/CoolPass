@@ -1,11 +1,11 @@
+import TitleLayout from "../layout/TitleLayout";
 import TopAttractionsSlider from "../sliders/TopAttractionsSlider";
 
 const TopAttrSection = () => {
+  const title = "TOP PRAGUE ATTRACTIONS INCLUDED IN COOLPASS";
   return (
     <section className="mt-10">
-      <h3 className="text-[#252c3e] uppercase text-[22px] leading-[130%] font-bold font-open-sans">
-        TOP PRAGUE ATTRACTIONS INCLUDED IN COOLPASS
-      </h3>
+      <TitleLayout title={title} />
       <TopAttractionsSlider />
     </section>
   );
