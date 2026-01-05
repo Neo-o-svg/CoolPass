@@ -119,7 +119,7 @@ const HowToSection = () => {
   const images = getCardImgs(device, format);
 
   return (
-    <section className="py-12">
+    <section className="pt-12">
       <TitleLayout title={title} />
 
       <div className="flex gap-8 justify-center flex-wrap mt-10 px-1">

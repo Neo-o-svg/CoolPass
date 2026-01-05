@@ -4,6 +4,7 @@ import attractionsReducer from "./attractionsSlice";
 import experienceReducer from "./experienceSlice";
 import all_inclusiveReducer from "./all_inclusiveSlice";
 import howToReducer from "./howToSlice";
+import newsReducer from "./newsSlice";
 
 export const store = configureStore({
   reducer: {
@@ -12,6 +13,7 @@ export const store = configureStore({
     experience: experienceReducer,
     all_inclusive: all_inclusiveReducer,
     howTo: howToReducer,
+    news: newsReducer,
   },
 });
 

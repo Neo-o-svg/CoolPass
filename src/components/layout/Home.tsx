@@ -5,6 +5,7 @@ import TopAttrSection from "../sections/TopAttrSection";
 import ExperienceSection from "../sections/ExperienceSection";
 import All_InclusiveSection from "../sections/All_InclusiveSection";
 import HowToSection from "../sections/HowToSection";
+import NewsSection from "../sections/NewsSection";
 
 export default function Home() {
   return (
@@ -14,8 +15,9 @@ export default function Home() {
       <div className="max-w-285">
         <TopAttrSection />
         <ExperienceSection />
-        <All_InclusiveSection />
+        <All_InclusiveSection/>                                                                                   
         <HowToSection />
+        <NewsSection/>
       </div>
     </div>
   );
