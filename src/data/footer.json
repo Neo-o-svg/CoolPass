@@ -1,0 +1,301 @@
+{
+  "en": {
+    "column1": [
+      "CoolPass / Prague Card",
+      "Using CoolPass",
+      "How You Save",
+      "Getting Your Pass",
+      "Sales & Collection Points",
+      "Customer Reviews"
+    ],
+    "column2": [
+      "ATTRACTIONS",
+      "Sightseeing Tours",
+      "Prague Areas",
+      "Closures & Notices",
+      "What's On",
+      "Contact Us"
+    ],
+    "column3": [
+      "FAQ",
+      "About Us",
+      "Terms and Conditions",
+      "Cancellation & Refund"
+    ],
+    "download_section": {
+      "download": "download",
+      "app_title": "Prague CoolPass App"
+    },
+    "news_section": {
+      "title": "NEWS & UPDATES",
+      "email_placeholder": "Enter your e–mail",
+      "subscribe": "Subscribe",
+      "copyright": {
+        "coolpass": "CoolPass 2020-2026",
+        "prague_card": "Prague Card 1992-2026",
+        "rights": "All rights reserved by Travel CoolPass Ltd. & CoolPass s.r.o."
+      }
+    }
+  },
+  "cs": {
+    "column1": [
+      "CoolPass / Prague Card",
+      "Používání CoolPass",
+      "Jak ušetříte",
+      "Získání vaší karty",
+      "Prodejní a výdejní místa",
+      "Recenze zákazníků"
+    ],
+    "column2": [
+      "ATRAKCE",
+      "Prohlídkové okruhy",
+      "Oblasti Prahy",
+      "Uzavírky a oznámení",
+      "Co se děje",
+      "Kontaktujte nás"
+    ],
+    "column3": [
+      "Často kladené dotazy",
+      "O nás",
+      "Obchodní podmínky",
+      "Storno a vrácení peněz"
+    ],
+    "download_section": {
+      "download": "stáhnout",
+      "app_title": "Aplikace Prague CoolPass"
+    },
+    "news_section": {
+      "title": "NOVINKY A AKTUALIZACE",
+      "email_placeholder": "Zadejte svůj e–mail",
+      "subscribe": "Odebírat",
+      "copyright": {
+        "coolpass": "CoolPass 2020-2026",
+        "prague_card": "Prague Card 1992-2026",
+        "rights": "Všechna práva vyhrazena společnostmi Travel CoolPass Ltd. & CoolPass s.r.o."
+      }
+    }
+  },
+  "de": {
+    "column1": [
+      "CoolPass / Prague Card",
+      "Nutzung von CoolPass",
+      "Wie Sie sparen",
+      "Erhalt Ihrer Karte",
+      "Verkaufs- und Abholstellen",
+      "Kundenbewertungen"
+    ],
+    "column2": [
+      "ATTRAKTIONEN",
+      "Stadtrundfahrten",
+      "Prager Bezirke",
+      "Schließungen & Bekanntmachungen",
+      "Aktuelles",
+      "Kontaktieren Sie uns"
+    ],
+    "column3": [
+      "Häufige Fragen",
+      "Über uns",
+      "Allgemeine Geschäftsbedingungen",
+      "Stornierung & Rückerstattung"
+    ],
+    "download_section": {
+      "download": "herunterladen",
+      "app_title": "Prague CoolPass App"
+    },
+    "news_section": {
+      "title": "NACHRICHTEN & AKTUALISIERUNGEN",
+      "email_placeholder": "Geben Sie Ihre E-Mail ein",
+      "subscribe": "Abonnieren",
+      "copyright": {
+        "coolpass": "CoolPass 2020-2026",
+        "prague_card": "Prague Card 1992-2026",
+        "rights": "Alle Rechte vorbehalten von Travel CoolPass Ltd. & CoolPass s.r.o."
+      }
+    }
+  },
+  "es": {
+    "column1": [
+      "CoolPass / Prague Card",
+      "Uso de CoolPass",
+      "Cómo Ahorrar",
+      "Obtención de su Pase",
+      "Puntos de Venta y Recogida",
+      "Opiniones de Clientes"
+    ],
+    "column2": [
+      "ATRACCIONES",
+      "Tours Turísticos",
+      "Zonas de Praga",
+      "Cierres y Avisos",
+      "Eventos",
+      "Contáctenos"
+    ],
+    "column3": [
+      "Preguntas Frecuentes",
+      "Sobre Nosotros",
+      "Términos y Condiciones",
+      "Cancelación y Reembolso"
+    ],
+    "download_section": {
+      "download": "descargar",
+      "app_title": "App Prague CoolPass"
+    },
+    "news_section": {
+      "title": "NOTICIAS Y ACTUALIZACIONES",
+      "email_placeholder": "Ingrese su correo electrónico",
+      "subscribe": "Suscribirse",
+      "copyright": {
+        "coolpass": "CoolPass 2020-2026",
+        "prague_card": "Prague Card 1992-2026",
+        "rights": "Todos los derechos reservados por Travel CoolPass Ltd. & CoolPass s.r.o."
+      }
+    }
+  },
+  "it": {
+    "column1": [
+      "CoolPass / Prague Card",
+      "Utilizzo di CoolPass",
+      "Come Risparmiare",
+      "Ricezione della tua Card",
+      "Punti Vendita e Ritiro",
+      "Recensioni dei Clienti"
+    ],
+    "column2": [
+      "ATTRAZIONI",
+      "Tour Turistici",
+      "Zone di Praga",
+      "Chiusure e Avvisi",
+      "Eventi",
+      "Contattaci"
+    ],
+    "column3": [
+      "FAQ",
+      "Chi Siamo",
+      "Termini e Condizioni",
+      "Cancellazione e Rimborso"
+    ],
+    "download_section": {
+      "download": "scarica",
+      "app_title": "App Prague CoolPass"
+    },
+    "news_section": {
+      "title": "NOTIZIE E AGGIORNAMENTI",
+      "email_placeholder": "Inserisci la tua e–mail",
+      "subscribe": "Iscriviti",
+      "copyright": {
+        "coolpass": "CoolPass 2020-2026",
+        "prague_card": "Prague Card 1992-2026",
+        "rights": "Tutti i diritti riservati da Travel CoolPass Ltd. & CoolPass s.r.o."
+      }
+    }
+  },
+  "fr": {
+    "column1": [
+      "CoolPass / Prague Card",
+      "Utilisation de CoolPass",
+      "Comment Économiser",
+      "Réception de votre Carte",
+      "Points de Vente et Retrait",
+      "Avis des Clients"
+    ],
+    "column2": [
+      "ATTRACTIONS",
+      "Visites Touristiques",
+      "Quartiers de Prague",
+      "Fermetures et Avis",
+      "Événements",
+      "Contactez-nous"
+    ],
+    "column3": [
+      "FAQ",
+      "À Propos",
+      "Conditions Générales",
+      "Annulation et Remboursement"
+    ],
+    "download_section": {
+      "download": "télécharger",
+      "app_title": "App Prague CoolPass"
+    },
+    "news_section": {
+      "title": "ACTUALITÉS ET MISES À JOUR",
+      "email_placeholder": "Entrez votre e–mail",
+      "subscribe": "S'abonner",
+      "copyright": {
+        "coolpass": "CoolPass 2020-2026",
+        "prague_card": "Prague Card 1992-2026",
+        "rights": "Tous droits réservés par Travel CoolPass Ltd. & CoolPass s.r.o."
+      }
+    }
+  },
+  "ru": {
+    "column1": [
+      "CoolPass / Prague Card",
+      "Использование CoolPass",
+      "Как сэкономить",
+      "Получение вашей карты",
+      "Пункты продажи и выдачи",
+      "Отзывы клиентов"
+    ],
+    "column2": [
+      "ДОСТОПРИМЕЧАТЕЛЬНОСТИ",
+      "Экскурсионные туры",
+      "Районы Праги",
+      "Закрытия и уведомления",
+      "События",
+      "Свяжитесь с нами"
+    ],
+    "column3": [
+      "Частые вопросы",
+      "О нас",
+      "Условия и положения",
+      "Отмена и возврат средств"
+    ],
+    "download_section": {
+      "download": "скачать",
+      "app_title": "Приложение Prague CoolPass"
+    },
+    "news_section": {
+      "title": "НОВОСТИ И ОБНОВЛЕНИЯ",
+      "email_placeholder": "Введите ваш e–mail",
+      "subscribe": "Подписаться",
+      "copyright": {
+        "coolpass": "CoolPass 2020-2026",
+        "prague_card": "Prague Card 1992-2026",
+        "rights": "Все права защищены Travel CoolPass Ltd. & CoolPass s.r.o."
+      }
+    }
+  },
+  "pl": {
+    "column1": [
+      "CoolPass / Prague Card",
+      "Korzystanie z CoolPass",
+      "Jak Oszczędzać",
+      "Odbieranie Karty",
+      "Punkty Sprzedaży i Odbioru",
+      "Opinie Klientów"
+    ],
+    "column2": [
+      "ATRAKCJE",
+      "Wycieczki Po Mieście",
+      "Dzielnice Pragi",
+      "Zamknięcia i Ogłoszenia",
+      "Wydarzenia",
+      "Skontaktuj się z nami"
+    ],
+    "column3": ["FAQ", "O nas", "Warunki i Zasady", "Anulowanie i Zwrot"],
+    "download_section": {
+      "download": "pobierz",
+      "app_title": "Aplikacja Prague CoolPass"
+    },
+    "news_section": {
+      "title": "WIADOMOŚCI I AKTUALIZACJE",
+      "email_placeholder": "Wprowadź swój e–mail",
+      "subscribe": "Subskrybuj",
+      "copyright": {
+        "coolpass": "CoolPass 2020-2026",
+        "prague_card": "Prague Card 1992-2026",
+        "rights": "Wszelkie prawa zastrzeżone przez Travel CoolPass Ltd. & CoolPass s.r.o."
+      }
+    }
+  }
+}

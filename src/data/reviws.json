@@ -1,0 +1,875 @@
+{
+  "common_words": {
+    "less": {
+      "en": "less",
+      "cs": "méně",
+      "de": "weniger",
+      "es": "menos",
+      "it": "meno",
+      "fr": "moins",
+      "ru": "меньше",
+      "pl": "mniej"
+    },
+    "more": {
+      "en": "more",
+      "cs": "více",
+      "de": "mehr",
+      "es": "más",
+      "it": "più",
+      "fr": "plus",
+      "ru": "больше",
+      "pl": "więcej"
+    }
+  },
+  "reviews": [
+    {
+      "translated_name": {
+        "en": "Kirsten",
+        "cs": "Kirsten",
+        "de": "Kirsten",
+        "es": "Kirsten",
+        "it": "Kirsten",
+        "fr": "Kirsten",
+        "ru": "Кирстен",
+        "pl": "Kirsten"
+      },
+      "translated_country": {
+        "en": "Netherlands",
+        "cs": "Nizozemsko",
+        "de": "Niederlande",
+        "es": "Países Bajos",
+        "it": "Paesi Bassi",
+        "fr": "Pays-Bas",
+        "ru": "Нидерланды",
+        "pl": "Holandia"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "July 20, 2025",
+        "cs": "20. července 2025",
+        "de": "20. Juli 2025",
+        "es": "20 de julio de 2025",
+        "it": "20 luglio 2025",
+        "fr": "20 juillet 2025",
+        "ru": "20 июля 2025 г.",
+        "pl": "20 lipca 2025"
+      },
+      "translations": {
+        "summary": {
+          "en": "Great Pass, very useful",
+          "cs": "Skvělý pas, velmi užitečný",
+          "de": "Großartige Passkarte, sehr nützlich",
+          "es": "Pase Genial, muy útil",
+          "it": "Pass Grande, molto utile",
+          "fr": "Passe Génial, très utile",
+          "ru": "Отличный пропуск, очень полезный",
+          "pl": "Świetny karnet, bardzo przydatny"
+        },
+        "full_text": {
+          "en": "We were very happy with the card! It's so easy to go to things you normally wouldn't, because you now have the card. Also you don't have to think every time \"do I want to pay to get in there?\", you just go in.",
+          "cs": "S kartou jsme byli velmi spokojeni! Je tak snadné jít na věci, na které byste normálně nešli, protože nyní máte kartu. Také nemusíte pokaždé přemýšlet \"chci platit, abych se tam dostal?\", prostě jdete dovnitř.",
+          "de": "Wir waren sehr zufrieden mit der Karte! Es ist so einfach, zu Dingen zu gehen, die man normalerweise nicht tun würde, потому что man jetzt die Karte hat. Außerdem muss man nicht jedes Mal darüber nachdenken \"möchte ich zahlen, um dort hineinzukommen?\", man geht einfach hinein.",
+          "es": "¡Estábamos muy contentos con la tarjeta! Es tan fácil ir a cosas a las que normalmente no irías, porque ahora tienes la tarjeta. Además, no tienes que pensar cada vez \"¿quiero pagar para entrar allí?\", simplemente entras.",
+          "it": "Siamo stati molto soddisfatti della card! È così fácil andare a cose a cui normalmente non andresti, perché ora hai la card. Inoltre non devi pensare ogni volta \"voglio pagare per entrare lì?\", semplicemente entri.",
+          "fr": "Nous étions très satisfaits de la carte ! C'est si facile d'aller à des choses auxquelles vous n'iriez normalement pas, car vous avez maintenant la carte. De plus, vous n'avez pas à réfléchir à chaque fois \"est-ce que je veux payer pour y entrer ?\", vous entrez simplement.",
+          "ru": "Мы были очень довольны картой! Теперь так легко пойти на то, на что обычно бы не пошли, потому что у вас теперь есть карта. Также вам не нужно каждый раз думать, \"хочу ли я заплатить, чтобы попасть туда?\", вы просто заходите.",
+          "pl": "Bardzo byliśmy zadowoleni z karty! Teraz tak łatwo jest pójść na rzeczy, na które normalnie byście nie poszli, bo macie kartę. Nie musicie też za każdym razem myśleć \"czy chcę zapłacić, żeby tam wejść?\", po prostu wchodzicie."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Enzo",
+        "cs": "Enzo",
+        "de": "Enzo",
+        "es": "Enzo",
+        "it": "Enzo",
+        "fr": "Enzo",
+        "ru": "Энцо",
+        "pl": "Enzo"
+      },
+      "translated_country": {
+        "en": "Italy",
+        "cs": "Itálie",
+        "de": "Italien",
+        "es": "Italia",
+        "it": "Italia",
+        "fr": "Italie",
+        "ru": "Италия",
+        "pl": "Włochy"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "November 2, 2023",
+        "cs": "2. listopadu 2023",
+        "de": "2. November 2023",
+        "es": "2 de noviembre de 2023",
+        "it": "2 novembre 2023",
+        "fr": "2 novembre 2023",
+        "ru": "2 ноября 2023 г.",
+        "pl": "2 listopada 2023"
+      },
+      "translations": {
+        "summary": {
+          "en": "Excellent organization",
+          "cs": "Vynikající organizace",
+          "de": "Ausgezeichnete Organisation",
+          "es": "Excelente organización",
+          "it": "Ottima organizzazione",
+          "fr": "Excellente organisation",
+          "ru": "Отличная организация",
+          "pl": "Doskonała organizacja"
+        },
+        "full_text": {
+          "en": "Excellent organization for the Prague CoolPass which was recognized by the various sites without any problems.",
+          "cs": "Vynikající organizace pro Prague CoolPass, který byl bez problémů uznán na různých místech.",
+          "de": "Ausgezeichnete Organisation für den Prague CoolPass, der von den verschiedenen Standorten problemlos anerkannt wurde.",
+          "es": "Excelente organización para el Prague CoolPass que fue reconocido por los distintos sitios sin ningún problema.",
+          "it": "Ottima organizzazione per il Prague CoolPass che è stato riconosciuto dai diversi siti senza il minimo problema.",
+          "fr": "Excellente organisation pour le Prague CoolPass qui a été reconnu par les différents sites sans le moindre problème.",
+          "ru": "Отличная организация для Prague CoolPass, который был признан на различных сайтах без малейших проблем.",
+          "pl": "Doskonała organizacja dla Prague CoolPass, który został rozpoznany na różnych stronach bez żadnych problemów."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Ivo",
+        "cs": "Ivo",
+        "de": "Ivo",
+        "es": "Ivo",
+        "it": "Ivo",
+        "fr": "Ivo",
+        "ru": "Иво",
+        "pl": "Ivo"
+      },
+      "translated_country": {
+        "en": "Bulgaria",
+        "cs": "Bulharsko",
+        "de": "Bulgarien",
+        "es": "Bulgaria",
+        "it": "Bulgaria",
+        "fr": "Bulgarie",
+        "ru": "Болгария",
+        "pl": "Bułgaria"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "November 2, 2025",
+        "cs": "2. listopadu 2025",
+        "de": "2. November 2025",
+        "es": "2 de noviembre de 2025",
+        "it": "2 novembre 2025",
+        "fr": "2 novembre 2025",
+        "ru": "2 ноября 2025 г.",
+        "pl": "2 listopada 2025"
+      },
+      "translations": {
+        "summary": {
+          "en": "Best option for active travellers",
+          "cs": "Nejlepší volba pro aktivní cestovatele",
+          "de": "Beste Option für aktive Reisende",
+          "es": "Mejor opción para viajeros activos",
+          "it": "Migliore opzione per viaggiatori attivi",
+          "fr": "Meilleure option pour les voyageurs actifs",
+          "ru": "Лучший вариант для активных путешественников",
+          "pl": "Najlepsza opcja dla aktywnych podróżników"
+        },
+        "full_text": {
+          "en": "The tour was excellent. The best option for active travellers",
+          "cs": "Prohlídka byla vynikající. Nejlepší volba pro aktivní cestovatele.",
+          "de": "Die Tour war ausgezeichnet. Die beste Option für aktive Reisende.",
+          "es": "El recorrido fue excelente. La mejor opción para viajeros activos.",
+          "it": "Il tour è stato eccellente. La migliore opzione per i viaggiatori attivi.",
+          "fr": "La visite était excellente. La meilleure option pour les voyageurs actifs.",
+          "ru": "Тур был отличным. Лучший вариант для активных путешественников.",
+          "pl": "Wycieczka była doskonała. Najlepsza opcja dla aktywnych podróżników."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Javier",
+        "cs": "Javier",
+        "de": "Javier",
+        "es": "Javier",
+        "it": "Javier",
+        "fr": "Javier",
+        "ru": "Хавьер",
+        "pl": "Javier"
+      },
+      "translated_country": {
+        "en": "Spain",
+        "cs": "Španělsko",
+        "de": "Spanien",
+        "es": "España",
+        "it": "Spagna",
+        "fr": "Espagne",
+        "ru": "Испания",
+        "pl": "Hiszpania"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "February 22, 2023",
+        "cs": "22. února 2023",
+        "de": "22. Februar 2023",
+        "es": "22 de febrero de 2023",
+        "it": "22 febbraio 2023",
+        "fr": "22 février 2023",
+        "ru": "22 февраля 2023 г.",
+        "pl": "22 lutego 2023"
+      },
+      "translations": {
+        "summary": {
+          "en": "Highly Recommended",
+          "cs": "Velmi doporučuji",
+          "de": "Sehr empfehlenswert",
+          "es": "Muy Recomendable",
+          "it": "Molto raccomandato",
+          "fr": "Très recommandé",
+          "ru": "Очень рекомендую",
+          "pl": "Bardzo polecam"
+        },
+        "full_text": {
+          "en": "Adding up the ticket prices for all the attractions we visited would have cost us almost double what the card costs. Highly recommended. However, be careful with the closing hours of some attractions.",
+          "cs": "Sečtením cen vstupenek pro všechny atrakce, které jsme navštívili, by nás to stálo téměř dvojnásobek toho, co stojí karta. Velmi doporučuji. Ale pozor na zavírací dobu některých atrakcí.",
+          "de": "Wenn wir die Ticketpreise für alle Attraktionen, die wir besucht haben, zusammenzählen, hätte es uns fast das Doppelte dessen gekostet, was die Karte kostet. Sehr empfehlenswert. Allerdings, achten Sie auf die Schließzeiten einiger Attraktionen.",
+          "es": "Sumando el precio de las entradas de todas las atracciones donde entramos nos habría salido por prácticamente el doble de lo que cuesta la tarjeta. Muy recomendable. Eso sí, cuidado con los horarios de cierre de algunas atracciones.",
+          "it": "Sommando il prezzo dei biglietti di tutte le attrazioni que abbiamo visitato, ci sarebbe costato quasi il doppio della carta. Molto raccomandato. Però, attenzione agli orari di chiusura di alcune attrazioni.",
+          "fr": "En additionnant le prix des billets pour toutes les attractions que nous avons visitées, cela nous aurait coûté presque le double du prix de la carte. Très recommandé. Однако, attention aux heures de fermeture de certaines attractions.",
+          "ru": "Если сложить цены билетов на все достопримечательности, которые мы посетили, это обошлось бы нам почти вдвое дороже, чем стоимость карты. Очень рекомендую. Однако, будьте внимательны к времени закрытия некоторых достопримечательностей.",
+          "pl": "Zsumowanie cen biletów na wszystkie atrakcje, które odwiedziliśmy, kosztowałoby nas prawie dwa razy tyle, co karta. Bardzo polecam. Ale uważaj na godziny zamknięcia niektórych atrakcji."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Dominique",
+        "cs": "Dominique",
+        "de": "Dominique",
+        "es": "Dominique",
+        "it": "Dominique",
+        "fr": "Dominique",
+        "ru": "Доминик",
+        "pl": "Dominique"
+      },
+      "translated_country": {
+        "en": "France",
+        "cs": "Francie",
+        "de": "Frankreich",
+        "es": "Francia",
+        "it": "Francia",
+        "fr": "France",
+        "ru": "Франция",
+        "pl": "Francja"
+      },
+      "rating": 4,
+      "translated_date": {
+        "en": "June 4, 2022",
+        "cs": "4. června 2022",
+        "de": "4. Juni 2022",
+        "es": "4 de junio de 2022",
+        "it": "4 giugno 2022",
+        "fr": "4 juin 2022",
+        "ru": "4 июня 2022 г.",
+        "pl": "4 czerwca 2022"
+      },
+      "translations": {
+        "summary": {
+          "en": "Very Practical",
+          "cs": "Velmi praktické",
+          "de": "Sehr praktisch",
+          "es": "Muy práctico",
+          "it": "Molto pratico",
+          "fr": "Très pratique",
+          "ru": "Очень практично",
+          "pl": "Bardzo praktyczne"
+        },
+        "full_text": {
+          "en": "Very practical offers great possibilities. The boat trip and the bus tour are very good for an overview of the city before planning the visits by locating the districts.",
+          "cs": "Velmi praktické nabízí skvělé možnosti. Plavba lodí a prohlídka autobusem jsou velmi dobré pro získání přehledu o městě před plánováním návštěv podle lokalizace čtvrtí.",
+          "de": "Sehr praktisch, bietet großartige Möglichkeiten. Die Bootsfahrt und die Bustour sind sehr gut für einen Überblick über die Stadt, bevor man die Besuche durch die Lokalisierung der Stadtteile plant.",
+          "es": "Muy práctico ofrece grandes posibilidades. El viaje en barco y el recorrido en autobús son muy buenos para tener una visión general de la ciudad antes de planificar las visitas ubicando los distritos.",
+          "it": "Molto pratico offre grandi possibilità. Il giro in barca e il tour in autobus sono molto buoni per una panoramica della città prima di pianificare le visite individuando i quartieri.",
+          "fr": "Très pratique offre de grandes possibilités. La croisière en bateau et la visite en bus sont très bonnes pour avoir une vue d'ensemble de la ville avant de planifier les visites en localisant les quartiers.",
+          "ru": "Очень практично, предлагает большие возможности. Прогулка на лодке и автобусная экскурсия очень хороши для общего ознакомления с городом перед планированием посещений по районам.",
+          "pl": "Bardzo praktyczne oferuje duże możliwości. Rejs statkiem i wycieczka autobusowa są bardzo dobre do ogólnego zapoznania się z miastem przed zaplanowaniem wizyt zlokalizowanych w dzielnicach."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Svetlana",
+        "cs": "Světlana",
+        "de": "Svetlana",
+        "es": "Svetlana",
+        "it": "Svetlana",
+        "fr": "Svetlana",
+        "ru": "Светлана",
+        "pl": "Swietłana"
+      },
+      "translated_country": {
+        "en": "Russia",
+        "cs": "Rusko",
+        "de": "Russland",
+        "es": "Rusia",
+        "it": "Russia",
+        "fr": "Russie",
+        "ru": "Россия",
+        "pl": "Rosja"
+      },
+      "rating": 3,
+      "translated_date": {
+        "en": "May 1, 2019",
+        "cs": "1. května 2019",
+        "de": "1. Mai 2019",
+        "es": "1 de mayo de 2019",
+        "it": "1 maggio 2019",
+        "fr": "1er mai 2019",
+        "ru": "1 мая 2019 г.",
+        "pl": "1 maja 2019"
+      },
+      "translations": {
+        "summary": {
+          "en": "Good, but",
+          "cs": "Dobré, ale",
+          "de": "Gut, aber",
+          "es": "Bueno, pero",
+          "it": "Buono, ma",
+          "fr": "Bon, mais",
+          "ru": "Хорошо, но",
+          "pl": "Dobrze, ale"
+        },
+        "full_text": {
+          "en": "Convenient thing for visiting museums, but as it turned out, the description on the official website is rarely updated and not completely. Some museums did not work. Public transport and many other interesting places are not included in the card.",
+          "cs": "Pohodlná věc pro návštěvu muzeí, ale jak se ukázalo, popis na oficiálních stránkách je zřídka aktualizován a ne úplně. Některá muzea nefungovala. Veřejná doprava a mnoho dalších zajímavých míst není v kartě zahrnuto.",
+          "de": "Praktische Sache für Museumsbesuche, aber wie sich herausstellte, wird die Beschreibung auf der offiziellen Website selten und nicht vollständig aktualisiert. Einige Museen funktionierten nicht. Öffentlicher Nahverkehr und viele andere interessante Orte sind in der Karte nicht enthalten.",
+          "es": "Algo conveniente para visitar museos, pero resultó que la descripción en el sitio web oficial rara vez se actualiza y no por completo. Algunos museos no funcionaban. El transporte público y muchos otros lugares interesantes no están incluidos en la tarjeta.",
+          "it": "Cosa comoda per visitare i musei, ma come è risultato, la descrizione sul sito ufficiale è raramente aggiornata e not completamente. Alcuni musei non funzionavano. Il trasporto pubblico e molti altri luoghi interessanti non sono inclusi nella card.",
+          "fr": "Chose pratique pour visiter les musées, mais il s'est avéré que la description sur le site officiel est rarement mise à jour et pas complètement. Certains musées ne fonctionnaient pas. Les transports en commun et de nombreux autres lieux intéressants ne sont pas inclus dans la carte.",
+          "ru": "Удобная вещь для посещения музеев, но, как оказалось, описание на официальном сайте редко обновляется и не полностью. Некоторые музеи не работали. Общественный транспорт и многие другие интересные места не включены в карту.",
+          "pl": "Wygodna rzecz do zwiedzania muzeów, ale jak się okazało, opis na oficjalnej stronie jest rzadko aktualizowany i nie w całości. Niektóre muzea nie działały. Transport publiczny i wiele innych interesujących miejsc nie jest objętych kartą."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Eva",
+        "cs": "Eva",
+        "de": "Eva",
+        "es": "Eva",
+        "it": "Eva",
+        "fr": "Eva",
+        "ru": "Ева",
+        "pl": "Ewa"
+      },
+      "translated_country": {
+        "en": "Spain",
+        "cs": "Španělsko",
+        "de": "Spanien",
+        "es": "España",
+        "it": "Spagna",
+        "fr": "Espagne",
+        "ru": "Испания",
+        "pl": "Hiszpania"
+      },
+      "rating": 4,
+      "translated_date": {
+        "en": "August 25, 2022",
+        "cs": "25. srpna 2022",
+        "de": "25. August 2022",
+        "es": "25 de agosto de 2022",
+        "it": "25 agosto 2022",
+        "fr": "25 août 2022",
+        "ru": "25 августа 2022 г.",
+        "pl": "25 sierpnia 2022"
+      },
+      "translations": {
+        "summary": {
+          "en": "Definitely economical",
+          "cs": "Rozhodně ekonomické",
+          "de": "Zweifellos wirtschaftlich",
+          "es": "Económica sin duda",
+          "it": "Senza dubbio economica",
+          "fr": "Économique sans aucun doute",
+          "ru": "Безусловно экономично",
+          "pl": "Zdecydowanie ekonomiczne"
+        },
+        "full_text": {
+          "en": "The Prague card is definitely more economical than paying for things separately. I recommend it. It generally speeds up access to attractions but it's a bit cumbersome at times because to enter each site you have to exchange the coupon for the ticket.",
+          "cs": "Prague card je rozhodně ekonomičtější než platit za věci zvlášť. Doporučuji ji. Obecně urychluje přístup k atrakcím, ale je to někdy trochu obtížné, protože pro vstup na každé místo musíte vyměnit kupón za vstupenku.",
+          "de": "Die Prague Card ist definitiv wirtschaftlicher als die getrennte Bezahlung. Ich empfehle sie. Sie beschleunigt im Allgemeinen den Zugang zu Attraktionen, ist aber manchmal etwas umständlich, weil man für den Eintritt in jede Stätte den Gutschein gegen ein Ticket eintauschen muss.",
+          "es": "La Prague card es más económica sin duda que pagar por separado las cosas. La recomiendo. Agiliza en general el acceso a las atracciones pero es un poco pesado a veces porque para entrar en cada sitio tienes que cambiar el cupón por la entrada.",
+          "it": "La Prague card è senza dubbio più economica che pagare le cose separatamente. La consiglio. In generale accelera l'accesso alle attrazioni ma a volte è un po' pesante perché per entrare in ogni sito devi scambiare il coupon con il biglietto.",
+          "fr": "La Prague card est sans aucun doute plus économique que de payer les choses séparément. Je la recommande. Elle accélère generalmente l'accès aux attractions mais c'est parfois un peu fastidieux car pour entrer sur chaque site, vous devez échanger le coupon contre le billet.",
+          "ru": "Prague card определенно более экономична, чем оплата всего по отдельности. Рекомендую. В целом она ускоряет доступ к достопримечательностям, но иногда немного громоздка, потому что для входа на каждый объект нужно обменять купон на билет.",
+          "pl": "Karta Prague jest zdecydowanie bardziej ekonomiczna niż płacenie za rzeczy osobno. Polecam ją. Ogólnie przyspiesza dostęp do atrakcji, ale czasami jest trochę uciążliwa, ponieważ aby wejść na każdą stronę, musisz wymienić kupon na bilet."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Marica",
+        "cs": "Marica",
+        "de": "Marica",
+        "es": "Marica",
+        "it": "Marica",
+        "fr": "Marica",
+        "ru": "Марица",
+        "pl": "Marica"
+      },
+      "translated_country": {
+        "en": "Italy",
+        "cs": "Itálie",
+        "de": "Italien",
+        "es": "Italia",
+        "it": "Italia",
+        "fr": "Italie",
+        "ru": "Италия",
+        "pl": "Włochy"
+      },
+      "rating": 4,
+      "translated_date": {
+        "en": "September 6, 2022",
+        "cs": "6. září 2022",
+        "de": "6. September 2022",
+        "es": "6 de septiembre de 2022",
+        "it": "6 settembre 2022",
+        "fr": "6 septembre 2022",
+        "ru": "6 сентября 2022 г.",
+        "pl": "6 września 2022"
+      },
+      "translations": {
+        "summary": {
+          "en": "happy to have purchased this card",
+          "cs": "ráda, že jsem si koupila tuto kartu",
+          "de": "glücklich, diese Karte gekauft zu haben",
+          "es": "feliz de haber comprado esta tarjeta",
+          "it": "felice di aver acquistato questa card",
+          "fr": "heureux d'avoir acheté cette carte",
+          "ru": "рад, что купил эту карту",
+          "pl": "szczęśliwy, że kupiłam tę kartę"
+        },
+        "full_text": {
+          "en": "I am happy to have purchased this card, so I can easily access many places of interest even if not all, and it also includes some particular activities like a boat tour or bus tour.",
+          "cs": "Jsem ráda, že jsem si koupila tuto kartu, takže mohu snadno přistupovat k mnoha zajímavým místům, i když ne ke všem, a také zahrnuje některé konkrétní aktivity, jako je prohlídka lodí nebo autobusem.",
+          "de": "Ich bin glücklich, diese Karte gekauft zu haben, so dass ich leicht auf viele Sehenswürdigkeiten zugreifen kann, auch wenn nicht auf alle, und sie beinhaltet auch einige besondere Aktivitäten wie eine Bootstour oder Bustour.",
+          "es": "Estoy feliz de haber comprado esta tarjeta, para poder acceder fácilmente a muchos lugares de interés aunque not a todos, y además incluye alguna actividad particular como un recorrido en barco o en autobús.",
+          "it": "Sono felice di aver acquistato questa card, così da poter accedere facilmente a tantissimi posti di interesse anche se non a tutti e in più presenta anche qualche attività particolare come un tour in barca o in bus.",
+          "fr": "Je suis heureux d'avoir acheté cette carte, pour pouvoir accéder facilement à de nombreux lieux d'intérêt même si pas à tous, et elle propose également quelques activités particulières comme une croisière en bateau ou une visite en bus.",
+          "ru": "Я рада, что купила эту карту, так как могу легко получить доступ ко многим интересным местам, даже если не ко всем, и она также включает некоторые особые мероприятия, такие как экскурсия на лодке или автобусная экскурсия.",
+          "pl": "Jestem szczęśliwa, że kupiłam tę kartę, dzięki czemu mogę łatwo uzyskać dostęp do wielu interesujących miejsc, nawet jeśli nie do wszystkich, a także obejmuje ona niektóre szczególne aktywności, takie jak rejs statkiem lub wycieczka autobusowa."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Alison",
+        "cs": "Alison",
+        "de": "Alison",
+        "es": "Alison",
+        "it": "Alison",
+        "fr": "Alison",
+        "ru": "Элисон",
+        "pl": "Alison"
+      },
+      "translated_country": {
+        "en": "Italy",
+        "cs": "Itálie",
+        "de": "Italien",
+        "es": "Italia",
+        "it": "Italia",
+        "fr": "Italie",
+        "ru": "Италия",
+        "pl": "Włochy"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "August 31, 2021",
+        "cs": "31. srpna 2021",
+        "de": "31. August 2021",
+        "es": "31 de agosto de 2021",
+        "it": "31 agosto 2021",
+        "fr": "31 août 2021",
+        "ru": "31 августа 2021 г.",
+        "pl": "31 sierpnia 2021"
+      },
+      "translations": {
+        "summary": {
+          "en": "Magnificent experience",
+          "cs": "Nádherný zážitek",
+          "de": "Großartige Erfahrung",
+          "es": "Magnífica experiencia",
+          "it": "Magnifica esperienza",
+          "fr": "Magnifique expérience",
+          "ru": "Великолепный опыт",
+          "pl": "Wspaniałe doświadczenie"
+        },
+        "full_text": {
+          "en": "Magnificent experience, we walked a lot, we saw many things that without the card we probably would have skipped. Public transport is very convenient, it's a pity they are not included in the 48-hour card, you have to purchase them separately.",
+          "cs": "Nádherný zážitek, hodně jsme chodili, viděli jsme mnoho věcí, které bychom bez karty pravděpodobně vynechali. Veřejná doprava je velmi pohodlná, škoda, že nejsou zahrnuty v 48hodinové kartě, musíte si je zakoupit zvlášť.",
+          "de": "Großartige Erfahrung, wir sind sehr viel gelaufen, wir haben viele Dinge gesehen, die wir ohne die Karte wahrscheinlich ausgelassen hätten. Der öffentliche Nahverkehr ist sehr bequem, schade, dass sie nicht in der 48-Stunden-Karte enthalten sind, man muss sie separat kaufen.",
+          "es": "Magnífica experiencia, caminamos muchísimo, vimos muchas cosas que sin la tarjeta probablemente habríamos descartado. El transporte público es muy cómodo, lástima que no estén incluidos en la tarjeta de 48 horas, hay que comprarlos por separado.",
+          "it": "Magnifica esperienza, abbiamo camminato tantissimo, abbiamo visto tante cose che senza la card probabilmente avremmo scartato. I mezzi pubblici sono molto comodi, peccato non siano inclusi nella card di 48 ore, bisogna acquistarli a parte.",
+          "fr": "Magnifique expérience, nous avons beaucoup marché, nous avons vu beaucoup de choses que sans la carte nous aurions probablement écartées. Les transports en commun sont très pratiques, dommage qu'ils ne soient pas inclus dans la carte de 48 heures, il faut les acheter séparément.",
+          "ru": "Великолепный опыт, мы много ходили, увидели много вещей, которые без карты, вероятно, пропустили бы. Общественный транспорт очень удобен, жаль, что он не включен в 48-часовую карту, его нужно покупать отдельно.",
+          "pl": "Wspaniałe doświadczenie, dużo chodziliśmy, zobaczyliśmy wiele rzeczy, których bez karty prawdopodobnie byśmy pominęli. Transport publiczny jest bardzo wygodny, szkoda, że nie jest objęty 48-godzinną kartą, trzeba go kupować osobno."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Marina",
+        "cs": "Marina",
+        "de": "Marina",
+        "es": "Marina",
+        "it": "Marina",
+        "fr": "Marina",
+        "ru": "Марина",
+        "pl": "Marina"
+      },
+      "translated_country": {
+        "en": "Germany",
+        "cs": "Německo",
+        "de": "Deutschland",
+        "es": "Alemania",
+        "it": "Germania",
+        "fr": "Allemagne",
+        "ru": "Германия",
+        "pl": "Niemcy"
+      },
+      "rating": 4,
+      "translated_date": {
+        "en": "September 30, 2023",
+        "cs": "30. září 2023",
+        "de": "30. September 2023",
+        "es": "30 de septiembre de 2023",
+        "it": "30 settembre 2023",
+        "fr": "30 septembre 2023",
+        "ru": "30 сентября 2023 г.",
+        "pl": "30 września 2023"
+      },
+      "translations": {
+        "summary": {
+          "en": "A good insight into Prague's history",
+          "cs": "Dobrý náhled do historie Prahy",
+          "de": "Einen gutes Einblick in die Geschichte Prags",
+          "es": "Una buena perspectiva de la historia de Praga",
+          "it": "Una buona panoramica sulla storia di Praga",
+          "fr": "Un bon aperçu de l'histoire de Prague",
+          "ru": "Хорошее представление об истории Праги",
+          "pl": "Dobry wgląd w historię Pragi"
+        },
+        "full_text": {
+          "en": "So we had the cool pass for 2 days, everything went smoothly and we were able to see a lot. Many attractions are included in the pass and thus you get a good insight into Prague's history.",
+          "cs": "Takže jsme měli cool pas na 2 dny, vše proběhlo hladce a mohli jsme toho hodně vidět. Mnoho atrakcí je v pasu zahrnuto, a tak získáte dobrý náhled do historie Prahy.",
+          "de": "Also wir hatten den cool pass für 2 Tage, alles hat reibungslos geklappt und wir konnten sehr viel sehen. Viele Attraktionen sind im Pass enthalten und somit bekommt man einen guten Einblick in die Geschichte Prags.",
+          "es": "Así que tuvimos el cool pass por 2 días, todo funcionó sin problemas y pudimos ver mucho. Muchas atracciones están incluidas en el pase y así obtienes una buena perspectiva de la historia de Praga.",
+          "it": "Quindi abbiamo avuto il cool pass per 2 giorni, tutto è andato liscio e abbiamo potuto vedere molto. Molte attrazioni sono incluse nel pass e quindi si ottiene una buona panoramica sulla storia di Praga.",
+          "fr": "Donc nous avons eu le cool pass pour 2 jours, tout s'est déroulé sans problème et nous avons pu voir beaucoup de choses. De nombreuses attractions sont incluses dans le pass et ainsi vous obtenez un bon aperçu de l'histoire de Prague.",
+          "ru": "Итак, у нас был cool pass на 2 дня, все прошло гладко, и мы смогли многое увидеть. Многие достопримечательности включены в пропуск, и таким образом вы получаете хорошее представление об истории Праги.",
+          "pl": "Więc mieliśmy cool pass na 2 dni, wszystko poszło gładko i mogliśmy wiele zobaczyć. Wiele atrakcji jest wliczonych w karnet, więc dostajesz dobry wgląd w historię Pragi."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Sofia",
+        "cs": "Sofia",
+        "de": "Sofia",
+        "es": "Sofia",
+        "it": "Sofia",
+        "fr": "Sofia",
+        "ru": "София",
+        "pl": "Zofia"
+      },
+      "translated_country": {
+        "en": "Portugal",
+        "cs": "Portugalsko",
+        "de": "Portugal",
+        "es": "Portugal",
+        "it": "Portogallo",
+        "fr": "Portugal",
+        "ru": "Португалия",
+        "pl": "Portugalia"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "November 10, 2022",
+        "cs": "10. listopadu 2022",
+        "de": "10. November 2022",
+        "es": "10 de noviembre de 2022",
+        "it": "10 novembre 2022",
+        "fr": "10 novembre 2022",
+        "ru": "10 ноября 2022 г.",
+        "pl": "10 listopada 2022"
+      },
+      "translations": {
+        "summary": {
+          "en": "It pays off immensely",
+          "cs": "To se nesmírně vyplatí",
+          "de": "Es lohnt sich enorm",
+          "es": "Compensa inmensamente",
+          "it": "Ripaga immensamente",
+          "fr": "Cela paie énormément",
+          "ru": "Это невероятно окупается",
+          "pl": "Niesamowicie się opłaca"
+        },
+        "full_text": {
+          "en": "For those planning to visit the main points of Prague, it pays off immensely! In addition to having the experience of a 2-hour bus trip and a boat trip to observe the landscapes, we were able to visit several museums without additional costs.",
+          "cs": "Pro ty, kteří plánují navštívit hlavní body Prahy, se to nesmírně vyplatí! Kromě toho, že máte zkušenost s 2hodinovou cestou autobusem a výletem lodí k pozorování krajiny, jsme mohli navštívit několik muzeí bez dalších nákladů.",
+          "de": "Für diejenigen, die die wichtigsten Punkte Prags besuchen möchten, lohnt es sich enorm! Neben der Erfahrung einer 2-stündigen Busfahrt und einer Bootsfahrt zur Beobachtung der Landschaften konnten wir mehrere Museen ohne zusätzliche Kosten besuchen.",
+          "es": "¡Para quienes planean visitar los puntos principales de Praga, compensa inmensamente! Además de tener la experiencia de un viaje en autobús de 2 horas y un viaje en barco para observar los paisajes, pudimos visitar varios museos sin costos adicionales.",
+          "it": "Per chi pianifica di visitare i punti principali di Praga, ripaga immensamente! Oltre ad avere l'esperienza di un viaggio in autobus di 2 ore e un viaggio in barca per osservare i paesaggi, abbiamo potuto visitare diversi musei senza costi aggiuntivi.",
+          "fr": "Pour ceux qui prévoient de visiter les principaux points de Prague, cela paie énormément ! En plus de vivre l'expérience d'un voyage en bus de 2 heures et d'une croisière en bateau pour observer les paysages, nous avons pu visiter plusieurs musées sans frais supplémentaires.",
+          "ru": "Тем, кто планирует посетить основные достопримечательности Праги, это невероятно окупается! Помимо опыта 2-часовой поездки на автобусе и прогулки на лодке для наблюдения за пейзажами, мы смогли посетить несколько музеев без дополнительных затрат.",
+          "pl": "Dla tych, którzy planują odwiedzić główne punkty Pragi, niesamowicie się to opłaca! Oprócz doświadczenia 2-godzinnej podróży autobusem i rejsu łodzią, aby obserwować krajobrazy, mogliśmy zwiedzić kilka muzeów bez dodatkowych kosztów."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Christine",
+        "cs": "Christine",
+        "de": "Christine",
+        "es": "Christine",
+        "it": "Christine",
+        "fr": "Christine",
+        "ru": "Кристина",
+        "pl": "Christine"
+      },
+      "translated_country": {
+        "en": "United Kingdom",
+        "cs": "Spojené království",
+        "de": "Vereinigtes Königreich",
+        "es": "Reino Unido",
+        "it": "Regno Unito",
+        "fr": "Royaume-Uni",
+        "ru": "Великобритания",
+        "pl": "Wielka Brytania"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "February 25, 2022",
+        "cs": "25. února 2022",
+        "de": "25. Februar 2022",
+        "es": "25 de febrero de 2022",
+        "it": "25 febbraio 2022",
+        "fr": "25 février 2022",
+        "ru": "25 февраля 2022 г.",
+        "pl": "25 lutego 2022"
+      },
+      "translations": {
+        "summary": {
+          "en": "Convenient app to get around",
+          "cs": "Pohodlná aplikace pro pohyb po městě",
+          "de": "Praktische App zum Herumkommen",
+          "es": "Aplicación conveniente para moverse",
+          "it": "App comoda per muoversi",
+          "fr": "Application pratique pour se déplacer",
+          "ru": "Удобное приложение для передвижения",
+          "pl": "Wygodna aplikacja do poruszania się"
+        },
+        "full_text": {
+          "en": "We really thought the Prague Card was great. You can use the 'PragueCoolPass' app and it shows you where you can use the card. We did loads of things we wouldn't have done without the card.",
+          "cs": "Opravdu jsme si mysleli, že Prague Card je skvělá. Můžete použít aplikaci 'PragueCoolPass' a ta vám ukáže, kde můžete kartu použít. Udělali jsme spoustu věcí, které bychom bez karty neudělali.",
+          "de": "Wir fanden die Prague Card wirklich toll. Sie können die 'PragueCoolPass'-App verwenden und sie zeigt Ihnen, wo Sie die Karte verwenden können. Wir haben eine Menge Dinge getan, die wir ohne die Karte nicht getan hätten.",
+          "es": "Realmente pensamos que la Prague Card era genial. Puedes usar la aplicación 'PragueCoolPass' y te muestra dónde puedes usar la tarjeta. Hicimos un montón de cosas que no habríamos hecho sin la tarjeta.",
+          "it": "Abbiamo davvero pensato che la Prague Card fosse fantastica. Puoi usare l'app 'PragueCoolPass' e ti mostra dove puoi usare la card. Abbiamo fatto un sacco di cose que non avremmo fatto senza la card.",
+          "fr": "Nous avons vraiment pensé que la Prague Card était géniale. Vous pouvez utiliser l'application 'PragueCoolPass' et elle vous montre où vous pouvez utiliser la carte. Nous avons fait beaucoup de choses que nous n'aurions pas faites sans la carte.",
+          "ru": "Мы действительно думали, что Prague Card великолепна. Вы можете использовать приложение 'PragueCoolPass', и оно показывает, где можно использовать карту. Мы сделали кучу вещей, которые не сделали бы без карты.",
+          "pl": "Naprawdę uważaliśmy, że karta Prague Card jest świetna. Możesz użyć aplikacji 'PragueCoolPass' i pokazuje ona, gdzie możesz użyć karty. Zrobiliśmy mnóstwo rzeczy, których nie zrobilibyśmy bez karty."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Agnes",
+        "cs": "Agnes",
+        "de": "Agnes",
+        "es": "Agnes",
+        "it": "Agnes",
+        "fr": "Agnes",
+        "ru": "Агнес",
+        "pl": "Agnieszka"
+      },
+      "translated_country": {
+        "en": "Netherlands",
+        "cs": "Nizozemsko",
+        "de": "Niederlande",
+        "es": "Países Bajos",
+        "it": "Paesi Bassi",
+        "fr": "Pays-Bas",
+        "ru": "Нидерланды",
+        "pl": "Holandia"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "May 21, 2024",
+        "cs": "21. května 2024",
+        "de": "21. Mai 2024",
+        "es": "21 de mayo de 2024",
+        "it": "21 maggio 2024",
+        "fr": "21 mai 2024",
+        "ru": "21 мая 2024 г.",
+        "pl": "21 maja 2024"
+      },
+      "translations": {
+        "summary": {
+          "en": "Plenty of choices for all ages",
+          "cs": "Spousta možností pro všechny věkové kategorie",
+          "de": "Viele Möglichkeiten für toutes les âges",
+          "es": "Muchas opciones para todas las edades",
+          "it": "Tante scelte per tutte le età",
+          "fr": "Beaucoup de choix pour tous les âges",
+          "ru": "Множество вариантов для всех возрастов",
+          "pl": "Mnóstwo opcji dla wszystkich grup wiekowych"
+        },
+        "full_text": {
+          "en": "We had a wonderful trip, plenty of choices of fun things to do for all ages ..easy access to all the attractions..worth it if you do more then one attraction a day",
+          "cs": "Měli jsme skvělý výlet, spoustu možností zábavných věcí pro všechny věkové kategorie...snadný přístup ke všem atrakcím...stojí to za to, pokud navštívíte více než jednu atrakci denně.",
+          "de": "Wir hatten eine wunderbare Reise, viele Möglichkeiten für lustige Aktivitäten für alle Altersgruppen... einfacher Zugang zu allen Attraktionen... es lohnt sich, wenn Sie mehr als eine Attraktion pro Tag besuchen.",
+          "es": "Tuvimos un viaje maravilloso, muchas opciones de cosas divertidas para hacer para todas las edades... fácil acceso a todas las atracciones... vale la pena si haces más de una atracción al día.",
+          "it": "Abbiamo fatto un viaggio meraviglioso, tante scelte di cose divertenti da fare per tutte le età... facile accesso a tutte le attrazioni... ne vale la pena se fai più di un'attrazione al giorno.",
+          "fr": "Nous avons eu un merveilleux voyage, beaucoup de choix d'activités amusantes pour tous les âges... accès facile à toutes les attractions... cela vaut le coup si vous faites plus d'une attraction par jour.",
+          "ru": "У нас была замечательная поездка, множество вариантов развлечений для всех возрастов... легкий доступ ко всем достопримечательностям... стоит того, если вы посещаете более одной достопримечательности в день.",
+          "pl": "Mieliśmy wspaniałą podróż, mnóstwo wyborów ciekawych rzeczy do zrobienia dla wszystkich grup wiekowych... łatwy dostęp do wszystkich atrakcji... warto, jeśli robisz więcej niż jedną atrakcję dziennie."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "David",
+        "cs": "David",
+        "de": "David",
+        "es": "David",
+        "it": "David",
+        "fr": "David",
+        "ru": "Дэвид",
+        "pl": "David"
+      },
+      "translated_country": {
+        "en": "United States",
+        "cs": "Spojené státy",
+        "de": "Vereinigte Staaten",
+        "es": "Estados Unidos",
+        "it": "Stati Uniti",
+        "fr": "États-Unis",
+        "ru": "США",
+        "pl": "Stany Zjednoczone"
+      },
+      "rating": 5,
+      "translated_date": {
+        "en": "July 24, 2019",
+        "cs": "24. července 2019",
+        "de": "24. Juli 2019",
+        "es": "24 de julio de 2019",
+        "it": "24 luglio 2019",
+        "fr": "24 juillet 2019",
+        "ru": "24 июля 2019 г.",
+        "pl": "24 lipca 2019"
+      },
+      "translations": {
+        "summary": {
+          "en": "Great way to experience Prague efficiently",
+          "cs": "Skvělý způsob, jak efektivně poznat Prahu",
+          "de": "Großartige Möglichkeit, Prag effizient zu erleben",
+          "es": "Excelente manera de experimentar Praga de manera eficiente",
+          "it": "Ottimo modo per vivere Praga in modo efficiente",
+          "fr": "Excellente façon de découvrir Prague efficacement",
+          "ru": "Отличный способ эффективно познакомиться с Прагой",
+          "pl": "Świetny sposób na efektywne poznanie Pragi"
+        },
+        "full_text": {
+          "en": "We had four days to see Prague. The Prague card was a perfect fit. It guided us and helped us plan our visit to make the most out of our time. We liked in particular how it layed out the suggested itineraries.",
+          "cs": "Měli jsme čtyři dny na prohlídku Prahy. Prague card byla perfektní volbou. Vedla nás a pomohla nám naplánovat návštěvu, abychom co nejlépe využili náš čas. Zejména se nám líbilo, jak rozložila navrhované itineráře.",
+          "de": "Wir hatten vier Tage Zeit, um Prag zu sehen. Die Prague Card war perfekt geeignet. Sie führte uns und half uns, unseren Besuch zu planen, um das Beste aus unserer Zeit herauszuholen. Wir mochten insbesondere, wie sie die vorgeschlagenen Reiserouten auslegte.",
+          "es": "Teníamos cuatro días para ver Praga. La Prague card fue perfecta. Nos guió y nos ayudó a planificar nuestra visita para aprovechar al máximo nuestro tiempo. Nos gustó especialmente cómo distribuía los itinerarios sugeridos.",
+          "it": "Avevamo quattro giorni per vedere Praga. La Prague card era perfetta. Ci ha guidato e ci ha aiutato a pianificare la nostra visita per sfruttare al massimo il nostro tempo. Ci è piaciuto in particolare come ha disposto gli itinerari suggeriti.",
+          "fr": "Nous avions quatre jours pour voir Prague. La Prague card était parfaite. Elle nous a guidés et nous a aidés à planifier notre visite pour tirer le meilleur parti de notre temps. Nous avons particulièrement aimé la façon dont elle a réparti les itinéraires suggérés.",
+          "ru": "У нас было четыре дня на осмотр Праги. Prague card идеально подошла. Она направляла нас и помогала планировать посещение, чтобы максимально использовать наше время. Нам особенно понравилось, как она раскладывала предложенные маршруты.",
+          "pl": "Mieliśmy cztery dni na zwiedzenie Pragi. Karta Prague Card była idealnym rozwiązaniem. Kierowała nami i pomogła zaplanować naszą wizytę, aby jak najlepiej wykorzystać nasz czas. Szczególnie podobało nam się, jak rozłożyła sugerowane trasy."
+        }
+      }
+    },
+    {
+      "translated_name": {
+        "en": "Giovanni",
+        "cs": "Giovanni",
+        "de": "Giovanni",
+        "es": "Giovanni",
+        "it": "Giovanni",
+        "fr": "Giovanni",
+        "ru": "Джованни",
+        "pl": "Giovanni"
+      },
+
+      "translated_country": {
+        "en": "Italy",
+        "cs": "Itálie",
+        "de": "Italien",
+        "es": "Italia",
+        "it": "Italia",
+        "fr": "Italie",
+        "ru": "Италия",
+        "pl": "Włochy"
+      },
+      "rating": 5,
+
+      "translated_date": {
+        "en": "December 11, 2022",
+        "cs": "11. prosince 2022",
+        "de": "11. Dezember 2022",
+        "es": "11 de diciembre de 2022",
+        "it": "11 dicembre 2022",
+        "fr": "11 décembre 2022",
+        "ru": "11 декабря 2022 г.",
+        "pl": "11 grudnia 2022"
+      },
+      "translations": {
+        "summary": {
+          "en": "IT'S WORTH BUYING THE PRAGUE CARD",
+          "cs": "STOJÍ ZA TO KOUPIT PRAGUE CARD",
+          "de": "ES LOHNT SICH, DIE PRAGUE CARD ZU KAUFEN",
+          "es": "VALE LA PENA COMPRAR LA PRAGUE CARD",
+          "it": "CONVIENE COMPRARE LA PRAGUE CARD",
+          "fr": "IL VAUT LA PEINE D'ACHETER LA PRAGUE CARD",
+          "ru": "СТОИТ КУПИТЬ PRAGUE CARD",
+          "pl": "WARTO KUPIĆ KARTĘ PRAGUE CARD"
+        },
+        "full_text": {
+          "en": "I won't give you complicated speeches but I'll get straight to the point of WHY you are reading the reviews: IT'S WORTH BUYING THE PRAGUE CARD. Trust me, between museums, attractions and all else you save a lot.",
+          "cs": "Nebudu vám dělat složité projevy, ale půjdu rovnou k věci, PROČ čtete recenze: STOJÍ ZA TO KOUPIT PRAGUE CARD. Věřte mi, mezi muzei, atrakcemi a vším ostatním ušetříte spoustu peněz.",
+          "de": "Ich halte keine komplizierten Reden, sondern komme gleich zum Punkt, WARUM Sie die Bewertungen lesen: ES LOHNT SICH, DIE PRAGUE CARD ZU KAUFEN. Vertrauen Sie mir, zwischen Museen, Attraktionen und allem anderen sparen Sie sehr viel.",
+          "es": "No les daré discursos complicados sino que iré directo al grano del POR QUÉ están leyendo las reseñas: VALE LA PENA COMPRAR LA PRAGUE CARD. Confíen, entre museos, atracciones y demás se ahorra muchísimo.",
+          "it": "Non vi faccio discorsi complicati ma vado subito al sodo del PERCHE' state leggendo le recensioni: CONVIENE COMPRARE LA PRAGUE CARD. Fidatevi, tra musei, attrazioni e quant'altro si risparmia tantissimo.",
+          "fr": "Je ne vais pas faire de discours compliqués mais j'irai directement au but du POURQUOI vous lisez les avis: IL VAUT LA PEINE D'ACHETER LA PRAGUE CARD. Faites-moi confiance, entre musées, attractions et tout le reste, vous économisez énormément.",
+          "ru": "Я не буду произносить сложные речи, а сразу перейду к сути, ПОЧЕМУ вы читаете отзывы: СТОИТ КУПИТЬ PRAGUE CARD. Поверьте мне, между музеями, достопримечательностями и всем остальным вы сэкономите очень много.",
+          "pl": "Nie będę wygłaszał skomplikowanych przemówień, ale przejdę od razu do sedna, DLACZEGO czytacie recenzje: WARTO KUPIĆ KARTĘ PRAGUE CARD. Zaufajcie mi, między muzeami, atrakcjami i wszystkim innym zaoszczędzicie mnóstwo pieniędzy."
+        }
+      }
+    }
+  ],
+  "buttons": {
+    "see_all_reviews": {
+      "en": "See all reviews",
+      "cs": "Zobrazit všechny recenze",
+      "de": "Alle Bewertungen anzeigen",
+      "es": "Ver todas las reseñas",
+      "it": "Vedi tutte le recensioni",
+      "fr": "Voir tous les avis",
+      "ru": "Посмотреть все отзывы",
+      "pl": "Zobacz wszystkie recenzje"
+    },
+    "write_your_review": {
+      "en": "Write your review",
+      "cs": "Napište svou recenzi",
+      "de": "Schreiben Sie Ihre Bewertung",
+      "es": "Escribe tu reseña",
+      "it": "Scrivi la tua recensione",
+      "fr": "Écrivez votre avis",
+      "ru": "Написать свой отзыв",
+      "pl": "Napisz swoją recenzję"
+    }
+  }
+}

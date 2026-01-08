@@ -1,4 +1,3 @@
-/* точка входа */
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
 
 @import "tailwindcss";
@@ -18,4 +17,13 @@
 
 .swiper-pagination-bullet-active {
   background-color: #da4b07;
+}
+
+.details-animation {
+  transition: all 0.3s ease-in-out;
+}
+
+.details-content {
+  overflow: hidden;
+  transition: max-height 0.3s ease-in-out, opacity 0.2s ease-in-out;
 }
