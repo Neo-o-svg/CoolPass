@@ -1,0 +1,88 @@
+{
+  "nav_links": [
+    {
+      "translations": {
+        "en": "CoolPass / Card",
+        "cs": "CoolPass / Karta",
+        "de": "CoolPass / Karte",
+        "es": "CoolPass / Tarjeta",
+        "it": "CoolPass / Carta",
+        "fr": "CoolPass / Carte",
+        "ru": "CoolPass / Карта",
+        "pl": "CoolPass / Karta"
+      }
+    },
+    {
+      "translations": {
+        "en": "Attractions",
+        "cs": "Atrakce",
+        "de": "Attraktionen",
+        "es": "Atracciones",
+        "it": "Attrazioni",
+        "fr": "Attractions",
+        "ru": "Достопримечательности",
+        "pl": "Atrakcje"
+      }
+    },
+    {
+      "translations": {
+        "en": "Getting your pass",
+        "cs": "Získání vašeho průkazu",
+        "de": "Ihre Karte erhalten",
+        "es": "Cómo obtener su pase",
+        "it": "Ottenere il tuo pass",
+        "fr": "Obtenir votre pass",
+        "ru": "Получение карты",
+        "pl": "Uzyskanie karty"
+      }
+    },
+    {
+      "translations": {
+        "en": "Plan your trip",
+        "cs": "Naplánujte si výlet",
+        "de": "Planen Sie Ihre Reise",
+        "es": "Planifica tu viaje",
+        "it": "Pianifica il tuo viaggio",
+        "fr": "Planifiez votre voyage",
+        "ru": "Спланируйте поездку",
+        "pl": "Zaplanuj podróż"
+      }
+    },
+    {
+      "translations": {
+        "en": "Current news",
+        "cs": "Aktuální novinky",
+        "de": "Aktuelle Nachrichten",
+        "es": "Noticias actuales",
+        "it": "Notizie attuali",
+        "fr": "Actualités",
+        "ru": "Текущие новости",
+        "pl": "Aktualne wiadomości"
+      }
+    },
+    {
+      "translations": {
+        "en": "FAQ",
+        "cs": "Časté dotazy",
+        "de": "FAQ",
+        "es": "Preguntas frecuentes",
+        "it": "FAQ",
+        "fr": "FAQ",
+        "ru": "Частые вопросы",
+        "pl": "FAQ"
+      }
+    }
+  ],
+  "buy_button": {
+    "translations": {
+      "en": "Buy Online",
+      "cs": "Koupit Online",
+      "de": "Online Kaufen",
+      "es": "Comprar Online",
+      "it": "Acquistare Online",
+      "fr": "Acheter en Ligne",
+      "ru": "Купить онлайн",
+      "pl": "Kup Online"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "header_texts": {
+    "top_attractions": {
+      "en": "TOP PRAGUE ATTRACTIONS INCLUDED IN COOLPASS",
+      "cs": "NEJLEPŠÍ PRAŽSKÉ ATRAKCE VČETNĚ V COOLPASS",
+      "de": "TOP-PRAGER ATTRAKTIONEN IN COOLPASS INBEGRIFFEN",
+      "es": "PRINCIPALES ATRACCIONES DE PRAGA INCLUIDAS EN COOLPASS",
+      "it": "LE MIGLIORI ATTRAZIONI DI PRAGA INCLUSE IN COOLPASS",
+      "fr": "MEILLEURES ATTRACTIONS DE PRAGUE INCLUSES DANS COOLPASS",
+      "ru": "ГЛАВНЫЕ ДОСТОПРИМЕЧАТЕЛЬНОСТИ ПРАГИ, ВКЛЮЧЕННЫЕ В COOLPASS",
+      "pl": "NAJLEPSZE ATRAKCJE PRAGI W CENIE COOLPASS"
+    },
+    "experience_prague": {
+      "en": "EXPERIENCE PRAGUE WITH COOLPASS BENEFITS",
+      "cs": "ZAŽIJTE PRÁHU S VÝHODAMI COOLPASS",
+      "de": "ERLEBEN SIE PRAG MIT COOLPASS-VORTEILEN",
+      "es": "EXPERIMENTA PRAGA CON LOS BENEFICIOS DE COOLPASS",
+      "it": "VIVI PRAGA CON I VANTAGGI DI COOLPASS",
+      "fr": "EXPÉRIENCE PRAGUE AVEC LES AVANTAGES COOLPASS",
+      "ru": "ИСПЫТАЙТЕ ПРАГУ С ПРЕИМУЩЕСТВАМИ COOLPASS",
+      "pl": "DOŚWIADCZ PRAGI Z KORZYŚCIAMI COOLPASS"
+    },
+    "all_inclusive": {
+      "en": "ALL-INCLUSIVE OFFER FOR YOUR PRAGUE SIGHTSEEING",
+      "cs": "ALL-INCLUSIVE NABÍDKA PRO VAŠE POZNÁVÁNÍ PRAHY",
+      "de": "ALL-INCLUSIVE-ANGEBOT FÜR IHRE PRAG-BESICHTIGUNG",
+      "es": "OFERTA TODO INCLUIDO PARA TU VISITA TURÍSTICA DE PRAGA",
+      "it": "OFFERTA TUTTO INCLUSO PER LA TUA VISITA TURISTICA DI PRAGA",
+      "fr": "OFFRE TOUT INCLUS POUR VOS VISITES DE PRAGUE",
+      "ru": "ПРЕДЛОЖЕНИЕ «ВСЁ ВКЛЮЧЕНО» ДЛЯ ОСМОТРА ДОСТОПРИМЕЧАТЕЛЬНОСТЕЙ ПРАГИ",
+      "pl": "OFERTA ALL-INCLUSIVE DLA TWOJEGO ZWIEDZANIA PRAGI"
+    },
+    "how_to_use": {
+      "en": "HOW TO USE PRAGUE COOLPASS — FEW EASY STEPS",
+      "cs": "JAK POUŽÍVAT PRAGUE COOLPASS — NĚKOLIK JEDNODUCHÝCH KROKŮ",
+      "de": "WIE MAN PRAGUE COOLPASS VERWENDET — EINIGE EINFACHE SCHRITTE",
+      "es": "CÓMO USAR PRAGUE COOLPASS — UNOS POCOS PASOS SENCILLOS",
+      "it": "COME USARE PRAGUE COOLPASS — POCHI SEMPLICI PASSI",
+      "fr": "COMMENT UTILISER PRAGUE COOLPASS — QUELQUES ÉTAPES FACILES",
+      "ru": "КАК ИСПОЛЬЗОВАТЬ PRAGUE COOLPASS — НЕСКОЛЬКО ПРОСТЫХ ШАГОВ",
+      "pl": "JAK KORZYSTAĆ Z PRAGUE COOLPASS — KILKA ŁATWYCH KROKÓW"
+    },
+    "latest_news": {
+      "en": "LATEST NEWS",
+      "cs": "NEJNOVĚJŠÍ ZPRÁVY",
+      "de": "NEUESTE NACHRICHTEN",
+      "es": "ÚLTIMAS NOTICIAS",
+      "it": "ULTIME NOTIZIE",
+      "fr": "DERNIÈRES NOUVELLES",
+      "ru": "ПОСЛЕДНИЕ НОВОСТИ",
+      "pl": "NAJNOWSZE WIADOMOŚCI"
+    },
+    "buy_pass": {
+      "en": "BUY PRAGUE COOLPASS /CARD",
+      "cs": "KOUPIT PRAGUE COOLPASS /KARTU",
+      "de": "PRAGUE COOLPASS /KARTE KAUFEN",
+      "es": "COMPRAR PRAGUE COOLPASS /TARJETA",
+      "it": "ACQUISTA PRAGUE COOLPASS /CARTA",
+      "fr": "ACHETER PRAGUE COOLPASS /CARTE",
+      "ru": "КУПИТЬ PRAGUE COOLPASS /КАРТУ",
+      "pl": "KUP PRAGUE COOLPASS /KARTĘ"
+    },
+    "customer_reviews": {
+      "en": "WHAT OUR CUSTOMERS SAY ABOUT COOLPASS /PRAGUE CARD",
+      "cs": "CO ŘÍKAJÍ NAŠI ZÁKAZNÍCI O COOLPASS /PRAGUE CARD",
+      "de": "WAS UNSERE KUNDEN ÜBER COOLPASS /PRAGUE CARD SAGEN",
+      "es": "QUÉ DICEN NUESTROS CLIENTES SOBRE COOLPASS /PRAGUE CARD",
+      "it": "COSA DICONO I NOSTRI CLIENTI DI COOLPASS /PRAGUE CARD",
+      "fr": "CE QUE NOS CLIENTS DISENT DE COOLPASS /PRAGUE CARD",
+      "ru": "ЧТО ГОВОРЯТ НАШИ КЛИЕНТЫ О COOLPASS /PRAGUE CARD",
+      "pl": "CO MÓWIĄ NASI KLIENCI O COOLPASS /PRAGUE CARD"
+    }
+  }
+}

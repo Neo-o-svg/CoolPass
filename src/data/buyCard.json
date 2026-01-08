@@ -1,0 +1,808 @@
+{
+  "sliderData": [
+    {
+      "translations": {
+        "en": {
+          "card_type": "1 DAY PASS",
+          "subtitle": "Buying Prague CoolPass",
+          "adult_label": "Adult",
+          "price_label": "Price",
+          "adult_price": "72 ",
+          "student_child_label": "Student\nChild",
+          "student_child_price": "52 ",
+          "complete_booking": "Complete your booking",
+          "your_price_label": "Your price"
+        },
+        "cs": {
+          "card_type": "1 DŇOVÝ PASS",
+          "subtitle": "Nákup Prague CoolPass",
+          "adult_label": "Dospělý",
+          "price_label": "Cena",
+          "adult_price": "72 ",
+          "student_child_label": "Student\nDítě",
+          "student_child_price": "52 ",
+          "complete_booking": "Dokončete rezervaci",
+          "your_price_label": "Vaše cena"
+        },
+        "de": {
+          "card_type": "1 TAGES PASS",
+          "subtitle": "Prague CoolPass kaufen",
+          "adult_label": "Erwachsene",
+          "price_label": "Preis",
+          "adult_price": "72 ",
+          "student_child_label": "Student\nKind",
+          "student_child_price": "52 ",
+          "complete_booking": "Buchung abschließen",
+          "your_price_label": "Ihr Preis"
+        },
+        "es": {
+          "card_type": "PASE DE 1 DÍA",
+          "subtitle": "Comprar Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Precio",
+          "adult_price": "72 ",
+          "student_child_label": "Estudiante\nNiño",
+          "student_child_price": "52 ",
+          "complete_booking": "Completar reserva",
+          "your_price_label": "Tu precio"
+        },
+        "it": {
+          "card_type": "PASS DI 1 GIORNO",
+          "subtitle": "Acquisto Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Prezzo",
+          "adult_price": "72 ",
+          "student_child_label": "Studente\nBambino",
+          "student_child_price": "52 ",
+          "complete_booking": "Completa la prenotazione",
+          "your_price_label": "Il tuo prezzo"
+        },
+        "fr": {
+          "card_type": "PASS 1 JOUR",
+          "subtitle": "Acheter Prague CoolPass",
+          "adult_label": "Adulte",
+          "price_label": "Prix",
+          "adult_price": "72 ",
+          "student_child_label": "Étudiant\nEnfant",
+          "student_child_price": "52 ",
+          "complete_booking": "Terminer la réservation",
+          "your_price_label": "Votre prix"
+        },
+        "pl": {
+          "card_type": "1 DZIEŃ PASS",
+          "subtitle": "Kupowanie Prague CoolPass",
+          "adult_label": "Dorosły",
+          "price_label": "Cena",
+          "adult_price": "72 ",
+          "student_child_label": "Student\nDziecko",
+          "student_child_price": "52 ",
+          "complete_booking": "Zakończ rezerwację",
+          "your_price_label": "Twoja cena"
+        },
+        "ru": {
+          "card_type": "1 ДНЕВНОЙ ПАСС",
+          "subtitle": "Покупка Prague CoolPass",
+          "adult_label": "Взрослый",
+          "price_label": "Цена",
+          "adult_price": "72 ",
+          "student_child_label": "Студент\nРебенок",
+          "student_child_price": "52 ",
+          "complete_booking": "Завершить бронирование",
+          "your_price_label": "Ваша цена"
+        }
+      }
+    },
+    {
+      "translations": {
+        "en": {
+          "card_type": "2 DAY PASS",
+          "subtitle": "Buying Prague CoolPass",
+          "adult_label": "Adult",
+          "price_label": "Price",
+          "adult_price": "96 ",
+          "student_child_label": "Student\nChild",
+          "student_child_price": "68 ",
+          "complete_booking": "Complete your booking",
+          "your_price_label": "Your price"
+        },
+        "cs": {
+          "card_type": "2 DŇOVÝ PASS",
+          "subtitle": "Nákup Prague CoolPass",
+          "adult_label": "Dospělý",
+          "price_label": "Cena",
+          "adult_price": "96 ",
+          "student_child_label": "Student\nDítě",
+          "student_child_price": "68 ",
+          "complete_booking": "Dokončete rezervaci",
+          "your_price_label": "Vaše cena"
+        },
+        "de": {
+          "card_type": "2 TAGE PASS",
+          "subtitle": "Prague CoolPass kaufen",
+          "adult_label": "Erwachsene",
+          "price_label": "Preis",
+          "adult_price": "96 ",
+          "student_child_label": "Student\nKind",
+          "student_child_price": "68 ",
+          "complete_booking": "Buchung abschließen",
+          "your_price_label": "Ihr Preis"
+        },
+        "es": {
+          "card_type": "PASE DE 2 DÍAS",
+          "subtitle": "Comprar Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Precio",
+          "adult_price": "96 ",
+          "student_child_label": "Estudiante\nNiño",
+          "student_child_price": "68 ",
+          "complete_booking": "Completar reserva",
+          "your_price_label": "Tu precio"
+        },
+        "it": {
+          "card_type": "PASS DI 2 GIORNI",
+          "subtitle": "Acquisto Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Prezzo",
+          "adult_price": "96 ",
+          "student_child_label": "Studente\nBambino",
+          "student_child_price": "68 ",
+          "complete_booking": "Completa la prenotazione",
+          "your_price_label": "Il tuo prezzo"
+        },
+        "fr": {
+          "card_type": "PASS 2 JOURS",
+          "subtitle": "Acheter Prague CoolPass",
+          "adult_label": "Adulte",
+          "price_label": "Prix",
+          "adult_price": "96 ",
+          "student_child_label": "Étudiant\nEnfant",
+          "student_child_price": "68 ",
+          "complete_booking": "Terminer la réservation",
+          "your_price_label": "Votre prix"
+        },
+        "pl": {
+          "card_type": "2 DNI PASS",
+          "subtitle": "Kupowanie Prague CoolPass",
+          "adult_label": "Dorosły",
+          "price_label": "Cena",
+          "adult_price": "96 ",
+          "student_child_label": "Student\nDziecko",
+          "student_child_price": "68 ",
+          "complete_booking": "Zakończ rezerwację",
+          "your_price_label": "Twoja cena"
+        },
+        "ru": {
+          "card_type": "2 ДНЕВНОЙ ПАСС",
+          "subtitle": "Покупка Prague CoolPass",
+          "adult_label": "Взрослый",
+          "price_label": "Цена",
+          "adult_price": "96 ",
+          "student_child_label": "Студент\nРебенок",
+          "student_child_price": "68 ",
+          "complete_booking": "Завершить бронирование",
+          "your_price_label": "Ваша цена"
+        }
+      }
+    },
+    {
+      "translations": {
+        "en": {
+          "card_type": "3 DAY PASS",
+          "subtitle": "Buying Prague CoolPass",
+          "adult_label": "Adult",
+          "price_label": "Price",
+          "adult_price": "116 ",
+          "student_child_label": "Student\nChild",
+          "student_child_price": "84 ",
+          "complete_booking": "Complete your booking",
+          "your_price_label": "Your price"
+        },
+        "cs": {
+          "card_type": "3 DŇOVÝ PASS",
+          "subtitle": "Nákup Prague CoolPass",
+          "adult_label": "Dospělý",
+          "price_label": "Cena",
+          "adult_price": "116 ",
+          "student_child_label": "Student\nDítě",
+          "student_child_price": "84 ",
+          "complete_booking": "Dokončete rezervaci",
+          "your_price_label": "Vaše cena"
+        },
+        "de": {
+          "card_type": "3 TAGE PASS",
+          "subtitle": "Prague CoolPass kaufen",
+          "adult_label": "Erwachsene",
+          "price_label": "Preis",
+          "adult_price": "116 ",
+          "student_child_label": "Student\nKind",
+          "student_child_price": "84 ",
+          "complete_booking": "Buchung abschließen",
+          "your_price_label": "Ihr Preis"
+        },
+        "es": {
+          "card_type": "PASE DE 3 DÍAS",
+          "subtitle": "Comprar Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Precio",
+          "adult_price": "116 ",
+          "student_child_label": "Estudiante\nNiño",
+          "student_child_price": "84 ",
+          "complete_booking": "Completar reserva",
+          "your_price_label": "Tu precio"
+        },
+        "it": {
+          "card_type": "PASS DI 3 GIORNI",
+          "subtitle": "Acquisto Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Prezzo",
+          "adult_price": "116 ",
+          "student_child_label": "Studente\nBambino",
+          "student_child_price": "84 ",
+          "complete_booking": "Completa la prenotazione",
+          "your_price_label": "Il tuo prezzo"
+        },
+        "fr": {
+          "card_type": "PASS 3 JOURS",
+          "subtitle": "Acheter Prague CoolPass",
+          "adult_label": "Adulte",
+          "price_label": "Prix",
+          "adult_price": "116 ",
+          "student_child_label": "Étudiant\nEnfant",
+          "student_child_price": "84 ",
+          "complete_booking": "Terminer la réservation",
+          "your_price_label": "Votre prix"
+        },
+        "pl": {
+          "card_type": "3 DNI PASS",
+          "subtitle": "Kupowanie Prague CoolPass",
+          "adult_label": "Dorosły",
+          "price_label": "Cena",
+          "adult_price": "116 ",
+          "student_child_label": "Student\nDziecko",
+          "student_child_price": "84 ",
+          "complete_booking": "Zakończ rezerwację",
+          "your_price_label": "Twoja cena"
+        },
+        "ru": {
+          "card_type": "3 ДНЕВНОЙ ПАСС",
+          "subtitle": "Покупка Prague CoolPass",
+          "adult_label": "Взрослый",
+          "price_label": "Цена",
+          "adult_price": "116 ",
+          "student_child_label": "Студент\nРебенок",
+          "student_child_price": "84 ",
+          "complete_booking": "Завершить бронирование",
+          "your_price_label": "Ваша цена"
+        }
+      }
+    },
+    {
+      "translations": {
+        "en": {
+          "card_type": "4 DAY PASS",
+          "subtitle": "Buying Prague CoolPass",
+          "adult_label": "Adult",
+          "price_label": "Price",
+          "adult_price": "128 ",
+          "student_child_label": "Student\nChild",
+          "student_child_price": "92 ",
+          "complete_booking": "Complete your booking",
+          "your_price_label": "Your price"
+        },
+        "cs": {
+          "card_type": "4 DŇOVÝ PASS",
+          "subtitle": "Nákup Prague CoolPass",
+          "adult_label": "Dospělý",
+          "price_label": "Cena",
+          "adult_price": "128 ",
+          "student_child_label": "Student\nDítě",
+          "student_child_price": "92 ",
+          "complete_booking": "Dokončete rezervaci",
+          "your_price_label": "Vaše cena"
+        },
+        "de": {
+          "card_type": "4 TAGE PASS",
+          "subtitle": "Prague CoolPass kaufen",
+          "adult_label": "Erwachsene",
+          "price_label": "Preis",
+          "adult_price": "128 ",
+          "student_child_label": "Student\nKind",
+          "student_child_price": "92 ",
+          "complete_booking": "Buchung abschließen",
+          "your_price_label": "Ihr Preis"
+        },
+        "es": {
+          "card_type": "PASE DE 4 DÍAS",
+          "subtitle": "Comprar Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Precio",
+          "adult_price": "128 ",
+          "student_child_label": "Estudiante\nNiño",
+          "student_child_price": "92 ",
+          "complete_booking": "Completar reserva",
+          "your_price_label": "Tu precio"
+        },
+        "it": {
+          "card_type": "PASS DI 4 GIORNI",
+          "subtitle": "Acquisto Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Prezzo",
+          "adult_price": "128 ",
+          "student_child_label": "Studente\nBambino",
+          "student_child_price": "92 ",
+          "complete_booking": "Completa la prenotazione",
+          "your_price_label": "Il tuo prezzo"
+        },
+        "fr": {
+          "card_type": "PASS 4 JOURS",
+          "subtitle": "Acheter Prague CoolPass",
+          "adult_label": "Adulte",
+          "price_label": "Prix",
+          "adult_price": "128 ",
+          "student_child_label": "Étudiant\nEnfant",
+          "student_child_price": "92 ",
+          "complete_booking": "Terminer la réservation",
+          "your_price_label": "Votre prix"
+        },
+        "pl": {
+          "card_type": "4 DNI PASS",
+          "subtitle": "Kupowanie Prague CoolPass",
+          "adult_label": "Dorosły",
+          "price_label": "Cena",
+          "adult_price": "128 ",
+          "student_child_label": "Student\nDziecko",
+          "student_child_price": "92 ",
+          "complete_booking": "Zakończ rezerwację",
+          "your_price_label": "Twoja cena"
+        },
+        "ru": {
+          "card_type": "4 ДНЕВНОЙ ПАСС",
+          "subtitle": "Покупка Prague CoolPass",
+          "adult_label": "Взрослый",
+          "price_label": "Цена",
+          "adult_price": "128 ",
+          "student_child_label": "Студент\nРебенок",
+          "student_child_price": "92 ",
+          "complete_booking": "Завершить бронирование",
+          "your_price_label": "Ваша цена"
+        }
+      }
+    },
+    {
+      "translations": {
+        "en": {
+          "card_type": "5 DAY PASS",
+          "subtitle": "Buying Prague CoolPass",
+          "adult_label": "Adult",
+          "price_label": "Price",
+          "adult_price": "132 ",
+          "student_child_label": "Student\nChild",
+          "student_child_price": "96 ",
+          "complete_booking": "Complete your booking",
+          "your_price_label": "Your price"
+        },
+        "cs": {
+          "card_type": "5 DŇOVÝ PASS",
+          "subtitle": "Nákup Prague CoolPass",
+          "adult_label": "Dospělý",
+          "price_label": "Cena",
+          "adult_price": "132 ",
+          "student_child_label": "Student\nDítě",
+          "student_child_price": "96 ",
+          "complete_booking": "Dokončete rezervaci",
+          "your_price_label": "Vaše cena"
+        },
+        "de": {
+          "card_type": "5 TAGE PASS",
+          "subtitle": "Prague CoolPass kaufen",
+          "adult_label": "Erwachsene",
+          "price_label": "Preis",
+          "adult_price": "132 ",
+          "student_child_label": "Student\nKind",
+          "student_child_price": "96 ",
+          "complete_booking": "Buchung abschließen",
+          "your_price_label": "Ihr Preis"
+        },
+        "es": {
+          "card_type": "PASE DE 5 DÍAS",
+          "subtitle": "Comprar Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Precio",
+          "adult_price": "132 ",
+          "student_child_label": "Estudiante\nNiño",
+          "student_child_price": "96 ",
+          "complete_booking": "Completar reserva",
+          "your_price_label": "Tu precio"
+        },
+        "it": {
+          "card_type": "PASS DI 5 GIORNI",
+          "subtitle": "Acquisto Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Prezzo",
+          "adult_price": "132 ",
+          "student_child_label": "Studente\nBambino",
+          "student_child_price": "96 ",
+          "complete_booking": "Completa la prenotazione",
+          "your_price_label": "Il tuo prezzo"
+        },
+        "fr": {
+          "card_type": "PASS 5 JOURS",
+          "subtitle": "Acheter Prague CoolPass",
+          "adult_label": "Adulte",
+          "price_label": "Prix",
+          "adult_price": "132 ",
+          "student_child_label": "Étudiant\nEnfant",
+          "student_child_price": "96 ",
+          "complete_booking": "Terminer la réservation",
+          "your_price_label": "Votre prix"
+        },
+        "pl": {
+          "card_type": "5 DNI PASS",
+          "subtitle": "Kupowanie Prague CoolPass",
+          "adult_label": "Dorosły",
+          "price_label": "Cena",
+          "adult_price": "132 ",
+          "student_child_label": "Student\nDziecko",
+          "student_child_price": "96 ",
+          "complete_booking": "Zakończ rezerwację",
+          "your_price_label": "Twoja cena"
+        },
+        "ru": {
+          "card_type": "5 ДНЕВНОЙ ПАСС",
+          "subtitle": "Покупка Prague CoolPass",
+          "adult_label": "Взрослый",
+          "price_label": "Цена",
+          "adult_price": "132 ",
+          "student_child_label": "Студент\nРебенок",
+          "student_child_price": "96 ",
+          "complete_booking": "Завершить бронирование",
+          "your_price_label": "Ваша цена"
+        }
+      }
+    },
+    {
+      "translations": {
+        "en": {
+          "card_type": "6 DAY PASS",
+          "subtitle": "Buying Prague CoolPass",
+          "adult_label": "Adult",
+          "price_label": "Price",
+          "adult_price": "144 ",
+          "student_child_label": "Student\nChild",
+          "student_child_price": "104 ",
+          "complete_booking": "Complete your booking",
+          "your_price_label": "Your price"
+        },
+        "cs": {
+          "card_type": "6 DŇOVÝ PASS",
+          "subtitle": "Nákup Prague CoolPass",
+          "adult_label": "Dospělý",
+          "price_label": "Cena",
+          "adult_price": "144 ",
+          "student_child_label": "Student\nDítě",
+          "student_child_price": "104 ",
+          "complete_booking": "Dokončete rezervaci",
+          "your_price_label": "Vaše cena"
+        },
+        "de": {
+          "card_type": "6 TAGE PASS",
+          "subtitle": "Prague CoolPass kaufen",
+          "adult_label": "Erwachsene",
+          "price_label": "Preis",
+          "adult_price": "144 ",
+          "student_child_label": "Student\nKind",
+          "student_child_price": "104 ",
+          "complete_booking": "Buchung abschließen",
+          "your_price_label": "Ihr Preis"
+        },
+        "es": {
+          "card_type": "PASE DE 6 DÍAS",
+          "subtitle": "Comprar Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Precio",
+          "adult_price": "144 ",
+          "student_child_label": "Estudiante\nNiño",
+          "student_child_price": "104 ",
+          "complete_booking": "Completar reserva",
+          "your_price_label": "Tu precio"
+        },
+        "it": {
+          "card_type": "PASS DI 6 GIORNI",
+          "subtitle": "Acquisto Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Prezzo",
+          "adult_price": "144 ",
+          "student_child_label": "Studente\nBambino",
+          "student_child_price": "104 ",
+          "complete_booking": "Completa la prenotazione",
+          "your_price_label": "Il tuo prezzo"
+        },
+        "fr": {
+          "card_type": "PASS 6 JOURS",
+          "subtitle": "Acheter Prague CoolPass",
+          "adult_label": "Adulte",
+          "price_label": "Prix",
+          "adult_price": "144 ",
+          "student_child_label": "Étudiant\nEnfant",
+          "student_child_price": "104 ",
+          "complete_booking": "Terminer la réservation",
+          "your_price_label": "Votre prix"
+        },
+        "pl": {
+          "card_type": "6 DNI PASS",
+          "subtitle": "Kupowanie Prague CoolPass",
+          "adult_label": "Dorosły",
+          "price_label": "Cena",
+          "adult_price": "144 ",
+          "student_child_label": "Student\nDziecko",
+          "student_child_price": "104 ",
+          "complete_booking": "Zakończ rezerwację",
+          "your_price_label": "Twoja cena"
+        },
+        "ru": {
+          "card_type": "6 ДНЕВНОЙ ПАСС",
+          "subtitle": "Покупка Prague CoolPass",
+          "adult_label": "Взрослый",
+          "price_label": "Цена",
+          "adult_price": "144 ",
+          "student_child_label": "Студент\nРебенок",
+          "student_child_price": "104 ",
+          "complete_booking": "Завершить бронирование",
+          "your_price_label": "Ваша цена"
+        }
+      }
+    },
+    {
+      "translations": {
+        "en": {
+          "card_type": "7 DAY PASS",
+          "subtitle": "Buying Prague CoolPass",
+          "adult_label": "Adult",
+          "price_label": "Price",
+          "adult_price": "152 ",
+          "student_child_label": "Student\nChild",
+          "student_child_price": "112 ",
+          "complete_booking": "Complete your booking",
+          "your_price_label": "Your price"
+        },
+        "cs": {
+          "card_type": "7 DŇOVÝ PASS",
+          "subtitle": "Nákup Prague CoolPass",
+          "adult_label": "Dospělý",
+          "price_label": "Cena",
+          "adult_price": "152 ",
+          "student_child_label": "Student\nDítě",
+          "student_child_price": "112 ",
+          "complete_booking": "Dokončete rezervaci",
+          "your_price_label": "Vaše cena"
+        },
+        "de": {
+          "card_type": "7 TAGE PASS",
+          "subtitle": "Prague CoolPass kaufen",
+          "adult_label": "Erwachsene",
+          "price_label": "Preis",
+          "adult_price": "152 ",
+          "student_child_label": "Student\nKind",
+          "student_child_price": "112 ",
+          "complete_booking": "Buchung abschließen",
+          "your_price_label": "Ihr Preis"
+        },
+        "es": {
+          "card_type": "PASE DE 7 DÍAS",
+          "subtitle": "Comprar Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Precio",
+          "adult_price": "152 ",
+          "student_child_label": "Estudiante\nNiño",
+          "student_child_price": "112 ",
+          "complete_booking": "Completar reserva",
+          "your_price_label": "Tu precio"
+        },
+        "it": {
+          "card_type": "PASS DI 7 GIORNI",
+          "subtitle": "Acquisto Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Prezzo",
+          "adult_price": "152 ",
+          "student_child_label": "Studente\nBambino",
+          "student_child_price": "112 ",
+          "complete_booking": "Completa la prenotazione",
+          "your_price_label": "Il tuo prezzo"
+        },
+        "fr": {
+          "card_type": "PASS 7 JOURS",
+          "subtitle": "Acheter Prague CoolPass",
+          "adult_label": "Adulte",
+          "price_label": "Prix",
+          "adult_price": "152 ",
+          "student_child_label": "Étudiant\nEnfant",
+          "student_child_price": "112 ",
+          "complete_booking": "Terminer la réservation",
+          "your_price_label": "Votre prix"
+        },
+        "pl": {
+          "card_type": "7 DNI PASS",
+          "subtitle": "Kupowanie Prague CoolPass",
+          "adult_label": "Dorosły",
+          "price_label": "Cena",
+          "adult_price": "152 ",
+          "student_child_label": "Student\nDziecko",
+          "student_child_price": "112 ",
+          "complete_booking": "Zakończ rezerwację",
+          "your_price_label": "Twoja cena"
+        },
+        "ru": {
+          "card_type": "7 ДНЕВНОЙ ПАСС",
+          "subtitle": "Покупка Prague CoolPass",
+          "adult_label": "Взрослый",
+          "price_label": "Цена",
+          "adult_price": "152 ",
+          "student_child_label": "Студент\nРебенок",
+          "student_child_price": "112 ",
+          "complete_booking": "Завершить бронирование",
+          "your_price_label": "Ваша цена"
+        }
+      }
+    },
+    {
+      "translations": {
+        "en": {
+          "card_type": "10 DAY PASS",
+          "subtitle": "Buying Prague CoolPass",
+          "adult_label": "Adult",
+          "price_label": "Price",
+          "adult_price": "160 ",
+          "student_child_label": "Student\nChild",
+          "student_child_price": "120 ",
+          "complete_booking": "Complete your booking",
+          "your_price_label": "Your price"
+        },
+        "cs": {
+          "card_type": "10 DŇOVÝ PASS",
+          "subtitle": "Nákup Prague CoolPass",
+          "adult_label": "Dospělý",
+          "price_label": "Cena",
+          "adult_price": "160 ",
+          "student_child_label": "Student\nDítě",
+          "student_child_price": "120 ",
+          "complete_booking": "Dokončete rezervaci",
+          "your_price_label": "Vaše cena"
+        },
+        "de": {
+          "card_type": "10 TAGE PASS",
+          "subtitle": "Prague CoolPass kaufen",
+          "adult_label": "Erwachsene",
+          "price_label": "Preis",
+          "adult_price": "160 ",
+          "student_child_label": "Student\nKind",
+          "student_child_price": "120 ",
+          "complete_booking": "Buchung abschließen",
+          "your_price_label": "Ihr Preis"
+        },
+        "es": {
+          "card_type": "PASE DE 10 DÍAS",
+          "subtitle": "Comprar Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Precio",
+          "adult_price": "160 ",
+          "student_child_label": "Estudiante\nNiño",
+          "student_child_price": "120 ",
+          "complete_booking": "Completar reserva",
+          "your_price_label": "Tu precio"
+        },
+        "it": {
+          "card_type": "PASS DI 10 GIORNI",
+          "subtitle": "Acquisto Prague CoolPass",
+          "adult_label": "Adulto",
+          "price_label": "Prezzo",
+          "adult_price": "160 ",
+          "student_child_label": "Studente\nBambino",
+          "student_child_price": "120 ",
+          "complete_booking": "Completa la prenotazione",
+          "your_price_label": "Il tuo prezzo"
+        },
+        "fr": {
+          "card_type": "PASS 10 JOURS",
+          "subtitle": "Acheter Prague CoolPass",
+          "adult_label": "Adulte",
+          "price_label": "Prix",
+          "adult_price": "160 ",
+          "student_child_label": "Étudiant\nEnfant",
+          "student_child_price": "120 ",
+          "complete_booking": "Terminer la réservation",
+          "your_price_label": "Votre prix"
+        },
+        "pl": {
+          "card_type": "10 DNI PASS",
+          "subtitle": "Kupowanie Prague CoolPass",
+          "adult_label": "Dorosły",
+          "price_label": "Cena",
+          "adult_price": "160 ",
+          "student_child_label": "Student\nDziecko",
+          "student_child_price": "120 ",
+          "complete_booking": "Zakończ rezerwację",
+          "your_price_label": "Twoja cena"
+        },
+        "ru": {
+          "card_type": "10 ДНЕВНОЙ ПАСС",
+          "subtitle": "Покупка Prague CoolPass",
+          "adult_label": "Взрослый",
+          "price_label": "Цена",
+          "adult_price": "160 ",
+          "student_child_label": "Студент\nРебенок",
+          "student_child_price": "120 ",
+          "complete_booking": "Завершить бронирование",
+          "your_price_label": "Ваша цена"
+        }
+      }
+    }
+  ],
+  "additional_info": {
+    "translations": {
+      "en": {
+        "card_validity": "Prague CoolPass/Card is valid for consecutive days, not hours.",
+        "child_student_validity": "Child/Student Pass is valid for children 6-16 years old and students on daily studies up to 26 years old.",
+        "student_id_info": "Any national or international student ID is OK. You do not need it when buying Pass, but you could be asked to show it when entering the attractions with a student CoolPass.",
+        "adult_age": "ADULT 16+ years",
+        "student_age": "STUDENT 16 - 26 years",
+        "child_age": "CHILD 6-16 years"
+      },
+      "cs": {
+        "card_validity": "Prague CoolPass/Card platí po sobě jdoucí dny, nikoli hodiny.",
+        "child_student_validity": "Dětský/Studentský Pass platí pro děti ve věku 6-16 let a studenty denního studia do 26 let.",
+        "student_id_info": "Jakýkoli národní nebo mezinárodní studentský průkaz je v pořádku. Při nákupu Passu ho nepotřebujete, ale můžete být požádáni o jeho předložení při vstupu do objektů se studentským CoolPassem.",
+        "adult_age": "DOSPĚLÝ 16+ let",
+        "student_age": "STUDENT 16 - 26 let",
+        "child_age": "DÍTĚ 6-16 let"
+      },
+      "de": {
+        "card_validity": "Prague CoolPass/Card gilt für aufeinanderfolgende Tage, nicht für Stunden.",
+        "child_student_validity": "Kinder-/Studenten-Pass gilt für Kinder von 6-16 Jahren und Studenten im Tagesstudium bis zu 26 Jahren.",
+        "student_id_info": "Jeder nationale oder internationale Studentenausweis ist in Ordnung. Sie brauchen ihn nicht beim Kauf des Passes, aber Sie könnten gebeten werden, ihn beim Betreten der Attraktionen mit einem Studenten-CoolPass vorzuzeigen.",
+        "adult_age": "ERWACHSENE 16+ Jahre",
+        "student_age": "STUDENT 16 - 26 Jahre",
+        "child_age": "KIND 6-16 Jahre"
+      },
+      "es": {
+        "card_validity": "Prague CoolPass/Card es válido por días consecutivos, no por horas.",
+        "child_student_validity": "El Pase Niño/Estudiante es válido para niños de 6-16 años y estudiantes en estudios diarios hasta 26 años.",
+        "student_id_info": "Cualquier carné de estudiante nacional o internacional está bien. No lo necesita al comprar el Pase, pero se le puede pedir que lo muestre al entrar a las atracciones con un CoolPass de estudiante.",
+        "adult_age": "ADULTO 16+ años",
+        "student_age": "ESTUDIANTE 16 - 26 años",
+        "child_age": "NIÑO 6-16 años"
+      },
+      "it": {
+        "card_validity": "Prague CoolPass/Card è valido per giorni consecutivi, non per ore.",
+        "child_student_validity": "Il Pass Bambino/Studente è valido per bambini di 6-16 anni e studenti in studi giornalieri fino a 26 anni.",
+        "student_id_info": "Qualsiasi documento di identità studentesco nazionale o internazionale va bene. Non è necessario al momento dell'acquisto del Pass, ma potrebbe essere richiesto di mostrarlo all'ingresso delle attrazioni con un CoolPass studentesco.",
+        "adult_age": "ADULTO 16+ anni",
+        "student_age": "STUDENTE 16 - 26 anni",
+        "child_age": "BAMBINO 6-16 anni"
+      },
+      "fr": {
+        "card_validity": "Prague CoolPass/Card est valable pour des jours consécutifs, pas pour des heures.",
+        "child_student_validity": "Le Pass Enfant/Étudiant est valable pour les enfants de 6 à 16 ans et les étudiants en études quotidiennes jusqu'à 26 ans.",
+        "student_id_info": "Toute carte d'étudiant nationale ou internationale est acceptable. Vous n'en avez pas besoin lors de l'achat du Pass, mais on peut vous demander de la présenter à l'entrée des attractions avec un CoolPass étudiant.",
+        "adult_age": "ADULTE 16+ ans",
+        "student_age": "ÉTUDIANT 16 - 26 ans",
+        "child_age": "ENFANT 6-16 ans"
+      },
+      "pl": {
+        "card_validity": "Prague CoolPass/Card jest ważny przez kolejne dni, a nie godziny.",
+        "child_student_validity": "Pass Dziecko/Student jest ważny dla dzieci w wieku 6-16 lat i studentów studiów dziennych do 26 lat.",
+        "student_id_info": "Dowolna krajowa lub międzynarodowa legitymacja studencka jest w porządku. Nie jest wymagana przy zakupie Passu, ale może być wymagane jej okazanie przy wejściu do atrakcji ze studenckim CoolPassem.",
+        "adult_age": "DOROSŁY 16+ lat",
+        "student_age": "STUDENT 16 - 26 lat",
+        "child_age": "DZIECKO 6-16 lat"
+      },
+      "ru": {
+        "card_validity": "Prague CoolPass/Карта действительна в течение последовательных календарных дней, а не часов.",
+        "child_student_validity": "Детский/Студенческий Пасс действителен для детей 6-16 лет и студентов дневной формы обучения до 26 лет.",
+        "student_id_info": "Подойдет любой национальный или международный студенческий документ. Он не нужен при покупке Пасса, но вас могут попросить предъявить его при входе в достопримечательности со студенческим CoolPass.",
+        "adult_age": "ВЗРОСЛЫЙ 16+ лет",
+        "student_age": "СТУДЕНТ 16 - 26 лет",
+        "child_age": "РЕБЕНОК 6-16 лет"
+      }
+    }
+  }
+}

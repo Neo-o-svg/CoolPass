@@ -1,0 +1,50 @@
+{
+  "en": {
+    "websiteStatus": "Website Status: Maintenance",
+    "comingSoon": "Coming Soon",
+    "description": "We are currently updating our systems to provide you with a better experience. Our new platform will be live shortly.",
+    "backToHome": "Back to Home"
+  },
+  "cs": {
+    "websiteStatus": "Stav webu: Údržba",
+    "comingSoon": "Již brzy",
+    "description": "Aktualizujeme naše systémy, abychom vám poskytli lepší zážitek. Naše nová platforma bude brzy spuštěna.",
+    "backToHome": "Zpět na domovskou stránku"
+  },
+  "de": {
+    "websiteStatus": "Website-Status: Wartung",
+    "comingSoon": "Demnächst verfügbar",
+    "description": "Wir aktualisieren derzeit unsere Systeme, um Ihnen ein besseres Erlebnis zu bieten. Unsere neue Plattform wird in Kürze online sein.",
+    "backToHome": "Zurück zur Startseite"
+  },
+  "es": {
+    "websiteStatus": "Estado del sitio web: Mantenimiento",
+    "comingSoon": "Próximamente",
+    "description": "Actualmente estamos actualizando nuestros sistemas para ofrecerle una mejor experiencia. Nuestra nueva plataforma estará disponible en breve.",
+    "backToHome": "Volver al inicio"
+  },
+  "it": {
+    "websiteStatus": "Stato del sito web: Manutenzione",
+    "comingSoon": "Prossimamente",
+    "description": "Stiamo attualmente aggiornando i nostri sistemi per offrirti un'esperienza migliore. La nostra nuova piattaforma sarà online a breve.",
+    "backToHome": "Torna alla home"
+  },
+  "fr": {
+    "websiteStatus": "Statut du site web : Maintenance",
+    "comingSoon": "Bientôt disponible",
+    "description": "Nous mettons actuellement à jour nos systèmes pour vous offrir une meilleure expérience. Notre nouvelle plateforme sera bientôt en ligne.",
+    "backToHome": "Retour à l'accueil"
+  },
+  "ru": {
+    "websiteStatus": "Статус сайта: Техническое обслуживание",
+    "comingSoon": "Скоро будет",
+    "description": "В настоящее время мы обновляем наши системы, чтобы предоставить вам лучший опыт. Наша новая платформа скоро будет запущена.",
+    "backToHome": "Вернуться на главную"
+  },
+  "pl": {
+    "websiteStatus": "Status strony: Konserwacja",
+    "comingSoon": "Wkrótce",
+    "description": "Obecnie aktualizujemy nasze systemy, aby zapewnić Ci lepsze doświadczenia. Nasza nowa platforma będzie dostępna już wkrótce.",
+    "backToHome": "Powrót do strony głównej"
+  }
+}

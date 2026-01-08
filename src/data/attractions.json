@@ -1,0 +1,524 @@
+{
+  "content": {
+    "5a2d0366e7f9516f98bc904e": {
+      "en": {
+        "title": "ST.VITUS CATHEDRAL ",
+        "subtitle": "Spiritual symbol of the Czech nation"
+      },
+      "cs": {
+        "title": "KATEDRÁLA SVATÉHO VÍTA",
+        "subtitle": "Duchovní symbol českého národa"
+      },
+      "de": {
+        "title": "ST.-VEITS-DOM ",
+        "subtitle": "Die Symbol der tschechischen Nation"
+      },
+      "es": {
+        "title": "CATEDRAL DE SAN VITO",
+        "subtitle": "El símbolo espiritual de la nación checa"
+      },
+      "it": {
+        "title": "CATTEDRALE DI SAN VITO",
+        "subtitle": "Il simbolo spirituale della nazione ceca"
+      },
+      "fr": {
+        "title": "CATHÉDRALE SAINT-GUY ",
+        "subtitle": "Le symbole spirituel de la nation tchèque"
+      },
+      "ru": {
+        "title": "СОБОР СВЯТОГО ВИТА ",
+        "subtitle": "Духовный символ чешского государства"
+      },
+      "pl": {
+        "title": "KATEDRA ŚW. WITA ",
+        "subtitle": "Duchowy symbol narodu czeskiego"
+      }
+    },
+    "5a3252535d71665d5eacc36d": {
+      "en": {
+        "title": "PRAGUE ZOO",
+        "subtitle": "The fourth most popular zoo in the world"
+      },
+      "cs": {
+        "title": "ZOO PRAHA",
+        "subtitle": "Čtvrtá nejoblíbenější zoologická zahrada na světě"
+      },
+      "de": {
+        "title": "PRAGER ZOO",
+        "subtitle": "Der viertbeliebteste Zoo der Welt"
+      },
+      "es": {
+        "title": "ZOO DE PRAGA ",
+        "subtitle": "El cuarto zoológico más popular del mundo"
+      },
+      "it": {
+        "title": "ZOO DI PRAGA",
+        "subtitle": "Il quarto zoo più popolare del mondo"
+      },
+      "fr": {
+        "title": "ZOO DE PRAGUE",
+        "subtitle": "Le quatrième zoo le plus populaire au monde"
+      },
+      "ru": {
+        "title": "ПРАЖСКИЙ ЗООПАРК",
+        "subtitle": "Четвертый по популярности зоопарк в мире"
+      },
+      "pl": {
+        "title": "OGRÓD ZOOLOGICZNY W PRADZE",
+        "subtitle": "Czwarte pod względem popularności zoo na świecie"
+      }
+    },
+    "5a2ffbdb142d58464cbac7e7": {
+      "en": {
+        "title": "JEWISH MUSEUM IN PRAGUE",
+        "subtitle": "One of the largest collections of Judaica in the world"
+      },
+      "cs": {
+        "title": "ŽIDOVSKÉ MUZEUM V PRAZE",
+        "subtitle": "Jedna z najvětších sbírek judaik na světě"
+      },
+      "de": {
+        "title": "JÜDISCHES MUSEUM IN PRAG",
+        "subtitle": "Eine der größten Sammlungen von Judaica in der Welt"
+      },
+      "es": {
+        "title": "MUSEO JUDÍO DE PRAGA",
+        "subtitle": "Una de las mayores colecciones de judaica del mundo"
+      },
+      "it": {
+        "title": "MUSEO EBRAICO DI PRAGA",
+        "subtitle": "Una delle più grandi collezioni di Judaica del mondo"
+      },
+      "fr": {
+        "title": "MUSÉE JUIF DE PRAGUE",
+        "subtitle": "L'une des plus grandes collections de judaïca au monde"
+      },
+      "ru": {
+        "title": "ЕВРЕЙСКИЙ МУЗЕЙ В ПРАГЕ",
+        "subtitle": "Одна из крупнейших коллекций иудаики в мире"
+      },
+      "pl": {
+        "title": "MUZEUM ŻYDOWSKIE W PRADZE",
+        "subtitle": "Jedna z największych kolekcji judaików na świecie"
+      }
+    },
+    "5a312536142d58464cbac7fe": {
+      "en": {
+        "title": "PRAGUE VENICE CRUISE",
+        "subtitle": "See the best of historical Prague in 45 minutes"
+      },
+      "cs": {
+        "title": "VYHLÍDKOVÁ PLAVBA PRAŽSKÉ BENÁTKY",
+        "subtitle": "Prohlédněte si to nejlepší z historické Prahy za 45 minut"
+      },
+      "de": {
+        "title": "PRAGUE VENICE SCHIFFFAHRT",
+        "subtitle": "Sehen Sie das Beste des historischen Prags in 45 Minuten"
+      },
+      "es": {
+        "title": "CRUCERO PEQUEÑA VENECIA DE PRAGA",
+        "subtitle": "Vea lo mejor de la Praga histórica en 45 minutos"
+      },
+      "it": {
+        "title": "CROCIERA PICCOLA VENEZIA DI PRAGA",
+        "subtitle": "Vedi il meglio della Praga storica in 45 minuti"
+      },
+      "fr": {
+        "title": "PRAGUE VENICE CROISIÈRE",
+        "subtitle": "Découvrez le meilleur du Prague historique en 45 minutes"
+      },
+      "ru": {
+        "title": "КРУИЗ ПРАЖСКАЯ ВЕНЕЦИЯ",
+        "subtitle": "Узнайте все самое интересное об исторической Праге за 45 минут"
+      },
+      "pl": {
+        "title": "REJS MAŁA WENECJA PRAGA",
+        "subtitle": "Zobacz to, co najlepsze w historycznej Pradze w 45 minut"
+      }
+    },
+    "5a55f9b3ee67b73d3bfa56f8": {
+      "en": {
+        "title": "BUS TOUR \" PRAGUE - HISTORICAL CITY\" ",
+        "subtitle": "Let yourself be enchanted by the history of Prague<br> during a sightseeing tour with Martin Tour"
+      },
+      "cs": {
+        "title": "PROHLÍDKA AUTOBUSEM \"PRAHA - HISTORICKÉ MĚSTO\"",
+        "subtitle": "Nechte se okouzlit historií Prahy<br> během okružní jízdy s Martin Tour"
+      },
+      "de": {
+        "title": "BUSRUNDFAHRT \"PRAG - HISTORISCHE STADT\"",
+        "subtitle": "Lassen Sie sich von der Geschichte Prags verzaubern<br> bei einer Stadtrundfahrt mit Martin Tour"
+      },
+      "es": {
+        "title": "TOUR EN BUS \"PRAGA - CIUDAD HISTÓRICA\"",
+        "subtitle": "Déjese encantar por la historia de Praga<br> durante un recorrido turístico con Martin Tour"
+      },
+      "it": {
+        "title": "TOUR IN AUTOBUS \"PRAGA - CITTA' STORICA",
+        "subtitle": "Lasciatevi incantare dalla storia di Praga<br> durante un giro turistico con Martin Tour "
+      },
+      "fr": {
+        "title": "VISITE GUIDÉE EN BUS \"PRAGUE - VILLE HISTORIQUE",
+        "subtitle": "Laissez-vous enchanter par l'histoire de Prague<br> lors d'une visite touristique avec Martin Tour.   "
+      },
+      "ru": {
+        "title": "АВТОБУСНЫЙ ТУР \"ПРАГА - ИСТОРИЧЕСКИЙ ГОРОД\"",
+        "subtitle": "Позвольте себе окунуться в историю Праги<br> во время обзорной экскурсии с Мартин Тур"
+      },
+      "pl": {
+        "title": "WYCIECZKA AUTOKAROWA \"PRAGA - MIASTO HISTORYCZNE\"",
+        "subtitle": "Daj się oczarować historii Pragi<br> podczas zwiedzania z Martin Tour"
+      }
+    },
+    "5a3179c7142d58464cbac80d": {
+      "en": {
+        "title": "NATIONAL MUSEUM",
+        "subtitle": "The oldest and largest Czech museum founded in 1818"
+      },
+      "cs": {
+        "title": "NÁRODNÍ MUZEUM",
+        "subtitle": "Nejstarší a největší české muzeum založené v roce 1818."
+      },
+      "de": {
+        "title": "NATIONALMUSEUM",
+        "subtitle": "Das älteste und größte tschechische Museum, gegründet 1818"
+      },
+      "es": {
+        "title": "MUSEO NACIONAL",
+        "subtitle": "El mayor y más antiguo museo checo, fundado en 1818"
+      },
+      "it": {
+        "title": "MUZEO NAZIONALE",
+        "subtitle": "Il più antico e più grande museo ceco fondato nel 1818"
+      },
+      "fr": {
+        "title": "MUSÉE NATIONAL",
+        "subtitle": "Le plus ancien et le plus grand musée tchèque, fondé en 1818"
+      },
+      "ru": {
+        "title": "НАЦИОНАЛЬНЫЙ МУЗЕЙ",
+        "subtitle": "Старейший и крупнейший чешский музей, основанный в 1818 году"
+      },
+      "pl": {
+        "title": "MUZEUM NARODOWE",
+        "subtitle": "Najstarsze i największe czeskie muzeum założone w 1818 roku"
+      }
+    },
+    "5a2e1198142d58464cbac7cb": {
+      "en": {
+        "title": "LOBKOWICZ PALACE",
+        "subtitle": "Unique collections of the noble Lobkowicz family"
+      },
+      "cs": {
+        "title": "LOBKOWICZKÝ PALÁC ",
+        "subtitle": "Rozsáhlé umělecké sbírky rodu Lobkowiczů"
+      },
+      "de": {
+        "title": "LOBKOWITZ PALAIS ",
+        "subtitle": "Die Fürstlichen Sammlungen der Familie Lobkowicz"
+      },
+      "es": {
+        "title": "PALACIO LOBKOWICZ ",
+        "subtitle": "Las colecciones principesco de la familia Lobkowicz"
+      },
+      "it": {
+        "title": "PALAZZO LOBKOWICZ",
+        "subtitle": "Ampie collezioni d'arte della famiglia Lobkowicz"
+      },
+      "fr": {
+        "title": "PALAIS LOBKOWICZ",
+        "subtitle": "Les collections princières de la famille Lobkowicz "
+      },
+      "ru": {
+        "title": "ЛОБКОВИЦКИЙ ДВОРЕЦ",
+        "subtitle": "Княжеские коллекции семьи Лобковиц"
+      },
+      "pl": {
+        "title": "PAŁAC LOBKOWICZA",
+        "subtitle": "Rozległe zbiory sztuki rodziny Lobkowiczów"
+      }
+    },
+    "5a3ec76013c21322a891f833": {
+      "en": {
+        "title": "CITY OF PRAGUE MUSEUM",
+        "subtitle": "Rich collections documenting the history of Prague "
+      },
+      "cs": {
+        "title": "MUZEUM MĚSTA PRAHY",
+        "subtitle": "Bohaté sbírky dokumentující historii Prahy "
+      },
+      "de": {
+        "title": "MUSEUM DER STADT PRAG",
+        "subtitle": "Reiche Sammlungen, die die Geschichte Prags dokumentieren "
+      },
+      "es": {
+        "title": "MUSEO DE LA CIUDAD DE PRAGA",
+        "subtitle": "Ricas colecciones que documentan la historia de Praga"
+      },
+      "it": {
+        "title": "MUSEO DELLA CITTÀ DI PRAGA",
+        "subtitle": "Ricche collezioni che documentano la storia di Praga "
+      },
+      "fr": {
+        "title": "MUSEE DE LA VILLE DE PRAGUE ",
+        "subtitle": "De riches collections documentant l'histoire de Prague "
+      },
+      "ru": {
+        "title": "МУЗЕЙ ГОРОДА ПРАГИ",
+        "subtitle": "Богатые коллекции, документирующие историю Праги "
+      },
+      "pl": {
+        "title": "MUZEUM MIASTA PRAGI ",
+        "subtitle": "Bogate zbiory dokumentujące historię Pragi"
+      }
+    },
+    "5ad8874e312c8c1c751b5c77": {
+      "en": {
+        "title": "MUSEUM OF SENSES",
+        "subtitle": "Engage all your senses. Discover. Play. Learn."
+      },
+      "cs": {
+        "title": "MUZEUM SMYSLŮ",
+        "subtitle": "Zapojte všechny smysly. Objevujte. Hrajte si. Učte se."
+      },
+      "de": {
+        "title": "MUSEUM DER SINNE",
+        "subtitle": "Sprechen Sie alle Ihre Sinne an. Erforschen. Spielen. Lernen."
+      },
+      "es": {
+        "title": "MUSEO DE LOS SENTIDOS",
+        "subtitle": "Pon en marcha todos tus sentidos. Explora. Juega. Aprende."
+      },
+      "it": {
+        "title": "MUSEO DEI SENSI",
+        "subtitle": "Coinvolgere tutti i sensi. Esplorare. Giocare. Imparare."
+      },
+      "fr": {
+        "title": "MUSÉE DES SENS",
+        "subtitle": "Faites appel à tous vos sens. Explorez. Jouez. Apprendre."
+      },
+      "ru": {
+        "title": "МУЗЕЙ ЧУВСТВ",
+        "subtitle": "Включите все свои чувства. Исследуйте. Играйте. Учитесь."
+      },
+      "pl": {
+        "title": "MUZEUM ZMYSŁÓW",
+        "subtitle": "Zaangażuj wszystkie swoje zmysły. Odkrywaj. Baw się. Ucz się."
+      }
+    },
+    "5a27c3f11594ba5ec0e03b9f": {
+      "en": {
+        "title": "HOUSE AT THE GOLDEN RING",
+        "subtitle": "Urban life in Prague during the Middle Ages"
+      },
+      "cs": {
+        "title": "DŮM U ZLATÉHO PRSTENU",
+        "subtitle": "Městský život v Praze ve středověku"
+      },
+      "de": {
+        "title": "HAUS ZUM GOLDENER RING",
+        "subtitle": "Städtisches Leben im Prag des Mittelalters"
+      },
+      "es": {
+        "title": "CASA DEL ANILLO DE ORO",
+        "subtitle": "La vida urbana en Praga durante la Edad Media"
+      },
+      "it": {
+        "title": "CASA DALL’ANELLO D‘ORO",
+        "subtitle": "Vita urbana a Praga durante il Medioevo"
+      },
+      "fr": {
+        "title": "MAISON A L‘ANNEAU D‘OR",
+        "subtitle": "La vie urbaine à Prague au Moyen Âge"
+      },
+      "ru": {
+        "title": "ДОМ У ЗОЛОТОГО ПЕРСТНЯ",
+        "subtitle": "Городская жизнь в Праге в средневековье"
+      },
+      "pl": {
+        "title": "DOM POD ZŁOTYM PIERŚCIENIEM",
+        "subtitle": "Życie miejskie w Pradze w średniowieczu"
+      }
+    },
+    "5a311923142d58464cbac7f3": {
+      "en": {
+        "title": "CONVENT OF SAINT AGNES",
+        "subtitle": "One of the oldest Gothic buildings in Prague<br>Exhibition of Medieval Art in Bohemia and Central Europe (National Gallery Prague)"
+      },
+      "cs": {
+        "title": "KLÁŠTER SVATÉ ANEŽKY",
+        "subtitle": "Jedna z nejstarších gotických staveb v Praze<br>Výstava středověkého umění v Čechách a střední Evropě (Národní galerie v Praze)"
+      },
+      "de": {
+        "title": "KLOSTER DER HEILIGEN AGNES",
+        "subtitle": "Eines der ältesten gotischen Gebäude in Prag<br>Ausstellung der mittelalterlichen Kunst in Böhmen und Mitteleuropa (Nationalgalerie Prag)"
+      },
+      "es": {
+        "title": "CONVENTO DE SANTA INÉS",
+        "subtitle": "Uno de los edificios góticos más antiguos de Praga<br>Exposición de Arte Medieval en Bohemia y Europa Central (Galería Nacional de Praga)"
+      },
+      "it": {
+        "title": "CONVENTO DI SANTA AGNESE",
+        "subtitle": "Uno dei più antichi edifici gotici di Praga<br>Mostra dell'arte medievale in Boemia e in Europa centrale (Galleria Nazionale di Praga)"
+      },
+      "fr": {
+        "title": "COUVENT DE SAINT-AGNES",
+        "subtitle": "L'un des plus anciens bâtiments gothiques de Prague<br>Exposition d'art médiéval en Bohême et en Europe centrale (Galerie nationale de Prague)"
+      },
+      "ru": {
+        "title": "МОНАСТЫРЬ СВЯТОЙ АНЕЖКИ",
+        "subtitle": "Одно из старейших готических зданий в Праге<br>Выставка средневекового искусства в Чехии и Центральной Европе (Национальная галерея Праги)"
+      },
+      "pl": {
+        "title": "KLASZTOR ŚWIĘTEJ AGNIESZKI ",
+        "subtitle": "Jeden z najstarszych gotyckich budynków w Pradze<br>Wystawa sztuki średniowiecznej w Czechach i Europie Środkowej (Galeria Narodowa w Pradze)"
+      }
+    },
+    "5a3246685d71665d5eacc366": {
+      "en": {
+        "title": "VYŠEHRAD CASEMATES",
+        "subtitle": "Monumental underground hall Gorlice "
+      },
+      "cs": {
+        "title": "VYŠEHRADSKÉ KASEMATY",
+        "subtitle": "Monumentální podzemní sál Gorlice "
+      },
+      "de": {
+        "title": "VYŠEHRAD KASEMATTEN",
+        "subtitle": "Monumentale unterirdische Halle Gorlice "
+      },
+      "es": {
+        "title": "CASAMATAS DE VYŠEHRAD",
+        "subtitle": "Sala subterránea monumental Gorlice"
+      },
+      "it": {
+        "title": "CASEMATTE DI VYŠEHRAD",
+        "subtitle": "Sala monumentale sotterranea Gorlice "
+      },
+      "fr": {
+        "title": "CASEMATES DE VYŠEHRAD",
+        "subtitle": "Salle souterraine monumentale Gorlice "
+      },
+      "ru": {
+        "title": "ВЫШЕГРАДСКИЕ КАЗЕМАТЫ",
+        "subtitle": "Монументальный подземный зал Горлице "
+      },
+      "pl": {
+        "title": "KAZAMATY VYŠEHRADU",
+        "subtitle": "Monumentalna hala podziemna Gorlice "
+      }
+    },
+    "5a2e18ce142d58464cbac7d4": {
+      "en": {
+        "title": "MUSEUM OF BRICKS",
+        "subtitle": "The world's largest LEGO museum"
+      },
+      "cs": {
+        "title": "MUSEUM OF BRICKS",
+        "subtitle": "Největší muzeum LEGO na světě"
+      },
+      "de": {
+        "title": "MUSEUM OF BRICKS",
+        "subtitle": "Das größte LEGO Museum der Welt"
+      },
+      "es": {
+        "title": "MUSEUM OF BRICKS",
+        "subtitle": "El mayor museo de LEGO del mundo "
+      },
+      "it": {
+        "title": "MUSEUM OF BRICKS",
+        "subtitle": "Il più grande museo LEGO del mondo "
+      },
+      "fr": {
+        "title": "MUSEUM OF BRICKS",
+        "subtitle": "Le plus grand musée LEGO du monde "
+      },
+      "ru": {
+        "title": "MUSEUM OF BRICKS",
+        "subtitle": "Самый большой в мире музей LEGO "
+      },
+      "pl": {
+        "title": "MUSEUM OF BRICKS",
+        "subtitle": "Największe na świecie muzeum LEGO"
+      }
+    },
+    "6697c0961bccd5142d6ece0e": {
+      "en": {
+        "title": "STORY OF PRAGUE",
+        "subtitle": "Interactive and playful museum telling the history of Prague"
+      },
+      "cs": {
+        "title": "STORY OF PRAGUE",
+        "subtitle": "Interaktivní a hravé muzeum vyprávějící o historii Prahy"
+      },
+      "de": {
+        "title": "STORY OF PRAGUE",
+        "subtitle": "Interaktives und spielerisches Museum, das die Geschichte von Prag erzählt"
+      },
+      "es": {
+        "title": "STORY OF PRAGUE",
+        "subtitle": "Museo interactivo y lúdico que cuenta la historia de Praga"
+      },
+      "it": {
+        "title": "STORY OF PRAGUE",
+        "subtitle": "Museo interattivo e ludico che racconta la storia di Praga"
+      },
+      "fr": {
+        "title": "STORY OF PRAGUE",
+        "subtitle": "Musée interactif et ludique racontant l'histoire de Prague"
+      },
+      "ru": {
+        "title": "STORY OF PRAGUE",
+        "subtitle": "Интерактивный и игровой музей, рассказывающий об истории Праги"
+      },
+      "pl": {
+        "title": "STORY OF PRAGUE",
+        "subtitle": "Interaktywne i zabawne muzeum opowiadające historię Pragi"
+      }
+    },
+    "64745fccb337964663231dd8": {
+      "en": {
+        "title": "PILSNER URQUELL EXPERIENCE - THE ORIGINAL TOUR",
+        "subtitle": "Interactive adventure telling the story of the world's first golden beer"
+      },
+      "cs": {
+        "title": "PILSNER URQUELL EXPERIENCE - THE ORIGINAL TOUR",
+        "subtitle": "Interaktivní zážitek vyprávějící příběh prvního zlatého piva na světě"
+      },
+      "de": {
+        "title": "PILSNER URQUELL EXPERIENCE - ORIGINAL TOUR",
+        "subtitle": "Interaktives Abenteuer über die Geschichte des ersten goldenen Bieres der Welt"
+      },
+      "es": {
+        "title": "PILSNER URQUELL EXPERIENCE - ORIGINAL TOUR",
+        "subtitle": "Aventura interactiva que cuenta la historia de la primera cerveza dorada del mundo"
+      },
+      "it": {
+        "title": "PILSNER URQUELL EXPERIENCE - ORIGINAL TOUR",
+        "subtitle": "Avventura interattiva che racconta la storia della prima birra dorata del mundo"
+      },
+      "fr": {
+        "title": "PILSNER URQUELL EXPERIENCE - ORIGINAL TOUR",
+        "subtitle": "Aventure interactive racontant l'histoire de la première bière dorée au mundo"
+      },
+      "ru": {
+        "title": "PILSNER URQUELL EXPERIENCE - ORIGINAL TOUR",
+        "subtitle": "Интерактивное приключение, рассказывающее историю первого в мире золотого пива"
+      },
+      "pl": {
+        "title": "PILSNER URQUELL EXPERIENCE - ORIGINAL TOUR",
+        "subtitle": "Interaktywna przygoda opowiadająca historię pierwszego na świecie złotego piwa"
+      }
+    }
+  },
+  "included_text": {
+    "en": "INCLUDED with CoolPass",
+    "cs": "VČETNĚ s CoolPass",
+    "de": "INBEGRIFFEN mit CoolPass",
+    "es": "INCLUIDO con CoolPass",
+    "it": "INCLUSO con CoolPass",
+    "fr": "INCLUS avec CoolPass",
+    "ru": "ВКЛЮЧЕНО с CoolPass",
+    "pl": "W CENIE z CoolPass"
+  }
+}
