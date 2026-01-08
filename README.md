@@ -1,73 +1,96 @@
-# React + TypeScript + Vite
+# Coolpass Internship Project — Part 1
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![TypeScript](https://img.shields.io/badge/typescript-%23007acc.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
 
-Currently, two official plugins are available:
+This project is the first phase of the internship, focused on developing a high-performance web application based on the [Prague Coolpass](https://www.praguecoolpass.com/) service.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🌍 Multilingual Project Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Language | Pass Description |
+| :--- | :--- |
+| **English** | Digital pass system for Prague attractions, built with React & TypeScript. |
+| **Čeština** | Digitální systém pro pražské památky, vytvořený v Reactu a TypeScriptu. |
+| **Deutsch** | Digitales Pass-System für Prager Attraktionen, entwickelt mit React & TypeScript. |
+| **Español** | Sistema de pases digitales para atracciones en Praga, creado con React y TypeScript. |
+| **Italiano** | Sistema di pass digitali per le attrazioni di Praga, realizzato con React e TypeScript. |
+| **Français** | Système de pass numérique pour les attractions de Prague, conçu avec React et TypeScript. |
+| **Русский** | Цифровая система пропусков по Праге, разработанная на React и TypeScript. |
+| **Polski** | Cyfrowy system kart wstępu do atrakcji Pragi, zbudowany w React i TypeScript. |
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠 Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **Core:** React 18 + **TypeScript** (Vite)
+- **State Management:** Redux Toolkit & React Context API
+- **Backend/Hosting:** **Firebase** (Hosting & Configuration)
+- **Styling:** Tailwind CSS
+- **Code Quality:** ESLint
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## 🚀 Key Features
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- **Pixel Perfect UI:** Developed based on Figma layouts and the official website.
+- **Optimized Assets:** Dedicated structure for optimized and decorative images.
+- **Type Safety:** Full TypeScript implementation for robust development.
+- **Global State:** Complex state handling using Redux and Context.
+
+## 📂 Project Structure
+
+```text
+coolpass/
+├── public/
+│   └── images/       # Optimized, icons, and decorative assets
+├── src/
+│   ├── assets/       # Global styles and static files
+│   ├── components/   # Atomic and complex UI components
+│   ├── context/      # React Context providers
+│   ├── data/         # Static data and constants
+│   ├── hooks/        # Custom React hooks
+│   ├── optimize/     # Optimization logic/scripts
+│   ├── store/        # Redux Toolkit store and slices
+│   ├── utils/        # Helper functions
+│   ├── App.tsx       # Main component
+│   └── main.tsx      # Entry point
+├── firebase.json     # Firebase configuration
+└── vite.config.ts    # Vite settings
+
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## ⚙️ Quick Start
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+1. **Clone the repo:**
+```bash
+git clone [https://gitlab.com/study-projects9884645/coolpass.git](https://gitlab.com/study-projects9884645/coolpass.git)
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+
+
+2. **Install deps:**
+```bash
+npm install
+
+```
+
+
+3. **Run Dev Server:**
+```bash
+npm run dev
+
+```
+
+
+
+---
+
+## 🔗 Links
+
+* **Repository:** [GitLab Project](https://gitlab.com/study-projects9884645/coolpass)
+* **Reference:** [Official Prague Coolpass](https://www.praguecoolpass.com/)
+
+*Part of the Coolpass Internship Program 2026.*
