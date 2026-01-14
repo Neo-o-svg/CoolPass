@@ -174,7 +174,7 @@ const SearchForm = ({
       >
         <div className="relative w-full md:w-80 lg:w-96">
           <input
-            className="w-full placeholder:text-[#252c3e]/50 text-[#252c3e] text-sm border border-[#DBDBDB] rounded-md pl-4 pr-10 py-3 transition duration-300 focus:outline-none focus:border-[#da4b07] shadow-sm bg-white"
+            className="w-full placeholder:text-[#252c3e]/50 text-[16px] text-[#252c3e] text-sm border border-[#DBDBDB] rounded-md pl-4 pr-10 py-3 transition duration-300 focus:outline-none focus:border-[#da4b07] shadow-sm bg-white"
             placeholder={placeholder}
             value={query}
             onChange={(e) => {

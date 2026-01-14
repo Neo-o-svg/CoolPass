@@ -79,6 +79,7 @@ const AttrSlide = ({ title, subtitle, bgImg, incl_text }: AttrSlideInt) => {
             </p>
             <button
               onClick={(e) => {
+                e.preventDefault();
                 e.stopPropagation();
                 setIsFavorite(!isFavorite);
               }}
