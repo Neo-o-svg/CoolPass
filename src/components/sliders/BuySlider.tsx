@@ -71,46 +71,92 @@ const BuyCard = ({
 
       {/* Body */}
       <div className="p-4 bg-white relative">
-        <span className="absolute top-2 left-0 right-0 text-center text-[12px] md:text-[14px] uppercase font-semibold">
+        <span className="hidden md:block absolute top-2 left-0 right-0 text-center text-[12px] md:text-[14px] uppercase font-semibold ">
           {price_label}
         </span>
 
-        <div className="flex flex-col gap-4 md:gap-6 mt-6">
+        <div className="flex flex-col gap-6 mt-8">
           {/* Adult Row */}
-          <div className="flex items-center justify-between">
-            <p className="w-16 md:w-20 font-semibold text-[14px] md:text-[16px] leading-tight">
-              {adult_label}
-            </p>
-            <p className="font-bold text-[14px] md:text-[16px] uppercase">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 md:gap-4">
+            {/* Container for Text and Counter on mobile devices */}
+            <div className="flex items-center justify-between md:flex-1">
+              <p className="font-semibold text-[14px] md:text-[16px] leading-tight md:w-20">
+                {adult_label}
+              </p>
+
+              {/* On desktop, the counter will be at the very end of the line; on mobile, it will be to the right of the text */}
+              <div className="md:hidden">
+                <Counter
+                  count={adultCount}
+                  onIncrease={() => setAdultCount((prev) => prev + 1)}
+                  onDecrease={() =>
+                    setAdultCount((prev) => Math.max(0, prev - 1))
+                  }
+                />
+              </div>
+            </div>
+
+            {/* Price: on mobile devices on the right, on desktop in the center */}
+            <p className="text-right md:text-center font-semibold  md:font-bold text-[14px] md:text-[16px] uppercase text-[#252c3e]">
+              <span className="inline md:hidden normal-case font-medium">
+                Price:
+              </span>{" "}
               {adult_price} EUR
             </p>
-            <Counter
-              count={adultCount}
-              onIncrease={() => setAdultCount((prev) => prev + 1)}
-              onDecrease={() => setAdultCount((prev) => Math.max(0, prev - 1))}
-            />
+
+            {/* Desktop counter (appears only from md) */}
+            <div className="hidden md:block">
+              <Counter
+                count={adultCount}
+                onIncrease={() => setAdultCount((prev) => prev + 1)}
+                onDecrease={() =>
+                  setAdultCount((prev) => Math.max(0, prev - 1))
+                }
+              />
+            </div>
           </div>
 
+          <div className="h-px bg-gray-100 w-full md:hidden" />
+
           {/* Student Row */}
-          <div className="flex items-center justify-between">
-            <p className="w-16 md:w-20 font-semibold text-[14px] md:text-[16px] leading-tight">
-              {student_child_label}
-            </p>
-            <p className="font-bold text-[14px] md:text-[16px] uppercase">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 md:gap-4">
+            <div className="flex items-center justify-between md:flex-1">
+              <p className="font-semibold text-[14px] md:text-[16px] leading-tight md:w-20">
+                {student_child_label}
+              </p>
+
+              <div className="md:hidden">
+                <Counter
+                  count={studentCount}
+                  onIncrease={() => setStudentCount((prev) => prev + 1)}
+                  onDecrease={() =>
+                    setStudentCount((prev) => Math.max(0, prev - 1))
+                  }
+                />
+              </div>
+            </div>
+
+            <p className="text-right md:text-center font-semibold md:font-bold text-[14px] md:text-[16px] uppercase text-[#252c3e]">
+              <span className="inline md:hidden normal-case font-medium">
+                Price:
+              </span>{" "}
               {student_child_price} EUR
             </p>
-            <Counter
-              count={studentCount}
-              onIncrease={() => setStudentCount((prev) => prev + 1)}
-              onDecrease={() =>
-                setStudentCount((prev) => Math.max(0, prev - 1))
-              }
-            />
+
+            <div className="hidden md:block">
+              <Counter
+                count={studentCount}
+                onIncrease={() => setStudentCount((prev) => prev + 1)}
+                onDecrease={() =>
+                  setStudentCount((prev) => Math.max(0, prev - 1))
+                }
+              />
+            </div>
           </div>
         </div>
 
         {/* Total Price */}
-        <div className="flex items-center justify-center mt-6 md:mt-8 py-3 md:py-4 text-[16px] md:text-[18px]">
+        <div className="flex items-center justify-end md:justify-center mt-6 md:mt-8 py-3 md:py-4 text-[16px] md:text-[18px]">
           <p>{your_price_label}:</p>
           <p className="ml-2 font-bold uppercase">
             {totalPrice.toFixed(2)} EUR
@@ -226,6 +272,7 @@ const BuySlider = () => {
 
         {/* Bottom text information */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+          {/* The first two columns with bullets remain unchanged */}
           {textColumns.map((column, colIndex) => (
             <div
               key={colIndex}
@@ -246,14 +293,33 @@ const BuySlider = () => {
             </div>
           ))}
 
-          <div className="flex flex-col justify-start">
-            {ageItems.map((text, i) => (
-              <div key={i} className="mb-2.5">
-                <p className="text-[13px] md:text-[14px] font-bold text-[#252c3e] uppercase tracking-wide leading-tight">
-                  {text as string}
-                </p>
-              </div>
-            ))}
+          {/* New logic for age categories */}
+          <div className="grid grid-cols-2 md:grid-cols-1 gap-x-4 md:gap-0">
+            {/* Column 1 on mobile (Odd: 1st and 3rd elements are Adult and Child) */}
+            <div className="flex flex-col">
+              {ageItems
+                .filter((_, i) => i % 2 === 0)
+                .map((text, i) => (
+                  <div key={i} className="mb-2.5">
+                    <p className="text-[13px] md:text-[14px] font-bold text-[#252c3e] uppercase tracking-wide leading-tight">
+                      {text as string}
+                    </p>
+                  </div>
+                ))}
+            </div>
+
+            {/* Column 2 on mobile (Even: 2nd element - Student) */}
+            <div className="flex flex-col">
+              {ageItems
+                .filter((_, i) => i % 2 !== 0)
+                .map((text, i) => (
+                  <div key={i} className="mb-2.5">
+                    <p className="text-[13px] md:text-[14px] font-bold text-[#252c3e] uppercase tracking-wide leading-tight">
+                      {text as string}
+                    </p>
+                  </div>
+                ))}
+            </div>
           </div>
         </div>
       </div>

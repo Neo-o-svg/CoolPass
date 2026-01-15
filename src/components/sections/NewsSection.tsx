@@ -61,11 +61,11 @@ const NewsCard = ({
   return (
     <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center">
       <div
-        className={`relative max-w-140  w-full sm:mx-auto overflow-hidden rounded-[10px] shadow-sm group/img ${
+        className={`relative w-full overflow-hidden md:max-w-140 md:rounded-[10px] shadow-sm group/img ${
           imageIsRight ? "md:order-1" : "md:order-0"
         } order-first`}
       >
-        <div className="aspect-video w-full overflow-hidden ">
+        <div className="aspect-video w-full overflow-hidden">
           <img
             src={src}
             alt={title}
@@ -93,14 +93,11 @@ const NewsCard = ({
         <Link
           to="/under-construction"
           className="group/link flex items-center gap-2 mt-4 md:mt-6
-          text-[#da4b07] font-bold text-[13px] uppercase tracking-wider
+          text-[#da4b07] text-[13px]
           transition-all"
         >
-          <span className="underline decoration-2 underline-offset-4 group-hover/link:text-[#ef5106]">
+          <span className="underline decoration-0.5 underline-offset-2 group-hover/link:text-[#ef5106]">
             {butonText}
-          </span>
-          <span className="transition-transform group-hover/link:translate-x-1">
-            →
           </span>
         </Link>
       </div>

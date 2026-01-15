@@ -94,14 +94,14 @@
   "ui_translations": {
     "buttons": {
       "see_more": {
-        "en": "see more",
-        "cs": "více informací",
-        "de": "mehr sehen",
-        "es": "ver más",
-        "it": "vedi altro",
-        "fr": "voir plus",
-        "ru": "подробнее",
-        "pl": "zobacz więcej"
+        "en": "See More",
+        "cs": "Více Informací",
+        "de": "Mehr Sehen",
+        "es": "Ver Más",
+        "it": "Vedi Altro",
+        "fr": "Voir Plus",
+        "ru": "Подробнее",
+        "pl": "Zobacz Więcej"
       },
       "see_all_news": {
         "en": "See all news",
