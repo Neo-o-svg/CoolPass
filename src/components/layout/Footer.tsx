@@ -10,15 +10,15 @@ interface FooterColumnProps {
 }
 
 const FooterColumn = ({ items, children }: FooterColumnProps) => (
-  <div className="flex flex-col items-center min-[1240px]:items-start text-center min-[1240px]:text-left">
+  <div className="flex flex-col items-start  min-[1240px]:text-left">
     {children && <div className="mb-6 w-full">{children}</div>}
     <nav aria-label="Footer Navigation">
-      <ul className="space-y-3">
+      <ul className="space-y-1">
         {items.map((text, index) => (
           <li key={`${text}-${index}`}>
             <Link
               to="/under-construction"
-              className="text-[15px] font-semibold tracking-tight text-white/90 hover:text-[#da4b07] transition-all duration-300 ease-out"
+              className="text-[15px] font-bold tracking-tight text-white/90 hover:text-[#da4b07] transition-all duration-300 ease-out"
             >
               {text}
             </Link>
@@ -62,9 +62,9 @@ export default function Footer() {
     data[currentLang as keyof typeof data];
 
   return (
-    <footer className="bg-[#252c3e] pt-20 pb-12 w-full text-white font-open-sans selection:bg-[#da4b07]/30">
+    <footer className="bg-[#252c3e] pt-6 lg:pt-12 pb-2 w-full text-white font-open-sans selection:bg-[#da4b07]/30">
       <div className="max-w-310 px-6 mx-auto">
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 min-[1240px]:flex min-[1240px]:flex-row justify-between items-start gap-x-12 gap-y-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 min-[1240px]:flex min-[1240px]:flex-row justify-between items-start gap-x-6 gap-y-8 md:gap-x-12 md:gap-y-16">
           <div className="min-[1240px]:basis-41.5 shrink-0">
             <FooterColumn items={column1} />
           </div>
@@ -76,21 +76,21 @@ export default function Footer() {
           <div className="min-[1240px]:basis-35.75 shrink-0">
             <FooterColumn items={column3.slice(1)}>
               <Link to="/under-construction" className="block w-full">
-                <div className="w-full h-12 flex items-center justify-center bg-[#DA4B07] text-white rounded-sm text-[15px] font-bold uppercase hover:bg-[#ef5106] hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 active:translate-y-0 shadow-md">
+                <div className="w-39.75 md:w-full h-12 flex items-center justify-center bg-[#DA4B07] text-white rounded-sm text-[15px] font-bold uppercase hover:bg-[#ef5106] hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 active:translate-y-0 shadow-md">
                   {column3[0]}
                 </div>
               </Link>
             </FooterColumn>
           </div>
 
-          <div className="flex flex-col items-center min-[1240px]:items-start min-[1240px]:basis-39.25 shrink-0">
-            <h4 className="mb-6 text-[14px] font-bold uppercase tracking-[0.15em] text-white/60">
+          <div className="flex flex-col items-start min-[1240px]:basis-39.25 shrink-0">
+            <h4 className="mb-3 text-[14px] font-medium uppercase text-white">
               {download_section.download}
             </h4>
-            <p className="mb-6 text-[14px] leading-relaxed text-white/80 text-center min-[1240px]:text-left">
+            <p className="mb-3 text-[14px] leading-relaxed text-white text-center min-[1240px]:text-left">
               {download_section.app_title}
             </p>
-            <div className="flex flex-row min-[1240px]:flex-col gap-4">
+            <div className="flex flex-col gap-4">
               <a
                 href="https://apps.apple.com/us/app/prague-cool-pass/id1378275600"
                 className="block hover:brightness-125 transition-all duration-300 transform hover:scale-[1.03]"
@@ -115,8 +115,8 @@ export default function Footer() {
             </div>
           </div>
 
-          <div className="flex flex-col items-center min-[1240px]:items-start w-full min-[1240px]:basis-87 shrink-0 lg:ml-auto">
-            <h4 className="mb-6 text-[14px] font-bold uppercase tracking-[0.15em] text-white/60">
+          <div className="flex flex-col items-start w-full min-[1240px]:basis-87 shrink-0 lg:ml-auto">
+            <h4 className="mb-3 text-[14px] font-medium uppercase text-white">
               {news_section.title}
             </h4>
 
@@ -127,15 +127,15 @@ export default function Footer() {
 
             <div className="mt-12 w-full">
               <div className="mb-12 space-y-1.5">
-                <p className="text-[23px] font-bold leading-none tracking-tight text-center min-[1240px]:text-left">
+                <p className="text-[19px]  md:text-[23px] font-bold leading-none tracking-tight text-left mb-4">
                   {news_section.copyright.coolpass}
                 </p>
-                <p className="text-[23px] font-bold leading-none tracking-tight text-white/70 text-center min-[1240px]:text-left">
+                <p className="text-[19px] md:text-[23px] font-bold leading-none tracking-tight text-white text-left">
                   {news_section.copyright.prague_card}
                 </p>
               </div>
 
-              <p className="text-[12px] text-white/40 leading-relaxed text-center min-[1240px]:text-left border-t border-white/10 pt-6">
+              <p className="text-[12px] text-white leading-relaxed text-left">
                 {news_section.copyright.rights}
               </p>
             </div>

@@ -96,6 +96,8 @@ const AboutCard = ({
 };
 
 const AboutSlider = () => {
+  const [activeIndex, setActiveIndex] = useState(1);
+
   const { less_more_text, reviews, buttons } = useSelector(
     (state: RootState) => state.reviews
   );
@@ -166,6 +168,9 @@ const AboutSlider = () => {
               swiper.params.navigation.nextEl = nextRef.current;
             }
           }}
+          onSlideChange={(swiper) => {
+            setActiveIndex(swiper.realIndex + 1);
+          }}
           className="pb-6"
         >
           {reviews.map((item, index) => (
@@ -211,7 +216,13 @@ const AboutSlider = () => {
           ))}
         </Swiper>
 
-        <div className="mt-6 md:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center justify-center md:justify-end gap-3 md:gap-4">
+        <div className="flex justify-center items-center mt-2 mb-4 font-open-sans text-[#da4b07] text-[14px] font-bold">
+          <span>{activeIndex}</span>
+          <span className="mx-1 text-[#252c3e]/20">/</span>
+          <span className="text-[#252c3e]/20">{reviews.length}</span>
+        </div>
+
+        <div className="mt-6 md:mt-10 flex flex-col sm:flex-row items-stretch justify-end gap-3 md:gap-4">
           <AboutButton text={seeAllText} />
           <AboutButton text={writeReviewText} />
         </div>
