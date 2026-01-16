@@ -17,7 +17,7 @@ const TitleLayout = ({ title }: TitleProps) => {
         md:mb-6 
         text-left
         lg:text-[22px] 
-        lg:mb-7.5
+        lg:mb-10
         pl-2
       "
     >

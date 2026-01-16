@@ -22,11 +22,13 @@ const LANGUAGES = [
 
 const STYLES = {
   navItem:
-    "hover:text-gray-300 cursor-pointer transition-colors list-none uppercase shrink text-[clamp(10px,1.0vw,16px)] px-1 lg:px-2 break-words leading-tight text-center",
+    "cursor-pointer list-none uppercase md:text-[clamp(10px,1.0vw,14px)] lg:text-[14px] mx-[10px] whitespace-normal overflow-wrap: break-words [word-break:break-word] [hyphens:auto] leading-[1.1] text-center transition-opacity hover:opacity-80 flex items-center justify-center max-w-[120px]",
+
   base_Btn:
-    "rounded-sm uppercase flex items-center justify-center tracking-wide transition-colors truncate w-auto px-4 py-2 lg:px-4 lg:py-2",
+    "rounded-[5px] uppercase flex items-center justify-center tracking-wide transition-colors px-4 py-1 lg:min-w-[130px] min-h-[35px] w-auto whitespace-normal flex-shrink-0 text-center leading-tight",
+
   dropdownItem:
-    "block w-full text-left px-3 py-1.5 hover:bg-[#3a4463] transition-colors uppercase text-[11px]",
+    "block w-full text-left px-3 py-1.5 hover:bg-[#3a4463] transition-colors text-[14px]",
 };
 
 const BURGER_LINE =
@@ -34,7 +36,6 @@ const BURGER_LINE =
 
 const Header = () => {
   const dispatch = useDispatch();
-
   const { data, currentLang } = useSelector(
     (state: RootState) => state.header_menu
   );
@@ -78,20 +79,20 @@ const Header = () => {
     setIsOpen(false);
   };
 
-  const LOGO_SIZE = isMobileLayout ? "h-[25px] w-[78px]" : "h-5 lg:h-7 w-auto";
   const BUTTON_STYLES = isMobileLayout
-    ? `${STYLES.base_Btn} h-[35px] text-[16px]`
-    : `${STYLES.base_Btn} text-[clamp(7px,1vw,15px)] font-semibold`;
+    ? `${STYLES.base_Btn} text-[16px]`
+    : `${STYLES.base_Btn} md:text-[clamp(7px,1vw,15px)] lg:text-[15px] font-semibold`;
 
   return (
     <div
-      className={`fixed top-0 left-1/2 -translate-x-1/2 w-full z-50 transition-transform duration-300 ${
+      className={`fixed top-0 left-1/2 -translate-x-1/2 w-full z-50 transition-transform duration-200 ${
         isVisible ? "translate-y-0" : "-translate-y-full"
       }`}
     >
-      <header className="relative bg-[#252c3e]/60 text-white shadow-lg py-3 z-50 font-open-sans">
-        <div className="mx-auto px-3 flex items-center gap-[clamp(10px,4vw,30px)] h-9 max-w-400">
-          <div className="flex items-center gap-6 shrink-0">
+      <header className="relative bg-[rgba(37,44,62,0.6)] text-white shadow-lg py-2 z-50 font-open-sans">
+        <div className="mx-auto flex items-center min-h-9 max-w-[1167.72px] px-4 justify-between gap-1">
+          {/* LOGO SECTION */}
+          <div className="flex items-center gap-4 shrink-0">
             {isMobileLayout && (
               <BurgerButton
                 isBurgerOpen={isBurgerOpen}
@@ -99,37 +100,38 @@ const Header = () => {
                 lineClass={BURGER_LINE}
               />
             )}
-            <Link to="/">
-              <img src={LOGO} alt="CoolPass logo" className={LOGO_SIZE} />
+            <Link to="/" className="shrink-0 pl-2 md:pl-0">
+              <img
+                src={LOGO}
+                alt="CoolPass logo"
+                className="w-[93.54px] h-7.5"
+              />
             </Link>
           </div>
 
           {!isMobileLayout && (
-            <nav className="hidden md:block flex-1">
-              <ul className="flex items-center justify-center space-x-1 lg:space-x-3 xl:space-x-4 m-0 p-0">
+            <nav className="grow flex justify-center px-2">
+              <ul className="flex flex-row items-center m-0 p-0 flex-nowrap justify-center">
                 {finalNavLinks.map((linkText, index) => (
                   <Link
                     key={`${linkText}-${index}`}
                     to="/under-construction"
                     className={STYLES.navItem}
                   >
-                    <li>{linkText}</li>
+                    <li className="list-none">{linkText}</li>
                   </Link>
                 ))}
               </ul>
             </nav>
           )}
 
-          <div
-            className={`flex items-center space-x-4 ${
-              isMobileLayout ? "ml-auto" : ""
-            }`}
-          >
+          {/* BUTTONS SECTION */}
+          <div className="flex items-center space-x-2 md:space-x-3 shrink-0">
             <Link
               to="/under-construction"
               className={`${BUTTON_STYLES} ${
                 isBurgerOpen && "hidden"
-              } bg-[#DA4B07] hover:bg-[#ef5106] max-w-45.25 font-semibold whitespace-normal wrap-break-word flex justify-center text-center `}
+              } bg-[#DA4B07] hover:bg-[#ef5106]`}
             >
               {buyButtonText}
             </Link>
@@ -139,9 +141,9 @@ const Header = () => {
                 onClick={() => setIsOpen((prev) => !prev)}
                 className={`${BUTTON_STYLES} ${
                   isMobileLayout && !isBurgerOpen && "hidden"
-                } bg-[#252c3e]/80 space-x-2 hover:bg-[#2f384f] w-35.25`}
+                } bg-[#252c3e]/80 space-x-1 hover:bg-[#2f384f] lg:w-28.75 lg:min-w-28.75`}
               >
-                <span className="hidden min-[830px]:inline">
+                <span className="hidden min-[830px]:inline leading-tight">
                   {LANGUAGES.find((l) => l.code === currentLang)?.label ||
                     "English"}
                 </span>
@@ -149,7 +151,7 @@ const Header = () => {
                   {currentLang}
                 </span>
                 <svg
-                  className={`w-4 h-4 transition-transform duration-300 ${
+                  className={`w-4 h-4 shrink-0 transition-transform duration-300 ${
                     isOpen ? "rotate-180" : ""
                   }`}
                   fill="none"
@@ -166,7 +168,7 @@ const Header = () => {
               </button>
 
               {isOpen && (
-                <div className="absolute right-0 mt-2 w-full bg-[#252c3e] text-white rounded shadow-2xl py-1 z-50 border border-[#252c3e]">
+                <div className="absolute right-0 mt-2 w-full min-w-28.75 bg-[#252c3e] text-white rounded shadow-2xl py-1 z-50 border border-[#252c3e]">
                   {LANGUAGES.map((lang) => (
                     <button
                       key={lang.code}
@@ -183,6 +185,7 @@ const Header = () => {
         </div>
       </header>
 
+      {/* MOBILE MENU */}
       {isMobileLayout && (
         <div
           className={`
@@ -209,7 +212,6 @@ const Header = () => {
                 </li>
               </Link>
             ))}
-
             <Link
               to="/under-construction"
               onClick={() => setIsBurgerOpen(false)}

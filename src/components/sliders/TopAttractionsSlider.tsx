@@ -143,7 +143,7 @@ const TopAttractionsSlider = () => {
         <img src="./images/icons/right-arrow.svg" alt="Right arrow" />
       </button>
 
-      <div className="pt-10 relative max-w-[99vw] w-full  overflow-x-hidden ">
+      <div className="relative max-w-[99vw] w-full  overflow-x-hidden ">
         <Swiper
           modules={[Navigation]}
           speed={600}
@@ -172,7 +172,7 @@ const TopAttractionsSlider = () => {
             }
           }}
           onInit={() => setInit(true)}
-          className="attr-swiper pb-5!"
+          className="attr-swiper pb-0!"
         >
           {items.map((item: any, index: number) => {
             const content = item[currentLang];

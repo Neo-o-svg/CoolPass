@@ -46,7 +46,7 @@ const DetailsLayout = ({ title, text, isOpen, onClick }: DetailsProps) => {
       >
         <div
           ref={contentRef}
-          className="w-full lg:max-w-164.25 px-5 py-4 lg:py-6"
+          className="w-full lg:max-w-164.25 px-5 py-4"
         >
           <p className="font-open-sans lleading-normal] lg:leading-5.75 text-[13px] lg:text-[14px] text-[#252527] whitespace-pre-line">
             {text}
@@ -99,7 +99,7 @@ const ExperienceSection = () => {
             <img
               src="./images/decorative/PragueCard.png"
               alt="Prague Card"
-              className="absolute bottom-20  -right-28 lg:-right-50 z-0 max-w-45 lg:max-w-66 max-h-44 object-contain"
+              className="absolute bottom-20  -right-33 lg:-right-40 z-0 max-w-45 lg:max-w-66 max-h-44 object-contain"
             />
           </div>
         </div>

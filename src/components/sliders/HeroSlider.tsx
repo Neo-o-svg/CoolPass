@@ -172,9 +172,9 @@ const SearchForm = ({
           isMobileLayout ? "flex-col gap-2" : ""
         }`}
       >
-        <div className="relative w-full md:w-80 lg:w-96">
+        <div className="relative w-full md:w-70">
           <input
-            className="w-full placeholder:text-[#252c3e]/50 text-[16px] text-[#252c3e] text-sm border border-[#DBDBDB] rounded-md pl-4 pr-10 py-3 transition duration-300 focus:outline-none focus:border-[#da4b07] shadow-sm bg-white"
+            className="w-full md:w-67.5 md:h-9.25 placeholder:text-[#252c3e]/70 text-[16px] text-[#252c3e] border border-[#DBDBDB] rounded-md pl-4 pr-10 py-3 shadow-sm bg-white focus:outline-none focus:ring-0"
             placeholder={placeholder}
             value={query}
             onChange={(e) => {
@@ -183,12 +183,12 @@ const SearchForm = ({
             }}
             onFocus={() => setShowResults(true)}
           />
-          <div className="absolute right-3 top-1/2 -translate-y-1/2 flex items-center">
+          <div className="absolute right-5 top-1/2 -translate-y-1/2 flex items-center">
             {isLoading ? (
-              <div className="w-5 h-5 border-2 border-[#da4b07] border-t-transparent rounded-full animate-spin" />
+              <div className="w-5 h-5 border-2 border-[#da4b07] border-t-transparent rounded-full " />
             ) : (
               <svg
-                className="w-5 h-5 text-[#DBDBDB] group-hover:text-[#252C3E]"
+                className="w-5 h-5 text-[#DBDBDB]"
                 fill="currentColor"
                 viewBox="0 0 24 24"
               >
@@ -200,8 +200,8 @@ const SearchForm = ({
 
         <Link
           to="/under-construction"
-          className={`bg-[#da4b07] text-white px-8 py-3 rounded-md font-bold uppercase hover:bg-[#ef5106] transition-all shadow-md active:scale-95 flex items-center justify-center ${
-            isMobileLayout ? "w-full" : ""
+          className={`bg-[#da4b07] hover:bg-[#ef5106] transition-all ease-in-out duration-300 text-white rounded-[5px] text-[15px] py-2 md:py-0 font-semibold font-open-sans uppercase shadow-md flex items-center justify-center ${
+            isMobileLayout ? "w-full" : "w-26 h-9.25"
           }`}
         >
           {ctaText}
@@ -251,6 +251,18 @@ const HeroSlider = () => {
   const t = (field: { translations: Record<string, string> } | any) =>
     field?.translations?.[currentLang] || field?.translations?.en || "";
 
+  const photoTextWrapperClasses = `
+  absolute left-1/2 -translate-x-1/2 w-full max-w-285 px-4 z-30 pointer-events-none
+  bottom-60 
+  min-[340px]:bottom-55 
+  min-[380px]:bottom-50 
+  min-[480px]:bottom-45 
+  md:bottom-17.25 
+  lg:bottom-15.25 
+`
+    .replace(/\s+/g, " ")
+    .trim();
+
   return (
     <div className="relative">
       <Swiper
@@ -273,13 +285,21 @@ const HeroSlider = () => {
         ))}
       </Swiper>
 
+      <div className={photoTextWrapperClasses}>
+        <div className="relative w-full h-full">
+          <p className="absolute right-0 bottom-0 font-open-sans text-[12px] text-[#f9f9fb]/80 leading-4 text-right drop-shadow-md">
+            {t(data.photo_text)}
+          </p>
+        </div>
+      </div>
+
       {/* Text content over the slider */}
       <div className="absolute z-30 inset-0 flex flex-col pt-24 md:pt-48 px-4 text-white pointer-events-none">
         <div className="max-w-285 mx-auto w-full pointer-events-auto">
-          <h2 className="text-[28px] md:text-[42px] lg:text-[52px] leading-tight font-bold uppercase drop-shadow-lg">
+          <h2 className="text-[28px] md:text-[42px] lg:text-[48px] font-arial leading-tight font-bold uppercase drop-shadow-lg">
             {t(data.brand_name)} <br /> {t(data.tagline)}
           </h2>
-          <p className="text-[16px] md:text._[22px] lg:text-[28px] mt-3 font-bold drop-shadow-md">
+          <p className="text-[16px] md:text._[22px] lg:text-[26px] mt-2 font-arial font-bold drop-shadow-md">
             {t(data.description)}
           </p>
           {!isMobileLayout && (
