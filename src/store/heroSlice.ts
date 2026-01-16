@@ -14,6 +14,7 @@ export interface HeroData {
   search_placeholder: TranslatableField;
   cta_button: TranslatableField;
   features: TranslatableField;
+  photo_text: TranslatableField;
 }
 
 interface HeroState {

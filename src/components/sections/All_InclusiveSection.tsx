@@ -112,8 +112,8 @@ const All_InclusiveSection = () => {
   if (list.length === 0) return null;
 
   return (
-    <section className="mt-10">
-      <TitleLayout title={title} />
+    <section className="mt-12.5">
+      <TitleLayout title={title}/>
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5 mb-12.5 px-1">
         {list.map((item, index) => (
           <Link

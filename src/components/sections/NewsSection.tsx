@@ -59,13 +59,13 @@ const NewsCard = ({
   imgDate,
 }: NewsCardProps) => {
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center">
+    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-start md:items-stretch">
       <div
-        className={`relative w-full overflow-hidden md:max-w-140 md:rounded-[10px] shadow-sm group/img ${
+        className={`relative w-full overflow-hidden md:h-full md:rounded-[10px] shadow-sm group/img ${
           imageIsRight ? "md:order-1" : "md:order-0"
         } order-first`}
       >
-        <div className="aspect-video w-full overflow-hidden">
+        <div className="aspect-video md:aspect-auto md:h-full w-full overflow-hidden">
           <img
             src={src}
             alt={title}
@@ -81,7 +81,7 @@ const NewsCard = ({
         </div>
       </div>
 
-      <div className="flex flex-col items-start justify-center font-open-sans">
+      <div className="flex flex-col items-start justify-center font-open-sans py-2">
         <p className="font-bold text-[17px] md:text-[20px] leading-tight md:leading-6 uppercase text-[#252c3e]">
           {title}
         </p>
@@ -92,9 +92,7 @@ const NewsCard = ({
 
         <Link
           to="/under-construction"
-          className="group/link flex items-center gap-2 mt-4 md:mt-6
-          text-[#da4b07] text-[13px]
-          transition-all"
+          className="group/link flex items-center gap-2 mt-4 md:mt-6 text-[#da4b07] text-[13px] transition-all"
         >
           <span className="underline decoration-0.5 underline-offset-2 group-hover/link:text-[#ef5106]">
             {butonText}
@@ -104,7 +102,6 @@ const NewsCard = ({
     </div>
   );
 };
-
 const NewsSection = () => {
   const { cards, buttons } = useSelector((state: RootState) => state.news);
   const { titles } = useSelector((state: RootState) => state.headerTitles);

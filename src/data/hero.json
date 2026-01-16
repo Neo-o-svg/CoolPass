@@ -70,5 +70,17 @@
       "ru": "С 1992 года; Вход в 80+ достопримечательностей; Единственный пропуск с Национальным музеем и Национальной галереей; Мобильный пропуск или Prague Card; Приложение на 17 языках; Лучшее соотношение цены и качества",
       "pl": "Od 1992 roku; Wstęp do 80+ atrakcji; Jedyny karnet z Muzeum Narodowym i Galerią Narodową; Mobilny karnet lub Prague Card; Aplikacja w 17 językach; Najlepszy stosunek jakości do ceny"
     }
+  },
+  "photo_text": {
+    "translations": {
+      "en": "Photo by Czech Tourism",
+      "cs": "Foto: Czech Tourism",
+      "de": "Foto: Czech Tourism",
+      "es": "Foto: Czech Tourism",
+      "it": "Foto: Czech Tourism",
+      "fr": "Photo : Czech Tourism",
+      "ru": "Фото: Czech Tourism",
+      "pl": "Fot.: Czech Tourism"
+    }
   }
 }

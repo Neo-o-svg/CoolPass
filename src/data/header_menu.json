@@ -2,14 +2,14 @@
   "nav_links": [
     {
       "translations": {
-        "en": "CoolPass / Card",
-        "cs": "CoolPass / Karta",
-        "de": "CoolPass / Karte",
-        "es": "CoolPass / Tarjeta",
-        "it": "CoolPass / Carta",
-        "fr": "CoolPass / Carte",
-        "ru": "CoolPass / Карта",
-        "pl": "CoolPass / Karta"
+        "en": "CoolPass/Card",
+        "cs": "CoolPass/Karta",
+        "de": "CoolPass/Karte",
+        "es": "CoolPass/Tarjeta",
+        "it": "CoolPass/Carta",
+        "fr": "CoolPass/Carte",
+        "ru": "CoolPass/Карта",
+        "pl": "CoolPass/Karta"
       }
     },
     {
@@ -26,7 +26,7 @@
     },
     {
       "translations": {
-        "en": "Getting your pass",
+        "en": "Get your pass",
         "cs": "Získání vašeho průkazu",
         "de": "Ihre Karte erhalten",
         "es": "Cómo obtener su pase",
