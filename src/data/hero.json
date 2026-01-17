@@ -71,6 +71,18 @@
       "pl": "Od 1992 roku; Wstęp do 80+ atrakcji; Jedyny karnet z Muzeum Narodowym i Galerią Narodową; Mobilny karnet lub Prague Card; Aplikacja w 17 językach; Najlepszy stosunek jakości do ceny"
     }
   },
+  "nothing_found": {
+    "translations": {
+      "en": "Nothing found",
+      "cs": "Nic nebylo nalezeno",
+      "de": "Nichts gefunden",
+      "es": "Nada encontrado",
+      "it": "Niente trovato",
+      "fr": "Rien trouvé",
+      "ru": "Ничего не найдено",
+      "pl": "Nic nie znaleziono"
+    }
+  },
   "photo_text": {
     "translations": {
       "en": "Photo by Czech Tourism",

@@ -66,12 +66,14 @@ interface SearchFormProps {
   isMobileLayout?: boolean;
   placeholder: string;
   ctaText: string;
+  nothing_text: string;
 }
 
 const SearchForm = ({
   isMobileLayout,
   placeholder,
   ctaText,
+  nothing_text,
 }: SearchFormProps) => {
   const [query, setQuery] = useState("");
   const [results, setResults] = useState<AttractionResult[]>([]);
@@ -226,7 +228,7 @@ const SearchForm = ({
             ))
           ) : !isLoading ? (
             <div className="px-4 py-4 text-sm text-gray-500 text-center italic">
-              Nothing found.
+              {nothing_text}
             </div>
           ) : null}
         </div>
@@ -251,85 +253,76 @@ const HeroSlider = () => {
   const t = (field: { translations: Record<string, string> } | any) =>
     field?.translations?.[currentLang] || field?.translations?.en || "";
 
-  const photoTextWrapperClasses = `
-  absolute left-1/2 -translate-x-1/2 w-full max-w-285 px-4 z-30 pointer-events-none
-  bottom-60 
-  min-[340px]:bottom-55 
-  min-[380px]:bottom-50 
-  min-[480px]:bottom-45 
-  md:bottom-17.25 
-  lg:bottom-15.25 
-`
-    .replace(/\s+/g, " ")
-    .trim();
-
   return (
     <div className="relative">
-      <Swiper
-        modules={[Navigation, Pagination, Autoplay]}
-        pagination={{ clickable: true }}
-        loop
-        autoplay={{ delay: 5000 }}
-        speed={1200}
-        className={`w-screen ${!isMobileLayout ? "h-137.5" : "h-80"}`}
-      >
-        {activeSlides.map((src: string, index: number) => (
-          <SwiperSlide key={index} className="relative">
-            <img
-              src={src}
-              alt="Prague background"
-              className="object-cover w-full h-full"
-            />
-            <div className="absolute inset-0 bg-black/30 z-10" />
-          </SwiperSlide>
-        ))}
-      </Swiper>
+      <div className="relative">
+        <Swiper
+          modules={[Navigation, Pagination, Autoplay]}
+          pagination={{ clickable: true }}
+          loop
+          autoplay={{ delay: 5000 }}
+          speed={1200}
+          className={`w-screen ${!isMobileLayout ? "h-137.5" : "h-80"}`}
+        >
+          {activeSlides.map((src: string, index: number) => (
+            <SwiperSlide key={index} className="relative">
+              <img
+                src={src}
+                alt="Prague background"
+                className="object-cover w-full h-full"
+              />
+              <div className="absolute inset-0 bg-black/30 z-10" />
+            </SwiperSlide>
+          ))}
+        </Swiper>
 
-      <div className={photoTextWrapperClasses}>
-        <div className="relative w-full h-full">
-          <p className="absolute right-0 bottom-0 font-open-sans text-[12px] text-[#f9f9fb]/80 leading-4 text-right drop-shadow-md">
+        {/* Text content over the slider */}
+        <div className="absolute z-30 inset-0 flex flex-col pt-24 md:pt-48 px-4 text-white pointer-events-none">
+          <div className="max-w-285 mx-auto w-full pointer-events-auto">
+            <h2 className="text-[28px] md:text-[42px] lg:text-[48px] font-arial leading-tight font-bold uppercase drop-shadow-lg">
+              {t(data.brand_name)} <br /> {t(data.tagline)}
+            </h2>
+            <p className="text-[16px] md:text._[22px] lg:text-[26px] mt-2 font-arial font-bold drop-shadow-md">
+              {t(data.description)}
+            </p>
+            {!isMobileLayout && (
+              <div className="mt-12">
+                <SearchForm
+                  placeholder={t(data.search_placeholder)}
+                  ctaText={t(data.cta_button)}
+                  nothing_text={t(data.nothing_found)}
+                />
+              </div>
+            )}
+          </div>
+        </div>
+
+        {/* Orange features bar */}
+        <div className="w-full min-h-10 bg-[#da4b07] py-2 flex items-center relative z-20">
+          <p className="text-white text-[12px] md:text-[14px] font-bold max-w-285 mx-auto px-4 text-center">
+            {t(data.features)?.split(";").join(" - ")}
+          </p>
+        </div>
+
+        {/* Mobile search form layout */}
+        {isMobileLayout && (
+          <div className="w-full px-4 mt-6">
+            <SearchForm
+              isMobileLayout={true}
+              placeholder={t(data.search_placeholder)}
+              ctaText={t(data.cta_button)}
+              nothing_text={t(data.nothing_found)}
+            />
+          </div>
+        )}
+      </div>
+      <div className="absolute min-[300px]:top-[58%] min-[520px]:top-[62%] md:top-[90%] left-1/2 -translate-x-1/2 w-full max-w-285 px-4 z-40 pointer-events-none">
+        <div className="relative w-full">
+          <p className="absolute right-0 bottom-0 font-open-sans text-[11px] md:text-[12px] text-[#f9f9fb]/80 leading-none text-right drop-shadow-md whitespace-nowrap">
             {t(data.photo_text)}
           </p>
         </div>
       </div>
-
-      {/* Text content over the slider */}
-      <div className="absolute z-30 inset-0 flex flex-col pt-24 md:pt-48 px-4 text-white pointer-events-none">
-        <div className="max-w-285 mx-auto w-full pointer-events-auto">
-          <h2 className="text-[28px] md:text-[42px] lg:text-[48px] font-arial leading-tight font-bold uppercase drop-shadow-lg">
-            {t(data.brand_name)} <br /> {t(data.tagline)}
-          </h2>
-          <p className="text-[16px] md:text._[22px] lg:text-[26px] mt-2 font-arial font-bold drop-shadow-md">
-            {t(data.description)}
-          </p>
-          {!isMobileLayout && (
-            <div className="mt-12">
-              <SearchForm
-                placeholder={t(data.search_placeholder)}
-                ctaText={t(data.cta_button)}
-              />
-            </div>
-          )}
-        </div>
-      </div>
-
-      {/* Orange features bar */}
-      <div className="w-full min-h-10 bg-[#da4b07] py-2 flex items-center relative z-20">
-        <p className="text-white text-[12px] md:text-[14px] font-bold max-w-285 mx-auto px-4 text-center">
-          {t(data.features)?.split(";").join(" - ")}
-        </p>
-      </div>
-
-      {/* Mobile search form layout */}
-      {isMobileLayout && (
-        <div className="w-full px-4 mt-6">
-          <SearchForm
-            isMobileLayout={true}
-            placeholder={t(data.search_placeholder)}
-            ctaText={t(data.cta_button)}
-          />
-        </div>
-      )}
     </div>
   );
 };
