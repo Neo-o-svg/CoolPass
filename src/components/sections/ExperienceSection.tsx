@@ -44,11 +44,8 @@ const DetailsLayout = ({ title, text, isOpen, onClick }: DetailsProps) => {
           opacity: isOpen ? 1 : 0,
         }}
       >
-        <div
-          ref={contentRef}
-          className="w-full lg:max-w-164.25 px-5 py-4"
-        >
-          <p className="font-open-sans lleading-normal] lg:leading-5.75 text-[13px] lg:text-[14px] text-[#252527] whitespace-pre-line">
+        <div ref={contentRef} className="w-full lg:max-w-164.25 px-5 py-4">
+          <p className="font-open-sans leading-normal lg:leading-5.75 text-[13px] lg:text-[14px] text-[#252527] whitespace-pre-line">
             {text}
           </p>
         </div>
@@ -75,7 +72,7 @@ const ExperienceSection = () => {
   return (
     <section className="mt-10 max-w-360 mx-auto overflow-hidden">
       <TitleLayout title={title} />
-      <div className="flex flex-col lg:flex-row gap-8 lg:gap-16.75 items-center lg:items-start px-1">
+      <div className="flex flex-col lg:flex-row gap-0 md:gap-8 lg:gap-16.75 items-center lg:items-start px-1 -mt-2.5">
         <div className="flex flex-col w-full lg:w-auto order-2 lg:order-1">
           {list.map((item, index) => (
             <DetailsLayout
@@ -88,18 +85,23 @@ const ExperienceSection = () => {
           ))}
         </div>
 
-        <div className="relative pt-6 lg:pt-10 order-1 lg:order-2 flex justify-center w-full lg:w-auto">
-          <div className="relative scale-90 md:scale-100">
+        <div className="relative pt-2 md:pt-6 lg:pt-10 order-1 lg:order-2  pl-10 md:pl-0 flex justify-start md:justify-center w-full lg:w-auto">
+          <div className="relative scale-90 md:scale-100 origin-left">
             <img
               src="./images/decorative/mobile.png"
               alt="Iphone"
-              className="relative z-10 max-w-70 md:max-w-full h-auto"
+              className="relative z-10 
+                 w-40.5 md:w-50 lg:w-60 
+                 h-auto object-contain"
             />
 
             <img
               src="./images/decorative/PragueCard.png"
               alt="Prague Card"
-              className="absolute bottom-20  -right-33 lg:-right-40 z-0 max-w-45 lg:max-w-66 max-h-44 object-contain"
+              className="absolute z-0 
+                 bottom-7 md:bottom-20 -right-24 md:-right-40 lg:-right-40
+                 w-37.5 md:w-62.5 lg:w-75 
+                 h-auto object-contain"
             />
           </div>
         </div>
