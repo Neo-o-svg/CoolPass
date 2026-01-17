@@ -53,8 +53,8 @@ const AboutCard = ({
   less,
 }: AboutCardInt) => {
   const [isExpanded, setIsExpanded] = useState(false);
-  const characterLimit = 170;
-  const shouldShowButton = review.length > characterLimit;
+  const characterLimit = 100;
+  const shouldShowButton = review && review.trim().length > characterLimit;
 
   return (
     <div className="flex flex-col font-open-sans text-[#252c3e] w-full max-w-88.75 min-h-69.5 md:pl-8 h-full mx-auto px-4 md:px-0">
@@ -73,7 +73,7 @@ const AboutCard = ({
       <div className="mt-2.5 grow">
         <p
           className={`${
-            !isExpanded ? "line-clamp-4" : ""
+            !isExpanded ? "line-clamp-2" : ""
           } wrap-break-word text-[12px] leading-4`}
         >
           {review}
@@ -216,7 +216,7 @@ const AboutSlider = () => {
           ))}
         </Swiper>
 
-        <div className="flex justify-center items-center mt-2 mb-4 font-open-sans text-[#da4b07] text-[14px] font-bold">
+        <div className="flex justify-center items-center mt-2 mb-4 font-open-sans text-[#da4b07] text-[14px] font-bold md:hidden">
           <span>{activeIndex}</span>
           <span className="mx-1 text-[#252c3e]/20">/</span>
           <span className="text-[#252c3e]/20">{reviews.length}</span>

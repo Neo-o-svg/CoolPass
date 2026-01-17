@@ -277,7 +277,7 @@ const HeroSlider = () => {
         </Swiper>
 
         {/* Text content over the slider */}
-        <div className="absolute z-30 inset-0 flex flex-col pt-24 md:pt-48 px-4 text-white pointer-events-none">
+        <div className="absolute z-30 inset-0 flex flex-col pt-24 md:pt-55 px-4 text-white pointer-events-none">
           <div className="max-w-285 mx-auto w-full pointer-events-auto">
             <h2 className="text-[28px] md:text-[42px] lg:text-[48px] font-arial leading-tight font-bold uppercase drop-shadow-lg">
               {t(data.brand_name)} <br /> {t(data.tagline)}
@@ -286,7 +286,7 @@ const HeroSlider = () => {
               {t(data.description)}
             </p>
             {!isMobileLayout && (
-              <div className="mt-12">
+              <div className="mt-15.25">
                 <SearchForm
                   placeholder={t(data.search_placeholder)}
                   ctaText={t(data.cta_button)}

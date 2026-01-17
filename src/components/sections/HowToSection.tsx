@@ -66,7 +66,7 @@ const HowToCard = ({
         <p className="text-center font-bold font-open-sans text-[20px] lg:text-[22px] leading-7.25 text-[#252c3e] mt-1.75">
           {stepNumber}
         </p>
-        <p className="mt-1.75 font-open-sans text-[14px] text-[#252c3e] leading-relaxed lg:leading-5.75 text-center px-2">
+        <p className="mt-1.75 font-open-sans text-[14px] text-[#252c3e] lg:leading-5.75 text-center tracking-tighter hyphens-auto px-2 [text-align-last:center]">
           {description}
         </p>
       </div>

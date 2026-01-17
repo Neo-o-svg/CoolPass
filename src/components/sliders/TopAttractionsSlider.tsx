@@ -68,7 +68,7 @@ const AttrSlide = ({ title, subtitle, bgImg, incl_text }: AttrSlideInt) => {
         style={{ backgroundImage: `url(${bgImg})` }}
       >
         <div className="absolute top-3 right-0 w-48.5 h-6 bg-[#fdca2e] rounded-l-[5px] px-2 flex items-center z-10">
-          <span className="text-[#252c3e] text-[12px] font-bold whitespace-nowrap">
+          <span className="text-[#252c3e] text-[14px] font-open-sans leading-5.75 whitespace-nowrap">
             {incl_text}
           </span>
         </div>
@@ -146,7 +146,7 @@ const TopAttractionsSlider = () => {
       <div className="relative max-w-[99vw] w-full  overflow-x-hidden ">
         <Swiper
           modules={[Navigation]}
-          speed={600}
+          speed={1500}
           watchOverflow
           grabCursor={true}
           slidesPerView={1.2}
@@ -155,7 +155,12 @@ const TopAttractionsSlider = () => {
             340: { slidesPerView: 1, spaceBetween: 20, centeredSlides: false },
             500: { slidesPerView: 2, spaceBetween: 20, centeredSlides: false },
             700: { slidesPerView: 3, spaceBetween: 24, centeredSlides: false },
-            1280: { slidesPerView: 4, spaceBetween: 30, centeredSlides: false },
+            1280: {
+              slidesPerView: 4,
+              spaceBetween: 30,
+              centeredSlides: false,
+              slidesPerGroup: 3,
+            },
           }}
           navigation={{
             prevEl: prevRef.current,
