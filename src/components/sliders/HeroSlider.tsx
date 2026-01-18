@@ -277,8 +277,8 @@ const HeroSlider = () => {
         </Swiper>
 
         {/* Text content over the slider */}
-        <div className="absolute z-30 inset-0 flex flex-col pt-24 md:pt-55 px-4 text-white pointer-events-none">
-          <div className="max-w-285 mx-auto w-full pointer-events-auto">
+        <div className="absolute z-30 inset-0 flex flex-col pt-24 md:pt-50 xl:pt-55 px-4 text-white pointer-events-none">
+          <div className="max-w-285 mx-auto w-full pointer-events-auto md:pl-15.5 xl:pl-5.5">
             <h2 className="text-[28px] md:text-[42px] lg:text-[48px] font-arial leading-tight font-bold uppercase drop-shadow-lg">
               {t(data.brand_name)} <br /> {t(data.tagline)}
             </h2>
@@ -298,8 +298,8 @@ const HeroSlider = () => {
         </div>
 
         {/* Orange features bar */}
-        <div className="w-full min-h-10 bg-[#da4b07] py-2 flex items-center relative z-20">
-          <p className="text-white text-[12px] md:text-[14px] font-bold max-w-285 mx-auto px-4 text-center">
+        <div className="w-full min-h-10 bg-[#da4b07] py-2 flex items-center justify-center relative z-20 ">
+          <p className="text-white text-[12px] md:text-[14px] font-bold md:ml-15 md:mr-2 xl:mr-0 xl:-ml-15 text-center md:text-start pr-4 md:pr-0">
             {t(data.features)?.split(";").join(" - ")}
           </p>
         </div>

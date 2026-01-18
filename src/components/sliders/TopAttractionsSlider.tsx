@@ -154,7 +154,7 @@ const TopAttractionsSlider = () => {
           breakpoints={{
             340: { slidesPerView: 1, spaceBetween: 20, centeredSlides: false },
             500: { slidesPerView: 2, spaceBetween: 20, centeredSlides: false },
-            700: { slidesPerView: 3, spaceBetween: 24, centeredSlides: false },
+            700: { slidesPerView: 2, spaceBetween: 24, centeredSlides: false },
             1280: {
               slidesPerView: 4,
               spaceBetween: 30,
