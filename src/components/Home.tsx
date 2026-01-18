@@ -15,7 +15,7 @@ export default function Home() {
     <div className="min-h-screen  flex flex-col items-center">
       <Header />
       <HeroSlider />
-      <div className="max-w-285">
+      <div className="max-w-285 w-full px-4 md:pl-10 xl:pl-0 mx-auto">
         <TopAttrSection />
         <ExperienceSection />
         <All_InclusiveSection />

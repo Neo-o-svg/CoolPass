@@ -22,7 +22,7 @@ const LANGUAGES = [
 
 const STYLES = {
   navItem:
-    "cursor-pointer list-none uppercase md:text-[clamp(10px,1.0vw,14px)] lg:text-[14px] mx-[10px] whitespace-normal overflow-wrap: break-words [word-break:break-word] [hyphens:auto] leading-[1.1] text-center transition-opacity hover:opacity-80 flex items-center justify-center max-w-[120px]",
+    "cursor-pointer list-none uppercase md:text-[10px] lg:text-[12px] xl:text-[14px] mx-[10px] whitespace-normal overflow-wrap: break-words [word-break:break-word] [hyphens:auto] leading-[1.1] text-center transition-opacity hover:opacity-80 flex items-center justify-center max-w-[120px]",
 
   base_Btn:
     "rounded-[5px] uppercase flex items-center justify-center tracking-wide transition-colors px-4 py-1 lg:min-w-[130px] min-h-[35px] w-auto whitespace-normal flex-shrink-0 text-center leading-tight",
@@ -89,10 +89,10 @@ const Header = () => {
         isVisible ? "translate-y-0" : "-translate-y-full"
       }`}
     >
-      <header className="relative bg-[rgba(37,44,62,0.6)] text-white shadow-lg py-2 z-50 font-open-sans">
+      <header className="relative bg-[rgba(37,44,62,0.6)] text-white shadow-lg py-2 md:py-px xl:py-1 z-50 font-open-sans">
         <div className="mx-auto flex items-center min-h-9 max-w-[1167.72px] px-4 justify-between gap-1">
           {/* LOGO SECTION */}
-          <div className="flex items-center gap-4 shrink-0">
+          <div className="flex items-center gap-4 shrink-0 md:ml-[39.135px] xl:ml-0">
             {isMobileLayout && (
               <BurgerButton
                 isBurgerOpen={isBurgerOpen}
@@ -104,7 +104,7 @@ const Header = () => {
               <img
                 src={LOGO}
                 alt="CoolPass logo"
-                className="w-[93.54px] h-7.5"
+                className="w-[93.54px] h-7.5 md:w-[85.54px] md:h-6.5 xl:w-[93.54px] xl:h-7.5"
               />
             </Link>
           </div>
