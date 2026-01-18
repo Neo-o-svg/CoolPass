@@ -45,7 +45,7 @@ const SubscriptionForm = ({
     />
     <button
       type="submit"
-      className="h-12 px-7 bg-[#da4b07] text-white text-[15px] font-semibold uppercase tracking-wide rounded-r-sm hover:bg-[#ef5106] active:scale-[0.97] transition-all duration-300 whitespace-nowrap shadow-sm min-[300px]:w-[113.48px] flex items-center justify-center"
+      className="h-12 px-7 bg-[#da4b07] text-white text-[13px] lg:text-[15px] font-semibold uppercase tracking-wide rounded-r-sm hover:bg-[#ef5106] active:scale-[0.97] transition-all duration-300 whitespace-nowrap shadow-sm min-[300px]:w-[113.48px] flex items-center justify-center"
     >
       {buttonText}
     </button>
