@@ -170,7 +170,7 @@ const SearchForm = ({
   return (
     <div ref={wrapperRef} className="relative w-full">
       <div
-        className={`group relative flex items-center md:space-x-3 px-2 ${
+        className={`group relative flex items-center md:space-x-3 ${
           isMobileLayout ? "flex-col gap-2" : ""
         }`}
       >
